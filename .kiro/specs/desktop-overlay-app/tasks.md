@@ -70,7 +70,7 @@
     - _Boundary: OverlayLayout, FontResolver, Debouncer_
     - _Requirements: 3.6, 4.1, 4.5, 4.6, 4.8, 4.9_
 
-- [ ] 2.6 (P) Implement the launch-at-login service wrapper and model
+- [x] 2.6 (P) Implement the launch-at-login service wrapper and model
     - Test first with a fake login item service (in the test support folder): a new install shows the toggle off; turning it on registers and turning it off unregisters, each followed by a status re-read; an external status change appears after refresh; approval-required status sets the approval hint; a thrown error sets a German error message and re-reads the actual status
     - Implement the system adapter over the main-app login item service, including opening the Login Items pane of System Settings
     - Done when the login item model tests pass and the adapter compiles against the real service
@@ -192,3 +192,4 @@
 - 2.3: TestDefaults(suiteName:) needs a FIXED suite name per suite type and the suite must be `@Suite(.serialized)`; it empties the domain on init/deinit (UUID suites leak plist files via cfprefsd). Variant validated only on load; setter writes through; `resetVariant()` for runtime fallback.
 - 2.4: `ScreenDescriptor.isMain` = CGMainDisplayID (menu-bar display, not NSScreen.main). `FakeScreenProvider.connectedScreens` is mutable for reconnect tests; `ScreenDescriptor.fake(id:name:isMain:)` helper in Support. Real-screen tests skip when NSScreen.screens is empty.
 - 2.5: Debouncer has optional `sleep:` init param (tests use ManualSleeper in DebouncerTests.swift — move to Support/ if reused); no deinit cancel, a pending action still runs after release (owner is long-lived). FontResolver hides "."-prefixed system families; installed family uses weight 5 (regular).
+- 2.6: German string "Anmeldeobjekt konnte nicht geändert werden." must be added to Localizable.xcstrings in 5.3. Tests never touch real SMAppService (pure static status mapper only).
