@@ -62,6 +62,10 @@ open build/Build/Products/Debug/TickeTack.app
 
 Or open `TickeTack.xcodeproj` in Xcode and run the `TickeTack` scheme.
 
+### Manual testing
+
+Before a release, run the [manual test checklist](docs/manual-test-checklist.md). It covers desktop layering, Stage Manager, Spaces, displays, sleep and wake, launch at login, VoiceOver and macOS 26.
+
 ---
 
 ## CI & Releases

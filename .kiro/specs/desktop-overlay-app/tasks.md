@@ -168,7 +168,7 @@
     - Done when the localization lookup tests pass for the sample keys and every German literal in the app sources has a catalog entry
     - _Requirements: 8.2, 8.3_
 
-- [ ] 6. Validation
+- [x] 6. Validation
 - [x] 6.1 Run the automated quality gates
     - Run the full app test suite with the final CI test command, strict swift-format lint over all Swift files, and confirm the scheme's test action contains no engine test target
     - Review that every non-private type and function has a `///` doc comment, as the tech steering requires (the lint configuration does not enforce this rule)
@@ -176,7 +176,7 @@
     - Done when all app tests pass, lint reports no findings, and each confirmation above is recorded in the task notes
     - _Requirements: 9.1, 9.2, 9.3, 9.4, 9.5_
 
-- [ ] 6.2 Write and run the manual test checklist
+- [x] 6.2 Write and run the manual test checklist
     - Write the checklist from the design: desktop layering and click-through, Stage Manager with "Show Desktop Items" off, click wallpaper to reveal desktop, multiple Spaces and full-screen apps, Mission Control and window cycling, multiple displays including unplug/replug and resolution changes, sleep and wake, clock and time zone changes, launch at login including changes in System Settings, VoiceOver and keyboard-only settings, and the repeat on macOS 26
     - Add the README link to the checklist file
     - Run every item available on the developer setup and record macOS version, date and result; mark items needing unavailable hardware or macOS versions as pending
@@ -208,3 +208,4 @@
 - 6.1: doc audit — only gap `OverlayWindow.init?(coder:)` now documented; no undocumented non-private declarations remain.
 - 6.1: built app arm64 only; no entitlements; no CODE_SIGN_ENTITLEMENTS; no .entitlements file.
 - 6.1: no files from original/ (no filename/shasum matches); only non-Swift files are two Contents.json + Localizable.xcstrings; AppIcon has no images.
+- 6.2: docs/manual-test-checklist.md — 6 automated items PASS on macOS 27.2.1; 42 pending (manual / second display / macOS 26). Before release a human must run the pending items; req 9.6 (macOS 26) unproven until section 13 runs.
