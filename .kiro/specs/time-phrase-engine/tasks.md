@@ -1,7 +1,7 @@
 # Implementation Plan
 
 - [ ] 1. Foundation: package, CI, reference fixtures and test support
-- [ ] 1.1 Set up the engine package and run its tests in CI
+- [x] 1.1 Set up the engine package and run its tests in CI
     - Create the local engine package for macOS 14 in Swift 6 language mode with one library product and one test target (no resource declaration yet)
     - Add a minimal placeholder source and one Swift Testing smoke test so the package builds and tests run
     - Reuse the existing root swift-format configuration unchanged
@@ -144,3 +144,7 @@
     - Check-only gate: run strict swift-format lint, a warnings-free build in Swift 6 language mode, and a review that every non-private type and function has a `///` doc comment, as the tech steering requires (the lint configuration does not enforce this rule)
     - Done when lint and build report no findings and the review lists no undocumented non-private type or function; any finding goes back to the task that owns the file
     - _Requirements: 2.5, 6.2_
+
+## Implementation Notes
+
+- 1.1: placeholder `EnginePackage` (EnginePackage.swift + PackageSmokeTests.swift) exists only for the smoke test; remove both once the real public API lands (5.2).
