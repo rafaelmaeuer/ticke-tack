@@ -5,7 +5,7 @@
 > CI command used throughout ("the CI test command"): `xcodebuild test -project TickeTack.xcodeproj -scheme TickeTack -destination 'platform=macOS' CODE_SIGNING_ALLOWED=NO`. If hosted tests cannot load unsigned, task 1.1 switches the flag to `CODE_SIGN_IDENTITY=-` and the CI step, the README and task 6.1 use that final form.
 
 - [ ] 1. Foundation: Xcode project, CI, shared value types
-- [ ] 1.1 Create the app project with app and unit-test targets
+- [x] 1.1 Create the app project with app and unit-test targets
     - Create the Xcode project in the 16+ format with synchronized folders for the app sources and the tests, an app target and a hosted unit-test target, and a local package reference to the engine package linked into the app
     - Apply the build settings from the design: macOS 14 deployment target, arm64 only, Swift 6 language mode with complete concurrency checking, generated Info.plist with agent-app mode (no Dock icon, no app menu), hardened runtime and sandbox off, no entitlements, ad-hoc local signing, German development region, string extraction on
     - Add a shared scheme whose test action runs only the app's unit-test target, an empty String Catalog and an asset catalog with an empty app-icon set (no original assets)
@@ -182,3 +182,7 @@
     - Run every item available on the developer setup and record macOS version, date and result; mark items needing unavailable hardware or macOS versions as pending
     - Done when the checklist file exists and is linked from the README, every item has a result or "pending", and each failing item is either fixed and re-run to a pass, or recorded in the checklist as a known issue with a follow-up ticket reference
     - _Requirements: 1.2, 1.5, 1.6, 1.7, 1.8, 2.3, 3.5, 6.4, 7.4, 8.7, 9.6_
+
+## Implementation Notes
+
+- 1.1: hosted tests load unsigned → CI keeps `CODE_SIGNING_ALLOWED=NO`. Synchronized folders: new files in TickeTack/ and TickeTackTests/ need no pbxproj edits. Use `-derivedDataPath` outside the repo. Placeholder MenuBarExtra in TickeTackApp.swift is replaced in 4.4/5.2.
