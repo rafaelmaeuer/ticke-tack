@@ -62,7 +62,7 @@
     - _Boundary: ScreenProviding, SystemScreenProvider, ScreenSelection, OverlayPlan_
     - _Requirements: 1.1, 3.1, 3.2, 3.3, 3.4, 3.5, 3.7_
 
-- [ ] 2.5 (P) Implement overlay layout, font resolution and the debouncer
+- [x] 2.5 (P) Implement overlay layout, font resolution and the debouncer
     - Test first: insets for a screen with a top menu bar and a bottom Dock, and for a side Dock, equal the visible-frame offsets plus the 48 pt margin; the maximum text width is never negative
     - Test first: no family and an unknown family resolve to the light system font; an installed family is reported installed and appears in the sorted family list
     - Test first: three debounced calls within the delay run the action once; a call after the delay runs again
@@ -191,3 +191,4 @@
 - 2.2: SystemTimeEventMonitor has no deinit cleanup — owner (5.1 coordinator) must call stop(); coordinator also calls NSTimeZone.resetSystemTimeZone() on .timeZoneChanged. workspaceCenter has no default: pass NSWorkspace.shared.notificationCenter.
 - 2.3: TestDefaults(suiteName:) needs a FIXED suite name per suite type and the suite must be `@Suite(.serialized)`; it empties the domain on init/deinit (UUID suites leak plist files via cfprefsd). Variant validated only on load; setter writes through; `resetVariant()` for runtime fallback.
 - 2.4: `ScreenDescriptor.isMain` = CGMainDisplayID (menu-bar display, not NSScreen.main). `FakeScreenProvider.connectedScreens` is mutable for reconnect tests; `ScreenDescriptor.fake(id:name:isMain:)` helper in Support. Real-screen tests skip when NSScreen.screens is empty.
+- 2.5: Debouncer has optional `sleep:` init param (tests use ManualSleeper in DebouncerTests.swift — move to Support/ if reused); no deinit cancel, a pending action still runs after release (owner is long-lived). FontResolver hides "."-prefixed system families; installed family uses weight 5 (regular).
