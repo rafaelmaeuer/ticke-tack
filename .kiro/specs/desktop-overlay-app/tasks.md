@@ -29,7 +29,7 @@
     - _Requirements: 3.7, 4.2, 4.3, 4.4, 4.9_
 
 - [ ] 2. Core: models, pure logic and system adapters
-- [ ] 2.1 (P) Implement minute arithmetic, the one-shot scheduler and the minute clock
+- [x] 2.1 (P) Implement minute arithmetic, the one-shot scheduler and the minute clock
     - Test first: start of minute drops seconds; next boundary is strictly later and exactly one minute after the start of the current minute
     - Test first with a fake scheduler (in the test support folder) and a controllable "now": starting schedules the next boundary; firing advances the current minute; refreshing after a simulated clock jump sets the new minute and reschedules; repeated refreshes within one minute leave the current minute unchanged and keep a single pending schedule
     - Implement the timer-backed scheduler as a one-shot timer on the main run loop with 0.1 s tolerance, entering main-actor isolation explicitly; never more than one pending timer
@@ -187,3 +187,4 @@
 
 - 1.1: hosted tests load unsigned → CI keeps `CODE_SIGNING_ALLOWED=NO`. Synchronized folders: new files in TickeTack/ and TickeTackTests/ need no pbxproj edits. Use `-derivedDataPath` outside the repo. Placeholder MenuBarExtra in TickeTackApp.swift is replaced in 4.4/5.2.
 - 1.3: RGBAColor clamps on init/decode only (components are `var` per design); TextStyle.fontSize clamps via didSet. ScreenDescriptor/LoginItemStatus tests live in TextStyleTests.swift (may move later).
+- 2.1: MinuteClock seeds currentMinute in init (readable before start()); refresh() is idempotent and re-arms only while running. Test helpers TimeBox/ChangeCounter live in MinuteClockTests.swift — move to Support/ if reused. design.md "ScheduledTick token" comment is stale (contract has schedule/cancel only).
