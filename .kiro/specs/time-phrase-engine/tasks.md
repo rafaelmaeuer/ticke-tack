@@ -17,7 +17,7 @@
     - Done when 7 fixture files exist with exactly 1440 minute keys and non-empty sorted phrase sets each, rerunning the script produces byte-identical files, the script passes the repository Prettier check, and the package still builds
     - _Requirements: 3.4, 7.1, 7.3, 7.4_
 
-- [ ] 1.3 Build the fixture loader and the counting random source
+- [x] 1.3 Build the fixture loader and the counting random source
     - Add the fixture model and a loader that reads a variant's fixture from the test bundle
     - Add a counting random source that wraps another random source and reports how many values were drawn
     - Done when a test loads every fixture through the loader (1440 entries each) and a test shows the counting source reports the exact number of draws
@@ -149,3 +149,4 @@
 
 - 1.1: placeholder `EnginePackage` (EnginePackage.swift + PackageSmokeTests.swift) exists only for the smoke test; remove both once the real public API lands (5.2).
 - 1.2: fixtures are bundled with `.copy("Fixtures")` → load via `Bundle.module.url(forResource: id, withExtension: "json", subdirectory: "Fixtures")`; JSON is Prettier-formatted (pre-commit runs Prettier on JSON).
+- 1.3: `ReferenceFixture.load(_:)` takes a String id; switch to `VariantID` once 2.4 lands. `CountingRandomNumberGenerator` is test-only (Tests/…/Support).
