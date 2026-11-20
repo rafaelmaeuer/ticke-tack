@@ -4,7 +4,7 @@
 >
 > CI command used throughout ("the CI test command"): `xcodebuild test -project TickeTack.xcodeproj -scheme TickeTack -destination 'platform=macOS' CODE_SIGNING_ALLOWED=NO`. If hosted tests cannot load unsigned, task 1.1 switches the flag to `CODE_SIGN_IDENTITY=-` and the CI step, the README and task 6.1 use that final form.
 
-- [ ] 1. Foundation: Xcode project, CI, shared value types
+- [x] 1. Foundation: Xcode project, CI, shared value types
 - [x] 1.1 Create the app project with app and unit-test targets
     - Create the Xcode project in the 16+ format with synchronized folders for the app sources and the tests, an app target and a hosted unit-test target, and a local package reference to the engine package linked into the app
     - Apply the build settings from the design: macOS 14 deployment target, arm64 only, Swift 6 language mode with complete concurrency checking, generated Info.plist with agent-app mode (no Dock icon, no app menu), hardened runtime and sandbox off, no entitlements, ad-hoc local signing, German development region, string extraction on
@@ -22,7 +22,7 @@
     - Done when the workflow diff touches only the app build-and-test step, its command is identical to the locally passing command from 1.1, and the README build/run section describes the app
     - _Requirements: 9.4, 9.5_
 
-- [ ] 1.3 Implement the shared value types
+- [x] 1.3 Implement the shared value types
     - Test first: the nine text positions map to distinct frame alignments and matching text alignments; colors clamp components to 0…1 and survive a JSON round trip; the monitor selection (all displays, or one display with id and last known name) survives a JSON round trip; the default text style is system font, 64 pt, opaque white, top-leading, and the size range is 12…200
     - Also add the screen description value (display ID, name, frame, visible frame, main flag) and the four-state login item status
     - Done when the value-type tests pass and all six types are concurrency-safe values usable by every later task
@@ -186,3 +186,4 @@
 ## Implementation Notes
 
 - 1.1: hosted tests load unsigned → CI keeps `CODE_SIGNING_ALLOWED=NO`. Synchronized folders: new files in TickeTack/ and TickeTackTests/ need no pbxproj edits. Use `-derivedDataPath` outside the repo. Placeholder MenuBarExtra in TickeTackApp.swift is replaced in 4.4/5.2.
+- 1.3: RGBAColor clamps on init/decode only (components are `var` per design); TextStyle.fontSize clamps via didSet. ScreenDescriptor/LoginItemStatus tests live in TextStyleTests.swift (may move later).
