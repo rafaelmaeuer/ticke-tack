@@ -53,7 +53,7 @@
     - _Boundary: VariantID, VariantInfo, PhraseError_
     - _Requirements: 5.5, 6.2, 6.3_
 
-- [ ] 3. Variant data model and composition
+- [x] 3. Variant data model and composition
 - [x] 3.1 Implement the variant definition model
     - Test first (template rule, softening-word table and definition tests): template rules match by displayed minute and fuzzy factor with absent constraints meaning any; the first matching rule wins; minute-word overrides apply only to their hour indices; softening-word lists keep order, duplicates and empty entries
     - Implement the variant definition with hour words, minute words, minute-word overrides, softening-word table, special cases by wall-clock time, rollover threshold and ordered template rules
@@ -69,7 +69,7 @@
     - _Depends: 1.3, 2.2_
     - _Requirements: 3.1, 3.2, 3.3, 3.5, 3.6, 4.1, 4.2, 4.4, 4.5_
 
-- [ ] 3.3 Add the shared definition-versus-fixture check
+- [x] 3.3 Add the shared definition-versus-fixture check
     - Add a test helper that compares, for all 1440 minutes, the composer's possible phrases of one variant definition with that variant's fixture and reports every differing minute with expected and actual sets
     - Done when a test shows the helper reports a deliberately wrong hand-written definition with the differing minutes listed, and reports nothing when expected and actual agree
     - _Requirements: 4.5, 7.1, 7.2_
@@ -153,3 +153,4 @@
 - 2.3: `PhraseTemplate.render(preposition:minutes:hour:)` keeps whitespace as-is; composer (3.2) must call render then `normalizeWhitespace`. Shipped templates only use p/m/h tokens.
 - 3.1: lookups live on `VariantDefinition` (`specialCase(at:)`, `templateRule(for:)`, `minuteWord(forDisplayedMinute:hourIndex:)`, `hourWord(forHourIndex:)`); composer (3.2) must call them and map nil → "". de5 override = hourIndices [1, 8, 11] on displayed index.
 - 3.2: composer draws once per phrase (JS draws per `{{ p }}` occurrence; identical since no shipped template repeats `{{ p }}`). `PhraseComposer.possiblePhrases` mirrors fixture phrase sets; missing rule/word degrades to ""/literal spacing — 5.1 validation must prevent it.
+- 3.3: per-variant tests call `ReferenceFixture.load(.deX).expectMatches(definition)` (Support/ReferenceFixture.swift); report lists missing/unexpected phrases per minute.
