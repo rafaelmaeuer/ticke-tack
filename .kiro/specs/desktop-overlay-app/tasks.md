@@ -54,7 +54,7 @@
     - _Boundary: SettingsStore_
     - _Requirements: 1.10, 3.4, 4.2, 4.7, 4.9, 5.3, 5.4, 8.4, 8.5, 8.6_
 
-- [ ] 2.4 (P) Implement screen providing, screen selection and the overlay plan
+- [x] 2.4 (P) Implement screen providing, screen selection and the overlay plan
     - Test first with a fake screen provider (in the test support folder): all displays selects every screen; a connected single display selects only it; a missing single display falls back to the main screen, or the first screen when none is marked main; no screens yields none
     - Test first: the overlay plan creates new display IDs, updates kept ones, removes vanished ones, and is empty for empty input
     - Implement the system screen provider reading display ID, localized name, frame, visible frame and main flag, skipping screens without a display number
@@ -190,3 +190,4 @@
 - 2.1: MinuteClock seeds currentMinute in init (readable before start()); refresh() is idempotent and re-arms only while running. Test helpers TimeBox/ChangeCounter live in MinuteClockTests.swift — move to Support/ if reused. design.md "ScheduledTick token" comment is stale (contract has schedule/cancel only).
 - 2.2: SystemTimeEventMonitor has no deinit cleanup — owner (5.1 coordinator) must call stop(); coordinator also calls NSTimeZone.resetSystemTimeZone() on .timeZoneChanged. workspaceCenter has no default: pass NSWorkspace.shared.notificationCenter.
 - 2.3: TestDefaults(suiteName:) needs a FIXED suite name per suite type and the suite must be `@Suite(.serialized)`; it empties the domain on init/deinit (UUID suites leak plist files via cfprefsd). Variant validated only on load; setter writes through; `resetVariant()` for runtime fallback.
+- 2.4: `ScreenDescriptor.isMain` = CGMainDisplayID (menu-bar display, not NSScreen.main). `FakeScreenProvider.connectedScreens` is mutable for reconnect tests; `ScreenDescriptor.fake(id:name:isMain:)` helper in Support. Real-screen tests skip when NSScreen.screens is empty.
