@@ -2,7 +2,7 @@
 
 Native Swift/SwiftUI rewrite of the TICKE-TACK word-clock app for macOS.
 
-The original app (v1.8) ships only as an x86_64 binary and stops running when Rosetta 2 is removed in macOS 28. This rewrite targets a Universal binary (Apple silicon and Intel).
+The original app (v1.8) ships only as an x86_64 binary and stops running when Rosetta 2 is removed in macOS 28. This rewrite targets Apple silicon (arm64) on macOS 14 Sonoma or later.
 
 > **Status:** project setup. The app scope (word clock, themes, languages, alarms, login item, screensaver) is defined through specs in `.kiro/specs/`.
 
@@ -46,9 +46,21 @@ Place the original `TICKE-TACK.app` in `original/` to use it as a behavior refer
 # Lint
 git ls-files -z '*.swift' | xargs -0 xcrun swift-format lint --strict --configuration .swift-format
 
-# Build and run tests
-xcodebuild test -scheme TickeTack -destination 'platform=macOS'
+# App: build and run the app tests (same command as CI)
+xcodebuild test -project TickeTack.xcodeproj -scheme TickeTack -destination 'platform=macOS' CODE_SIGNING_ALLOWED=NO
+
+# Engine: run the Time Phrase Engine package tests
+swift test --package-path Packages/TimePhraseEngine
 ```
+
+### Run the app
+
+```bash
+xcodebuild build -project TickeTack.xcodeproj -scheme TickeTack -destination 'platform=macOS' -derivedDataPath build
+open build/Build/Products/Debug/TickeTack.app
+```
+
+Or open `TickeTack.xcodeproj` in Xcode and run the `TickeTack` scheme.
 
 ---
 
@@ -56,10 +68,10 @@ xcodebuild test -scheme TickeTack -destination 'platform=macOS'
 
 This repo uses a **main-only** flow: feature branches open PRs against `main`, and every merge is a release.
 
-| Workflow           | Runs on                         | Does                                              |
-| ------------------ | ------------------------------- | ------------------------------------------------- |
-| `build-main.yml`   | Feature pushes, PRs to `main`   | Lint, build, test; version gate on PRs            |
-| `release-main.yml` | Push to `main`                  | GitHub Release `vX.X.X` from `CHANGELOG.md`       |
+| Workflow           | Runs on                       | Does                                        |
+| ------------------ | ----------------------------- | ------------------------------------------- |
+| `build-main.yml`   | Feature pushes, PRs to `main` | Lint, build, test; version gate on PRs      |
+| `release-main.yml` | Push to `main`                | GitHub Release `vX.X.X` from `CHANGELOG.md` |
 
 Each PR owns one versioned section `## [X.X.X] - YYYY-MM-DD (summary)` at the top of `CHANGELOG.md` — there is no `## [Unreleased]` section. The version must be higher than the latest `v*` tag. Make `ci-success` the required status check in the branch protection for `main`.
 

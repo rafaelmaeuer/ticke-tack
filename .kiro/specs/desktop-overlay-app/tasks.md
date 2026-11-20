@@ -15,7 +15,7 @@
     - Requires the engine package manifest from `time-phrase-engine` task 1.1
     - _Requirements: 6.5, 9.1, 9.2, 9.5_
 
-- [ ] 1.2 Point the CI app build step at the project and update the README
+- [x] 1.2 Point the CI app build step at the project and update the README
     - In the app build-and-test step of the main CI workflow, use the final CI test command from 1.1 inside the existing Xcode-project guard and skip message; leave the engine test step (placed before this step), lint step, version gate and summary job untouched
     - Remove the step's `Package.swift` → `swift test` fallback branch: the repository has no root `Package.swift` and the engine has its own test step
     - Update the README: arm64 and macOS 14 target instead of a Universal binary and how to build and run the app with the same command, plus the engine test command `swift test --package-path Packages/TimePhraseEngine` (the checklist link is added in 6.2)
