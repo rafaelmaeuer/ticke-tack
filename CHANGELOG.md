@@ -9,6 +9,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [0.2.0] - 2026-11-20 (Time phrase engine)
+
+### Added
+
+- Time phrase engine package with all seven German variants of the original
+- Golden fixtures from the original phrases to verify the engine output
+- Specs and steering for the phrase engine and the overlay app
+
 ## [0.1.0] - 2026-11-20 (Project setup)
 
 ### Added

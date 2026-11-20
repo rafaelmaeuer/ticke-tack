@@ -41,4 +41,4 @@ The work splits into a pure, data-driven phrase engine and a thin menu-bar app t
 
 ## Future (not in this round)
 
-- additional-languages -- Port the 38 non-German languages from the original (per-language hour-rollover thresholds, multiple templates, grammar tables, RTL and CJK typography) onto the engine.
+- additional-languages -- Port the 38 non-German languages from the original (per-language hour-rollover thresholds, multiple templates, grammar tables, RTL and CJK typography) onto the engine. Note: the composer draws the softening word once per phrase (the original drew per `{{ p }}`), so add a validation that each template has at most one `{{ p }}`, and watch the fidelity-suite runtime (~18 s of the 30 s budget with German only).

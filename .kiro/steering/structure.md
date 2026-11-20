@@ -10,7 +10,7 @@ Layered by responsibility, with the pure phrase engine isolated in its own Swift
 
 **Location**: `Packages/TimePhraseEngine/`
 **Purpose**: Fuzzy time model, variant data and phrase rendering. Public API is small: a variant catalog and a function from date + variant to phrase.
-**Example**: `Sources/TimePhraseEngine/FuzzyTime.swift`, `Sources/TimePhraseEngine/Variants/GermanStandard.swift`, `Tests/TimePhraseEngineTests/GermanStandardTests.swift`
+**Example**: `Sources/TimePhraseEngine/FuzzyTime.swift`, `Sources/TimePhraseEngine/Variants/GermanStandard.swift`, `Tests/TimePhraseEngineTests/Variants/GermanStandardTests.swift`
 **Dev tools**: `Tools/` holds dev-only scripts (e.g. fixture generation from the original JS); never part of the built module.
 
 ### App Target
