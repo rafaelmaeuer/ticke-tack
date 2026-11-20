@@ -133,14 +133,14 @@
     - _Depends: 5.1_
     - _Requirements: 2.1, 2.2, 2.3, 2.4, 2.5, 5.5, 6.5_
 
-- [ ] 6. Validation: fidelity and quality gates
+- [x] 6. Validation: fidelity and quality gates
 - [x] 6.1 Run the full fidelity suite through the public API
     - In the fidelity test file, for every catalog variant and all 1440 minutes, assert the possible phrases equal the fixture set
     - For every minute, assert phrases from a fixed range of seeds through the public facade are always in the fixture set and together cover every fixture phrase
     - Done when the complete engine test suite passes twice in a row with identical results and without the original app folder or network access
     - _Requirements: 3.4, 4.5, 7.1, 7.2, 7.3, 7.4_
 
-- [ ] 6.2 Check the quality gates
+- [x] 6.2 Check the quality gates
     - Check-only gate: run strict swift-format lint, a warnings-free build in Swift 6 language mode, and a review that every non-private type and function has a `///` doc comment, as the tech steering requires (the lint configuration does not enforce this rule)
     - Done when lint and build report no findings and the review lists no undocumented non-private type or function; any finding goes back to the task that owns the file
     - _Requirements: 2.5, 6.2_

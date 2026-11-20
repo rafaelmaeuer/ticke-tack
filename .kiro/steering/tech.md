@@ -31,7 +31,7 @@ Apple frameworks only — Foundation, SwiftUI, AppKit, ServiceManagement (`SMApp
 ### Code Quality
 
 - `swift-format` (bundled with Xcode), config in `.swift-format`: 4 spaces, 120 columns, lint runs strict in CI.
-- `///` doc comments on non-private types and functions; comments explain why, not what.
+- `///` doc comments on non-private types and functions (`@Test` case functions excepted — their names and the suite doc describe them); comments explain why, not what.
 - Views stay thin: state and logic live in `@Observable` models.
 
 ### Testing
