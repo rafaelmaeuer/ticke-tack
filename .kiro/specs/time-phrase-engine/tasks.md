@@ -100,7 +100,7 @@
     - _Depends: 3.3_
     - _Requirements: 3.4, 5.1, 5.2, 6.3_
 
-- [ ] 4.4 (P) Author the Platt variant
+- [x] 4.4 (P) Author the Platt variant
     - Re-type `de5` data verbatim with the consonant minute table as base and the vowel minute table as override for displayed hours one, eight and eleven
     - Test first: minute 25 uses "half" before "een", "acht" and "ölben" and "halwi" otherwise; the exact softening list contains only the empty word; fidelity against its fixture
     - Done when the Platt test file passes with no differing minute
