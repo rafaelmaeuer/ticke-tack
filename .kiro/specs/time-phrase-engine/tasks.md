@@ -1,6 +1,6 @@
 # Implementation Plan
 
-- [ ] 1. Foundation: package, CI, reference fixtures and test support
+- [x] 1. Foundation: package, CI, reference fixtures and test support
 - [x] 1.1 Set up the engine package and run its tests in CI
     - Create the local engine package for macOS 14 in Swift 6 language mode with one library product and one test target (no resource declaration yet)
     - Add a minimal placeholder source and one Swift Testing smoke test so the package builds and tests run
@@ -23,7 +23,7 @@
     - Done when a test loads every fixture through the loader (1440 entries each) and a test shows the counting source reports the exact number of draws
     - _Requirements: 4.4, 7.1, 7.3_
 
-- [ ] 2. Core value types
+- [x] 2. Core value types
 - [x] 2.1 (P) Implement the wall-clock and fuzzy time model
     - Test first: the same instant in UTC, Berlin and Los Angeles gives the local hour; seconds are ignored; Berlin DST change days map to local wall-clock time
     - Test first: all 60 minutes give the expected displayed minute and fuzzy factor; rollover past thresholds 12 and 22; hour 23 rolls to the twelve index; hours 0 and 12 map to the twelve index
@@ -46,7 +46,7 @@
     - _Boundary: PhraseTemplate_
     - _Requirements: 3.2, 3.3, 4.4_
 
-- [ ] 2.4 (P) Implement the public identity types
+- [x] 2.4 (P) Implement the public identity types
     - Test first: variant identifiers keep their raw code, encode and decode as a single string, and offer constants for the 7 original codes; the unknown-variant error carries the identifier
     - Implement the variant identifier, the catalog entry with display name and sample phrase, and the phrase error, with doc comments on all public API
     - Done when the identity tests pass and all three types are public and concurrency-safe
