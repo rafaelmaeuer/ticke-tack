@@ -152,7 +152,7 @@
     - _Depends: 2.2, 3.2_
     - _Requirements: 1.1, 1.4, 2.3, 2.4, 2.5, 2.6, 2.7, 3.8, 8.5_
 
-- [ ] 5.2 Wire the app delegate, test-host guard and app scenes
+- [x] 5.2 Wire the app delegate, test-host guard and app scenes
     - App delegate creates the production coordinator and starts it at launch, stops it at termination; the app keeps running with the settings window closed
     - When the process runs as a unit-test host, do not construct the production coordinator at all (no standard defaults, no login item status read, no timer, no windows); the menu bar label is static and the settings scene and menu content render only when a coordinator exists
     - Show the menu bar item with a system symbol, the menu from 4.4 and the settings scene
@@ -200,3 +200,4 @@
 - 4.3: catalog strings for 5.3: "Monitorauswahl", "Alle Monitore", "%@ (nicht verbunden)", "TickeTack beim Anmelden öffnen", "Das Öffnen beim Anmelden muss in den Systemeinstellungen erlaubt werden.", "Systemeinstellungen öffnen", "Fehler: %@". Construct as `GeneralSettingsView(settings:loginItem:screenProvider:)`.
 - 4.4: catalog strings for 5.3: "TickeTack Einstellungen", "Design", "Sprache", "Allgemein", "Einstellungen…", "TickeTack beenden". `Settings` scene not added yet (5.2) — `openSettings()` no-ops until then. Window title via .navigationTitle may be overridden by tab name in a Settings scene: verify in the launched app (5.2/6.2).
 - 5.1: AppDelegate must hold the coordinator STRONGLY (closures are weak) and call `stop()` in applicationWillTerminate. Never call `AppCoordinator.production()` in the test host (reads .standard defaults + SMAppService status). Scenes use `coordinator.settings/.loginItem/.screens`.
+- 5.2: launch verified (UIElement, one full-screen window at desktop+1, clean quit). Deferred to 6.2 manual checklist (no Screen Recording permission for automated screenshots): phrase visibly rendered, desktop icons clickable, menu Einstellungen…/Beenden actions, settings restored after relaunch, settings window title.
