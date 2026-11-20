@@ -118,7 +118,7 @@
     - _Boundary: DesignSettingsView, PositionPicker_
     - _Requirements: 4.1, 4.2, 4.3, 4.4, 4.7, 8.4, 8.7_
 
-- [ ] 4.2 (P) Build the language tab
+- [x] 4.2 (P) Build the language tab
     - List all engine variants in catalog order with display name and sample phrase, mark and store the selection, and give each row an accessibility label combining name and sample
     - Test first: the tab hosted with an isolated settings store lists rows whose count and order equal the engine's `VariantCatalog.all` (no hard-coded count); selecting a row updates the store's variant
     - Done when the language tab tests pass
