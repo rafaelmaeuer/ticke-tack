@@ -44,7 +44,7 @@
     - _Boundary: SystemTimeEventMonitor_
     - _Requirements: 2.3, 2.4, 2.5, 2.6_
 
-- [ ] 2.3 (P) Implement the persisted settings store
+- [x] 2.3 (P) Implement the persisted settings store
     - Add a test helper that provides a fresh, isolated user-defaults domain per test and removes it afterwards
     - Test first: an empty store yields standard German (`de2`), the default style and all displays; every setting survives a new store instance on the same defaults; an unknown variant, undecodable color or selection, and font sizes 500 and 3 each fall back to default or clamp while the other settings keep their values; setters write immediately; an absent single-display selection is kept; resetting the variant restores `de2`
     - Validate the variant against the engine's catalog only when the store loads; the variant setter writes any identifier through unvalidated (runtime fallback belongs to the phrase provider); never touch the shared standard defaults in logic or tests
@@ -189,3 +189,4 @@
 - 1.3: RGBAColor clamps on init/decode only (components are `var` per design); TextStyle.fontSize clamps via didSet. ScreenDescriptor/LoginItemStatus tests live in TextStyleTests.swift (may move later).
 - 2.1: MinuteClock seeds currentMinute in init (readable before start()); refresh() is idempotent and re-arms only while running. Test helpers TimeBox/ChangeCounter live in MinuteClockTests.swift — move to Support/ if reused. design.md "ScheduledTick token" comment is stale (contract has schedule/cancel only).
 - 2.2: SystemTimeEventMonitor has no deinit cleanup — owner (5.1 coordinator) must call stop(); coordinator also calls NSTimeZone.resetSystemTimeZone() on .timeZoneChanged. workspaceCenter has no default: pass NSWorkspace.shared.notificationCenter.
+- 2.3: TestDefaults(suiteName:) needs a FIXED suite name per suite type and the suite must be `@Suite(.serialized)`; it empties the domain on init/deinit (UUID suites leak plist files via cfprefsd). Variant validated only on load; setter writes through; `resetVariant()` for runtime fallback.

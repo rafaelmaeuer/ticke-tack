@@ -1,0 +1,230 @@
+import Foundation
+import Testing
+import TimePhraseEngine
+
+@testable import TickeTack
+
+/// Verifies defaults, persistence, per-key validation and observation of `SettingsStore`
+/// (requirements 1.10, 3.4, 4.2, 4.7, 4.9, 5.3, 5.4, 8.4–8.6).
+@MainActor @Suite(.serialized) struct SettingsStoreTests {
+    private let testDefaults: TestDefaults
+    private var defaults: UserDefaults { testDefaults.defaults }
+
+    private static let customStyle = TextStyle(
+        fontFamily: "Helvetica Neue",
+        fontSize: 120,
+        color: RGBAColor(red: 0.2, green: 0.4, blue: 0.6, opacity: 0.8),
+        position: .bottomTrailing
+    )
+    private static let customSelection = MonitorSelection.display(id: 4_280_324, name: "LG UltraFine")
+
+    init() throws {
+        testDefaults = try TestDefaults(suiteName: "TickeTackTests.SettingsStore")
+    }
+
+    private func makeStore() -> SettingsStore {
+        SettingsStore(defaults: defaults)
+    }
+
+    private func storeCustomSettings() {
+        let store = makeStore()
+        store.variant = .de3
+        store.textStyle = Self.customStyle
+        store.monitorSelection = Self.customSelection
+    }
+
+    // MARK: Defaults
+
+    @Test func anEmptyStoreUsesTheDecidedDefaults() {
+        let store = makeStore()
+        #expect(SettingsStore.defaultVariant == .de2)
+        #expect(store.variant == .de2)
+        #expect(store.textStyle == .default)
+        #expect(store.textStyle.fontFamily == nil)
+        #expect(store.textStyle.fontSize == 64)
+        #expect(store.textStyle.color == .white)
+        #expect(store.textStyle.position == .topLeading)
+        #expect(store.monitorSelection == .allDisplays)
+    }
+
+    // MARK: Persistence
+
+    @Test func everySettingSurvivesANewStoreInstance() {
+        storeCustomSettings()
+        let restored = makeStore()
+        #expect(restored.variant == .de3)
+        #expect(restored.textStyle == Self.customStyle)
+        #expect(restored.monitorSelection == Self.customSelection)
+    }
+
+    @Test func settersWriteImmediatelyInTheDocumentedFormat() throws {
+        let store = makeStore()
+
+        store.variant = .de7
+        #expect(defaults.string(forKey: "variant") == "de7")
+
+        store.textStyle = Self.customStyle
+        #expect(defaults.string(forKey: "fontFamily") == "Helvetica Neue")
+        #expect(defaults.double(forKey: "fontSize") == 120)
+        #expect(defaults.string(forKey: "textPosition") == "bottomTrailing")
+        let colorData = try #require(defaults.data(forKey: "textColor"))
+        #expect(try JSONDecoder().decode(RGBAColor.self, from: colorData) == Self.customStyle.color)
+
+        store.monitorSelection = Self.customSelection
+        let selectionData = try #require(defaults.data(forKey: "monitorSelection"))
+        #expect(try JSONDecoder().decode(MonitorSelection.self, from: selectionData) == Self.customSelection)
+    }
+
+    @Test func choosingTheSystemFontRemovesTheStoredFamily() {
+        let store = makeStore()
+        store.textStyle = Self.customStyle
+        store.textStyle.fontFamily = nil
+        #expect(defaults.object(forKey: "fontFamily") == nil)
+        #expect(makeStore().textStyle.fontFamily == nil)
+    }
+
+    @Test func aStyleSizeSetOutOfRangeIsStoredClamped() {
+        let store = makeStore()
+        store.textStyle.fontSize = 500
+        #expect(store.textStyle.fontSize == 200)
+        #expect(defaults.double(forKey: "fontSize") == 200)
+    }
+
+    @Test func anAbsentSingleDisplaySelectionIsKept() {
+        let absent = MonitorSelection.display(id: 999_999, name: "Nicht verbunden")
+        makeStore().monitorSelection = absent
+        #expect(makeStore().monitorSelection == absent)
+    }
+
+    // MARK: Validation at load
+
+    @Test func anUnknownStoredVariantFallsBackToDe2AndIsRewritten() {
+        storeCustomSettings()
+        defaults.set("xx-unknown", forKey: "variant")
+        let store = makeStore()
+        #expect(store.variant == .de2)
+        #expect(defaults.string(forKey: "variant") == "de2")
+        #expect(store.textStyle == Self.customStyle)
+        #expect(store.monitorSelection == Self.customSelection)
+    }
+
+    @Test func anUndecodableColorFallsBackToWhiteWhileOtherSettingsKeepTheirValues() {
+        storeCustomSettings()
+        defaults.set(Data("not json".utf8), forKey: "textColor")
+        let store = makeStore()
+        #expect(store.textStyle.color == .white)
+        #expect(store.textStyle.fontFamily == Self.customStyle.fontFamily)
+        #expect(store.textStyle.fontSize == Self.customStyle.fontSize)
+        #expect(store.textStyle.position == Self.customStyle.position)
+        #expect(store.variant == .de3)
+        #expect(store.monitorSelection == Self.customSelection)
+        #expect(makeStore().textStyle.color == .white)
+    }
+
+    @Test func anUndecodableSelectionFallsBackToAllDisplaysWhileOtherSettingsKeepTheirValues() {
+        storeCustomSettings()
+        defaults.set(Data(#"{"someDisplay":{}}"#.utf8), forKey: "monitorSelection")
+        let store = makeStore()
+        #expect(store.monitorSelection == .allDisplays)
+        #expect(store.variant == .de3)
+        #expect(store.textStyle == Self.customStyle)
+        #expect(makeStore().monitorSelection == .allDisplays)
+    }
+
+    @Test func anUnknownPositionFallsBackToTopLeadingWhileOtherSettingsKeepTheirValues() {
+        storeCustomSettings()
+        defaults.set("middle", forKey: "textPosition")
+        let store = makeStore()
+        #expect(store.textStyle.position == .topLeading)
+        #expect(store.textStyle.fontSize == Self.customStyle.fontSize)
+        #expect(store.variant == .de3)
+        #expect(defaults.string(forKey: "textPosition") == "topLeading")
+    }
+
+    @Test func anEmptyFontFamilyFallsBackToTheSystemFont() {
+        storeCustomSettings()
+        defaults.set("", forKey: "fontFamily")
+        let store = makeStore()
+        #expect(store.textStyle.fontFamily == nil)
+        #expect(store.textStyle.fontSize == Self.customStyle.fontSize)
+        #expect(defaults.object(forKey: "fontFamily") == nil)
+    }
+
+    @Test(arguments: [(500.0, 200.0), (3.0, 12.0)])
+    func anOutOfRangeStoredSizeIsClampedWhileOtherSettingsKeepTheirValues(stored: Double, expected: Double) {
+        storeCustomSettings()
+        defaults.set(stored, forKey: "fontSize")
+        let store = makeStore()
+        #expect(store.textStyle.fontSize == expected)
+        #expect(defaults.double(forKey: "fontSize") == expected)
+        #expect(store.textStyle.color == Self.customStyle.color)
+        #expect(store.textStyle.position == Self.customStyle.position)
+        #expect(store.variant == .de3)
+        #expect(store.monitorSelection == Self.customSelection)
+    }
+
+    @Test func aNonNumericStoredSizeFallsBackTo64() {
+        storeCustomSettings()
+        defaults.set("big", forKey: "fontSize")
+        let store = makeStore()
+        #expect(store.textStyle.fontSize == 64)
+        #expect(store.variant == .de3)
+    }
+
+    // MARK: Variant at runtime
+
+    @Test func settingAVariantTheCatalogDoesNotKnowIsStoredAsGiven() {
+        let unknown = VariantID(rawValue: "xx-unknown")
+        #expect(VariantCatalog.info(for: unknown) == nil)
+        let store = makeStore()
+        store.variant = unknown
+        #expect(store.variant == unknown)
+        #expect(defaults.string(forKey: "variant") == "xx-unknown")
+    }
+
+    @Test func resettingTheVariantRestoresDe2() {
+        let store = makeStore()
+        store.variant = VariantID(rawValue: "xx-unknown")
+        store.resetVariant()
+        #expect(store.variant == .de2)
+        #expect(defaults.string(forKey: "variant") == "de2")
+    }
+
+    // MARK: Observation
+
+    @Test func observersAreNotifiedWhenTheVariantChanges() async {
+        let store = makeStore()
+        await confirmation { changed in
+            withObservationTracking {
+                _ = store.variant
+            } onChange: {
+                changed()
+            }
+            store.variant = .de5
+        }
+    }
+
+    @Test func observersAreNotifiedWhenTheTextStyleChanges() async {
+        let store = makeStore()
+        await confirmation { changed in
+            withObservationTracking {
+                _ = store.textStyle
+            } onChange: {
+                changed()
+            }
+            store.textStyle.position = .center
+        }
+    }
+
+    @Test func observersAreNotifiedWhenTheMonitorSelectionChanges() async {
+        let store = makeStore()
+        await confirmation { changed in
+            withObservationTracking {
+                _ = store.monitorSelection
+            } onChange: {
+                changed()
+            }
+            store.monitorSelection = Self.customSelection
+        }
+    }
+}
