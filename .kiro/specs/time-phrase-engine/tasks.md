@@ -83,7 +83,7 @@
     - _Depends: 3.3_
     - _Requirements: 1.6, 3.4, 5.1, 6.3_
 
-- [ ] 4.2 (P) Author the Schwäbisch variant
+- [x] 4.2 (P) Author the Schwäbisch variant
     - Re-type `de3` data verbatim, including threshold 12, the lowercase sentence start, repeated "etz" entries and the on-the-hour template without "Uhr"
     - Test first: possible phrases at an exact time include "etz" and the empty choice; fidelity against its fixture
     - Done when the Schwäbisch test file passes with no differing minute
