@@ -143,7 +143,7 @@
     - _Depends: 4.1, 4.2, 4.3_
     - _Requirements: 6.2, 6.3, 8.1_
 
-- [ ] 5. Integration
+- [x] 5. Integration
 - [x] 5.1 Build the coordinator with event routing and selection observation
     - Build the coordinator with injected dependencies plus a production factory that is the only place touching system singletons; start and stop all models and the overlay controller
     - Route every system time event to a clock refresh and phrase recompute, resetting the cached system time zone first on time zone changes; reconcile overlays when the monitor selection changes
@@ -162,7 +162,7 @@
     - _Depends: 4.4, 5.1_
     - _Requirements: 1.8, 6.1, 6.2, 6.3, 6.4, 6.5, 6.6, 8.5_
 
-- [ ] 5.3 Complete the German String Catalog
+- [x] 5.3 Complete the German String Catalog
     - Add every German menu, settings and error string used by the app explicitly to the String Catalog with German as the source language; this task is the only one that edits the catalog
     - Test first: the bundle's development localization is German and sample keys ("Einstellungen…", "TickeTack beenden", "Alle Monitore") looked up with a sentinel default value never return the sentinel
     - Done when the localization lookup tests pass for the sample keys and every German literal in the app sources has a catalog entry
@@ -201,3 +201,4 @@
 - 4.4: catalog strings for 5.3: "TickeTack Einstellungen", "Design", "Sprache", "Allgemein", "Einstellungen…", "TickeTack beenden". `Settings` scene not added yet (5.2) — `openSettings()` no-ops until then. Window title via .navigationTitle may be overridden by tab name in a Settings scene: verify in the launched app (5.2/6.2).
 - 5.1: AppDelegate must hold the coordinator STRONGLY (closures are weak) and call `stop()` in applicationWillTerminate. Never call `AppCoordinator.production()` in the test host (reads .standard defaults + SMAppService status). Scenes use `coordinator.settings/.loginItem/.screens`.
 - 5.2: launch verified (UIElement, one full-screen window at desktop+1, clean quit). Deferred to 6.2 manual checklist (no Screen Recording permission for automated screenshots): phrase visibly rendered, desktop icons clickable, menu Einstellungen…/Beenden actions, settings restored after relaunch, settings window title.
+- 5.3: new UI strings must be added to BOTH Localizable.xcstrings (manual, de translated) and LocalizationCatalogTests.allKeys. Prettier skips .xcstrings (--ignore-unknown).
