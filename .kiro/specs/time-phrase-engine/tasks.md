@@ -117,7 +117,7 @@
     - _Requirements: 3.4, 4.4, 5.1, 5.4, 6.3_
 
 - [ ] 5. Integration: catalog and public facade
-- [ ] 5.1 Register all variants in the catalog
+- [x] 5.1 Register all variants in the catalog
     - Test first: the catalog lists exactly 7 entries in the order `de`, `de2`, `de7`, `de5`, `de3`, `de4`, `de6` with the display names and sample phrases from the requirements; lookup returns the entry for known and nothing for unknown identifiers
     - Test first: structural validation of every registered definition (12 hour words, minute keys 5 to 55 in every table, non-empty softening lists, last template rule unconditional, no leftover placeholders, valid special-case times, special-case texts equal their whitespace-normalized form, catalog identifier equals definition identifier)
     - Implement the ordered catalog derived from the 7 definitions and the internal definition lookup, with doc comments on its public API
@@ -155,3 +155,4 @@
 - 3.2: composer draws once per phrase (JS draws per `{{ p }}` occurrence; identical since no shipped template repeats `{{ p }}`). `PhraseComposer.possiblePhrases` mirrors fixture phrase sets; missing rule/word degrades to ""/literal spacing — 5.1 validation must prevent it.
 - 3.3: per-variant tests call `ReferenceFixture.load(.deX).expectMatches(definition)` (Support/ReferenceFixture.swift); report lists missing/unexpected phrases per minute.
 - 4.1: variant files are `extension VariantDefinition { static let <name> }` in Sources/…/Variants/, tests in Tests/…/Variants/<Name>Tests.swift; data duplicated per file on purpose (independent variants).
+- 5.1: `VariantCatalog.definition(for:)` (internal) is the facade lookup; `all` derives from the same definitions array.
