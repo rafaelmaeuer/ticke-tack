@@ -61,7 +61,7 @@
     - _Depends: 2.1, 2.3, 2.4_
     - _Requirements: 1.6, 4.3, 5.2, 5.3, 5.4_
 
-- [ ] 3.2 Implement the phrase composer
+- [x] 3.2 Implement the phrase composer
     - Test first with small hand-written definitions: a special case wins over templates; minute 0 selects the on-the-hour rule; an empty softening word leaves no double space and a tab collapses to one space; before and after draw once, exact draws twice, templates without the softening word draw nothing (counting random source)
     - Test first: possible phrases list every distinct list entry, plus the empty choice for exact times
     - Implement resolution, the one-step and two-step softening-word choice, rendering, whitespace normalization and possible-phrase enumeration
@@ -152,3 +152,4 @@
 - 1.3: `ReferenceFixture.load(_:)` takes a String id; switch to `VariantID` once 2.4 lands. `CountingRandomNumberGenerator` is test-only (Tests/…/Support).
 - 2.3: `PhraseTemplate.render(preposition:minutes:hour:)` keeps whitespace as-is; composer (3.2) must call render then `normalizeWhitespace`. Shipped templates only use p/m/h tokens.
 - 3.1: lookups live on `VariantDefinition` (`specialCase(at:)`, `templateRule(for:)`, `minuteWord(forDisplayedMinute:hourIndex:)`, `hourWord(forHourIndex:)`); composer (3.2) must call them and map nil → "". de5 override = hourIndices [1, 8, 11] on displayed index.
+- 3.2: composer draws once per phrase (JS draws per `{{ p }}` occurrence; identical since no shipped template repeats `{{ p }}`). `PhraseComposer.possiblePhrases` mirrors fixture phrase sets; missing rule/word degrades to ""/literal spacing — 5.1 validation must prevent it.
