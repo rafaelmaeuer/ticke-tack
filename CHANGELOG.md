@@ -9,6 +9,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [0.3.0] - 2026-11-20 (Desktop overlay app)
+
+### Added
+
+- Menu bar app showing the time phrase on the desktop wallpaper of each display
+- Settings for font, size, color, position, variant and monitor selection
+- Launch at login and German user interface
+- Manual test checklist for desktop, display and system behavior
+
 ## [0.2.0] - 2026-11-20 (Time phrase engine)
 
 ### Added

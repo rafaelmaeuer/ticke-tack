@@ -208,4 +208,4 @@
 - 6.1: doc audit — only gap `OverlayWindow.init?(coder:)` now documented; no undocumented non-private declarations remain.
 - 6.1: built app arm64 only; no entitlements; no CODE_SIGN_ENTITLEMENTS; no .entitlements file.
 - 6.1: no files from original/ (no filename/shasum matches); only non-Swift files are two Contents.json + Localizable.xcstrings; AppIcon has no images.
-- 6.2: docs/manual-test-checklist.md — 6 automated items PASS on macOS 27.2.1; 42 pending (manual / second display / macOS 26). Before release a human must run the pending items; req 9.6 (macOS 26) unproven until section 13 runs.
+- 6.2: docs/manual-test-checklist.md — 6 automated items PASS on macOS 27.2.1; 46 pending (manual / second display / macOS 26). Before release a human must run the pending items; req 9.6 (macOS 26) unproven until section 13 runs.
