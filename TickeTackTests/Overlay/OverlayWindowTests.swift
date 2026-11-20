@@ -44,7 +44,8 @@ struct OverlayWindowTests {
     private func close(_ window: OverlayWindow) {
         window.close()
         #expect(!window.isVisible)
-        #expect(!NSApp.windows.contains { $0 is OverlayWindow && $0.isVisible })
+        // Only this test's window is checked: other suites may hold overlay windows open in parallel.
+        #expect(!NSApp.windows.contains { $0 === window && $0.isVisible })
     }
 
     // MARK: Window configuration
