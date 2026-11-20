@@ -74,7 +74,7 @@
     - Done when a test shows the helper reports a deliberately wrong hand-written definition with the differing minutes listed, and reports nothing when expected and actual agree
     - _Requirements: 4.5, 7.1, 7.2_
 
-- [ ] 4. Re-authored variant data
+- [x] 4. Re-authored variant data
 - [x] 4.1 (P) Author the regional and standard German variants
     - Re-type hour words, minute expressions, softening words, special cases and templates of `de` (threshold 12) and `de2` (threshold 22) from the behavior reference, with display names and sample phrases from the original language list
     - Test first: spot checks such as `de` 11:45 "dreiviertel zwölf", `de2` 11:45 "viertel vor zwölf" and 12:00 "Es ist Mittag."; fidelity of each definition against its fixture through the shared check
@@ -108,7 +108,7 @@
     - _Depends: 3.3_
     - _Requirements: 3.4, 5.1, 5.3, 6.3_
 
-- [ ] 4.5 (P) Author the Hessisch variant
+- [x] 4.5 (P) Author the Hessisch variant
     - Re-type `de7` data verbatim with its six templates as ordered rules (exact on-the-hour, on-the-hour, erum, glaasch, alleweil, jezz), keeping the tab and "schlach" in the exact on-the-hour template
     - Test first: template choice at wall-clock minutes :00, :01, :03, :06, :20 and :25 follows the rule order; no random draw for erum, glaasch and alleweil minutes; fidelity against its fixture
     - Done when the Hessisch test file passes with no differing minute
