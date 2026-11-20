@@ -1,0 +1,184 @@
+# Implementation Plan
+
+> Cross-spec prerequisite: tasks that call the phrase engine or its variant catalog need the `time-phrase-engine` public API (its tasks 5.1 and 5.2). Task 1.1 needs only the engine package manifest (engine task 1.1). Nothing under `Packages/TimePhraseEngine/` is created or changed by these tasks.
+>
+> CI command used throughout ("the CI test command"): `xcodebuild test -project TickeTack.xcodeproj -scheme TickeTack -destination 'platform=macOS' CODE_SIGNING_ALLOWED=NO`. If hosted tests cannot load unsigned, task 1.1 switches the flag to `CODE_SIGN_IDENTITY=-` and the CI step, the README and task 6.1 use that final form.
+
+- [ ] 1. Foundation: Xcode project, CI, shared value types
+- [ ] 1.1 Create the app project with app and unit-test targets
+    - Create the Xcode project in the 16+ format with synchronized folders for the app sources and the tests, an app target and a hosted unit-test target, and a local package reference to the engine package linked into the app
+    - Apply the build settings from the design: macOS 14 deployment target, arm64 only, Swift 6 language mode with complete concurrency checking, generated Info.plist with agent-app mode (no Dock icon, no app menu), hardened runtime and sandbox off, no entitlements, ad-hoc local signing, German development region, string extraction on
+    - Add a shared scheme whose test action runs only the app's unit-test target, an empty String Catalog and an asset catalog with an empty app-icon set (no original assets)
+    - Add a minimal app entry point with a placeholder menu bar item and one Swift Testing smoke test that imports the app module and the engine module
+    - Run the CI test command; if the hosted test bundle fails to load because the app is unsigned, switch to the ad-hoc signing form documented above and record which form is final
+    - Done when the project lists the shared scheme, the final CI test command passes locally with the smoke test, the built app binary contains only arm64, the launched app shows no Dock icon, and strict swift-format lint reports no findings
+    - Requires the engine package manifest from `time-phrase-engine` task 1.1
+    - _Requirements: 6.5, 9.1, 9.2, 9.5_
+
+- [ ] 1.2 Point the CI app build step at the project and update the README
+    - In the app build-and-test step of the main CI workflow, use the final CI test command from 1.1 inside the existing Xcode-project guard and skip message; leave the engine test step (placed before this step), lint step, version gate and summary job untouched
+    - Remove the step's `Package.swift` → `swift test` fallback branch: the repository has no root `Package.swift` and the engine has its own test step
+    - Update the README: arm64 and macOS 14 target instead of a Universal binary and how to build and run the app with the same command, plus the engine test command `swift test --package-path Packages/TimePhraseEngine` (the checklist link is added in 6.2)
+    - Done when the workflow diff touches only the app build-and-test step, its command is identical to the locally passing command from 1.1, and the README build/run section describes the app
+    - _Requirements: 9.4, 9.5_
+
+- [ ] 1.3 Implement the shared value types
+    - Test first: the nine text positions map to distinct frame alignments and matching text alignments; colors clamp components to 0…1 and survive a JSON round trip; the monitor selection (all displays, or one display with id and last known name) survives a JSON round trip; the default text style is system font, 64 pt, opaque white, top-leading, and the size range is 12…200
+    - Also add the screen description value (display ID, name, frame, visible frame, main flag) and the four-state login item status
+    - Done when the value-type tests pass and all six types are concurrency-safe values usable by every later task
+    - _Requirements: 3.7, 4.2, 4.3, 4.4, 4.9_
+
+- [ ] 2. Core: models, pure logic and system adapters
+- [ ] 2.1 (P) Implement minute arithmetic, the one-shot scheduler and the minute clock
+    - Test first: start of minute drops seconds; next boundary is strictly later and exactly one minute after the start of the current minute
+    - Test first with a fake scheduler (in the test support folder) and a controllable "now": starting schedules the next boundary; firing advances the current minute; refreshing after a simulated clock jump sets the new minute and reschedules; repeated refreshes within one minute leave the current minute unchanged and keep a single pending schedule
+    - Implement the timer-backed scheduler as a one-shot timer on the main run loop with 0.1 s tolerance, entering main-actor isolation explicitly; never more than one pending timer
+    - Done when the minute-boundary and minute-clock tests pass and the clock exposes the current minute as observable state
+    - _Boundary: MinuteBoundary, MinuteScheduling, TimerMinuteScheduler, MinuteClock_
+    - _Requirements: 2.1, 2.2, 2.4, 2.8_
+
+- [ ] 2.2 (P) Implement the system time event monitor
+    - Test first: posting wake, screens-wake, clock-change, time-zone-change, day-change and locale-change notifications on injected private notification centers calls the handler with the matching event; after stopping, no further calls
+    - Observe the workspace center for the two wake events and the default center for the other four, on the main queue
+    - Done when the event monitor tests pass for all six events and for stop
+    - _Boundary: SystemTimeEventMonitor_
+    - _Requirements: 2.3, 2.4, 2.5, 2.6_
+
+- [ ] 2.3 (P) Implement the persisted settings store
+    - Add a test helper that provides a fresh, isolated user-defaults domain per test and removes it afterwards
+    - Test first: an empty store yields standard German (`de2`), the default style and all displays; every setting survives a new store instance on the same defaults; an unknown variant, undecodable color or selection, and font sizes 500 and 3 each fall back to default or clamp while the other settings keep their values; setters write immediately; an absent single-display selection is kept; resetting the variant restores `de2`
+    - Validate the variant against the engine's catalog only when the store loads; the variant setter writes any identifier through unvalidated (runtime fallback belongs to the phrase provider); never touch the shared standard defaults in logic or tests
+    - Test first: setting an identifier the catalog does not know at runtime is stored as given
+    - Done when the settings store tests pass and the store is observable for variant, text style and monitor selection
+    - Requires the engine's public catalog (`time-phrase-engine` 5.1)
+    - _Boundary: SettingsStore_
+    - _Requirements: 1.10, 3.4, 4.2, 4.7, 4.9, 5.3, 5.4, 8.4, 8.5, 8.6_
+
+- [ ] 2.4 (P) Implement screen providing, screen selection and the overlay plan
+    - Test first with a fake screen provider (in the test support folder): all displays selects every screen; a connected single display selects only it; a missing single display falls back to the main screen, or the first screen when none is marked main; no screens yields none
+    - Test first: the overlay plan creates new display IDs, updates kept ones, removes vanished ones, and is empty for empty input
+    - Implement the system screen provider reading display ID, localized name, frame, visible frame and main flag, skipping screens without a display number
+    - Done when the screen selection and overlay plan tests pass and a hosted test shows the system provider returns at least one screen with a non-zero display ID
+    - _Boundary: ScreenProviding, SystemScreenProvider, ScreenSelection, OverlayPlan_
+    - _Requirements: 1.1, 3.1, 3.2, 3.3, 3.4, 3.5, 3.7_
+
+- [ ] 2.5 (P) Implement overlay layout, font resolution and the debouncer
+    - Test first: insets for a screen with a top menu bar and a bottom Dock, and for a side Dock, equal the visible-frame offsets plus the 48 pt margin; the maximum text width is never negative
+    - Test first: no family and an unknown family resolve to the light system font; an installed family is reported installed and appears in the sorted family list
+    - Test first: three debounced calls within the delay run the action once; a call after the delay runs again
+    - Done when the layout, font resolver and debouncer tests pass
+    - _Boundary: OverlayLayout, FontResolver, Debouncer_
+    - _Requirements: 3.6, 4.1, 4.5, 4.6, 4.8, 4.9_
+
+- [ ] 2.6 (P) Implement the launch-at-login service wrapper and model
+    - Test first with a fake login item service (in the test support folder): a new install shows the toggle off; turning it on registers and turning it off unregisters, each followed by a status re-read; an external status change appears after refresh; approval-required status sets the approval hint; a thrown error sets a German error message and re-reads the actual status
+    - Implement the system adapter over the main-app login item service, including opening the Login Items pane of System Settings
+    - Done when the login item model tests pass and the adapter compiles against the real service
+    - _Boundary: LoginItemService, SystemLoginItemService, LoginItemModel_
+    - _Requirements: 7.1, 7.2, 7.3, 7.4, 7.5, 7.6_
+
+- [ ] 2.7 Implement the phrase provider
+    - Test first with the real engine, a fixed minute and fixed calendars: the phrase equals the engine's phrase for that minute, variant and per-minute seed; recomputing within the minute keeps the phrase; changing the variant to `de3` changes it; Berlin and Los Angeles calendars give different hour words
+    - Test first: setting a variant identifier the engine catalog does not know on the store while the app runs (the engine's identifier type accepts any raw string) makes the engine throw unknown-variant, which resets the store to `de2` and yields a `de2` phrase
+    - Recompute automatically when the current minute or the variant changes, not when only the text style changes
+    - Tests of automatic recomputation await the observation change (a `withObservationTracking`-based helper, or a confirmation or polling with a timeout) instead of asserting synchronously
+    - Done when the phrase provider tests pass
+    - _Depends: 2.1, 2.3_
+    - Requires the engine's public phrase API (`time-phrase-engine` 5.2)
+    - _Requirements: 1.4, 1.10, 2.2, 2.5, 2.7_
+
+- [ ] 3. Overlay windows
+- [ ] 3.1 Build the overlay window and the phrase view
+    - Test first: a created overlay window has the level one above the desktop window level, joins all Spaces, is stationary and ignored by window cycling, ignores mouse events, is transparent without shadow, is excluded from the Window menu, cannot become key or main, has no open/close animation, covers the screen frame, and its hosting view has empty sizing options
+    - Build the phrase view: styled text in the resolved font, color and position inside the layout insets, wrapping at the maximum width, subtle dark shadow, hidden from accessibility
+    - Test first: the phrase view hosted for a sample screen lays out with the text inside the insets and its width not above the maximum text width
+    - Every test closes each window it creates before returning, and the window-creating suite runs serialized
+    - Done when the overlay window and phrase view tests pass
+    - _Depends: 2.5, 2.7_
+    - _Requirements: 1.2, 1.3, 1.5, 1.6, 1.7, 1.9, 4.4, 4.5, 4.6, 4.7_
+
+- [ ] 3.2 Build the overlay controller
+    - Test first with a fake screen provider and real windows: starting with two screens and all displays creates two windows; selecting one display and reconciling leaves one; removing that display falls back to the main display; re-adding that display to the fake provider and reconciling leaves only that display; tearing down leaves no windows
+    - Debounce screen-parameter change notifications by 0.5 s before reconciling; key windows by display ID; give each window its own screen layout
+    - Every test tears down the controller and its windows before returning, and the suite runs serialized
+    - Done when the overlay controller tests pass
+    - _Depends: 2.4, 2.5, 2.7, 3.1_
+    - _Requirements: 1.1, 3.2, 3.3, 3.4, 3.5, 3.6, 6.4_
+
+- [ ] 4. Settings window and menu bar
+
+> Tasks 4.1–4.4 use German string literals only and do not edit the String Catalog; task 5.3 adds all catalog entries.
+
+- [ ] 4.1 (P) Build the design tab with the position picker
+    - Font family picker with a "Systemschrift" entry plus installed families, size slider and stepper limited to 12…200, color picker with opacity, and a 3×3 position grid
+    - The position grid is keyboard operable with arrow keys and announces each position ("oben links" … "unten rechts") and its selected state to VoiceOver
+    - Test first: the tab hosted with an isolated settings store lays out without errors; setting size, color, family and position through its bindings writes to the store immediately and clamps size
+    - Done when the design tab tests pass
+    - _Depends: 2.3, 2.5_
+    - _Boundary: DesignSettingsView, PositionPicker_
+    - _Requirements: 4.1, 4.2, 4.3, 4.4, 4.7, 8.4, 8.7_
+
+- [ ] 4.2 (P) Build the language tab
+    - List all engine variants in catalog order with display name and sample phrase, mark and store the selection, and give each row an accessibility label combining name and sample
+    - Test first: the tab hosted with an isolated settings store lists rows whose count and order equal the engine's `VariantCatalog.all` (no hard-coded count); selecting a row updates the store's variant
+    - Done when the language tab tests pass
+    - Requires the engine's public catalog (`time-phrase-engine` 5.1)
+    - _Depends: 2.3_
+    - _Boundary: LanguageSettingsView_
+    - _Requirements: 5.1, 5.2, 5.3, 5.5, 8.7_
+
+- [ ] 4.3 (P) Build the general tab
+    - Monitor picker with "Alle Monitore", one entry per current display by name, and the stored but absent display labelled as not connected
+    - Launch-at-login toggle bound to the login item model, approval hint with a button that opens System Settings, error text with a warning icon; re-read login status and screens whenever the tab appears
+    - Test first with the fake screen provider and fake login service: the hosted tab lists all-displays plus each fake screen and the absent stored display; approval and error states are exposed; toggling calls register or unregister on the fake
+    - Done when the general tab tests pass
+    - _Depends: 2.3, 2.4, 2.6_
+    - _Boundary: GeneralSettingsView_
+    - _Requirements: 3.1, 3.4, 3.8, 7.1, 7.4, 7.5, 7.6, 8.7_
+
+- [ ] 4.4 Build the settings window container and the menu bar menu
+    - Tabbed settings window "TickeTack Einstellungen" with the tabs Design, Sprache and Allgemein
+    - Menu bar menu with "Einstellungen…" (opens settings and activates the app so the window comes to the front) and "TickeTack beenden"
+    - Done when a hosted test lays out the settings container with all three tabs and the menu content with both actions without errors
+    - _Depends: 4.1, 4.2, 4.3_
+    - _Requirements: 6.2, 6.3, 8.1_
+
+- [ ] 5. Integration
+- [ ] 5.1 Build the coordinator with event routing and selection observation
+    - Build the coordinator with injected dependencies plus a production factory that is the only place touching system singletons; start and stop all models and the overlay controller
+    - Route every system time event to a clock refresh and phrase recompute, resetting the cached system time zone first on time zone changes; reconcile overlays when the monitor selection changes
+    - Test first: settings-propagation tests with a coordinator built from isolated defaults, fakes and private notification centers show that changing the monitor selection reconciles the overlays, changing the variant updates the phrase, and a time zone notification triggers a refresh; each test awaits the observation change (a `withObservationTracking`-based helper, or a confirmation or polling with a timeout) instead of asserting synchronously; each test stops the coordinator and closes its windows, and the suite runs serialized
+    - Done when the propagation tests pass
+    - _Depends: 2.2, 3.2_
+    - _Requirements: 1.1, 1.4, 2.3, 2.4, 2.5, 2.6, 2.7, 3.8, 8.5_
+
+- [ ] 5.2 Wire the app delegate, test-host guard and app scenes
+    - App delegate creates the production coordinator and starts it at launch, stops it at termination; the app keeps running with the settings window closed
+    - When the process runs as a unit-test host, do not construct the production coordinator at all (no standard defaults, no login item status read, no timer, no windows); the menu bar label is static and the settings scene and menu content render only when a coordinator exists
+    - Show the menu bar item with a system symbol, the menu from 4.4 and the settings scene
+    - The app delegate exposes a static weak reference to itself (`AppDelegate.shared`), set in its initializer, because the application delegate seen by AppKit is SwiftUI's adaptor object
+    - Test first: inside the test host `AppDelegate.shared` is set and holds no production coordinator (so no production-created window exists); the test does not assert a global window count
+    - Done when the test-host test passes and launching the built app shows the phrase on every display above the wallpaper with desktop icons still clickable, the menu bar item with working settings and quit actions, no Dock icon, and settings restored from the previous run
+    - _Depends: 4.4, 5.1_
+    - _Requirements: 1.8, 6.1, 6.2, 6.3, 6.4, 6.5, 6.6, 8.5_
+
+- [ ] 5.3 Complete the German String Catalog
+    - Add every German menu, settings and error string used by the app explicitly to the String Catalog with German as the source language; this task is the only one that edits the catalog
+    - Test first: the bundle's development localization is German and sample keys ("Einstellungen…", "TickeTack beenden", "Alle Monitore") looked up with a sentinel default value never return the sentinel
+    - Done when the localization lookup tests pass for the sample keys and every German literal in the app sources has a catalog entry
+    - _Requirements: 8.2, 8.3_
+
+- [ ] 6. Validation
+- [ ] 6.1 Run the automated quality gates
+    - Run the full app test suite with the final CI test command, strict swift-format lint over all Swift files, and confirm the scheme's test action contains no engine test target
+    - Review that every non-private type and function has a `///` doc comment, as the tech steering requires (the lint configuration does not enforce this rule)
+    - Confirm the built app is arm64 only, has no entitlements, and that no file in the app or tests was copied from the original app's assets, fonts, images, HTML or CSS
+    - Done when all app tests pass, lint reports no findings, and each confirmation above is recorded in the task notes
+    - _Requirements: 9.1, 9.2, 9.3, 9.4, 9.5_
+
+- [ ] 6.2 Write and run the manual test checklist
+    - Write the checklist from the design: desktop layering and click-through, Stage Manager with "Show Desktop Items" off, click wallpaper to reveal desktop, multiple Spaces and full-screen apps, Mission Control and window cycling, multiple displays including unplug/replug and resolution changes, sleep and wake, clock and time zone changes, launch at login including changes in System Settings, VoiceOver and keyboard-only settings, and the repeat on macOS 26
+    - Add the README link to the checklist file
+    - Run every item available on the developer setup and record macOS version, date and result; mark items needing unavailable hardware or macOS versions as pending
+    - Done when the checklist file exists and is linked from the README, every item has a result or "pending", and each failing item is either fixed and re-run to a pass, or recorded in the checklist as a known issue with a follow-up ticket reference
+    - _Requirements: 1.2, 1.5, 1.6, 1.7, 1.8, 2.3, 3.5, 6.4, 7.4, 8.7, 9.6_
