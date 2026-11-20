@@ -109,7 +109,7 @@
 
 > Tasks 4.1–4.4 use German string literals only and do not edit the String Catalog; task 5.3 adds all catalog entries.
 
-- [ ] 4.1 (P) Build the design tab with the position picker
+- [x] 4.1 (P) Build the design tab with the position picker
     - Font family picker with a "Systemschrift" entry plus installed families, size slider and stepper limited to 12…200, color picker with opacity, and a 3×3 position grid
     - The position grid is keyboard operable with arrow keys and announces each position ("oben links" … "unten rechts") and its selected state to VoiceOver
     - Test first: the tab hosted with an isolated settings store lays out without errors; setting size, color, family and position through its bindings writes to the store immediately and clamps size
@@ -196,3 +196,4 @@
 - 2.7: PhraseProvider auto-recompute is async (one MainActor hop after change) — tests use `waitUntil` (Support/WaitUntil.swift). Calendar injected as closure: production passes `{ .autoupdatingCurrent }`; coordinator calls clock.refresh() then provider.recompute() on time-zone/locale events. TimeBox/ChangeCounter now in Support/.
 - 3.1: OverlayWindow is created hidden — the controller (3.2) must `orderFrontRegardless()`; `update(screen:content:)` swaps root view + frame. View is `PhraseOverlayView(provider:settings:layout:fontResolver:onTextFrameChange:)` (hook nil in prod). Window tests: `.serialized`, `defer close`, skip without screens.
 - 3.2: OverlayController teardown is `tearDown()`; debounce delay comes from the injected Debouncer — 5.1 must build `Debouncer(delay: .milliseconds(500))`. Monitor-selection observation belongs to 5.1. ManualSleeper now in Support/. Scheme test target is parallelizable=NO (suites run one at a time).
+- 4.1: catalog strings for 5.3: "Schrift", "Systemschrift", "Schriftgröße", "Textfarbe", "Position", "%lld Punkt", "%lld pt", positions "oben links/oben Mitte/oben rechts/Mitte links/Mitte/Mitte rechts/unten links/unten Mitte/unten rechts". DesignSettingsView reads font families in init — 4.4 container may cache. Bindings exposed as internal computed props for tests.

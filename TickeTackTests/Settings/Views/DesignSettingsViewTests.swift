@@ -1,0 +1,109 @@
+import AppKit
+import SwiftUI
+import Testing
+
+@testable import TickeTack
+
+/// Verifies the hosted design tab and that its bindings write to the settings store immediately
+/// (requirements 4.1–4.4, 4.7, 8.4, 8.7).
+@MainActor @Suite(.serialized) struct DesignSettingsViewTests {
+    private let testDefaults: TestDefaults
+    private var defaults: UserDefaults { testDefaults.defaults }
+
+    init() throws {
+        testDefaults = try TestDefaults(suiteName: "TickeTackTests.DesignSettingsView")
+    }
+
+    private func makeStore() -> SettingsStore {
+        SettingsStore(defaults: defaults)
+    }
+
+    // MARK: Hosting
+
+    @Test func theHostedTabLaysOutWithAnIsolatedStore() {
+        let settings = makeStore()
+        let hostingView = NSHostingView(rootView: DesignSettingsView(settings: settings))
+        hostingView.frame = CGRect(x: 0, y: 0, width: 480, height: 600)
+        hostingView.layoutSubtreeIfNeeded()
+
+        #expect(hostingView.fittingSize.width > 0)
+        #expect(hostingView.fittingSize.height > 0)
+    }
+
+    // MARK: Size
+
+    @Test func settingTheSizeWritesThroughAndClampsToTheAllowedRange() {
+        let settings = makeStore()
+        let view = DesignSettingsView(settings: settings)
+
+        view.fontSizeBinding.wrappedValue = 100
+        #expect(settings.textStyle.fontSize == 100)
+        #expect(defaults.double(forKey: "fontSize") == 100)
+
+        view.fontSizeBinding.wrappedValue = 500
+        #expect(settings.textStyle.fontSize == TextStyle.sizeRange.upperBound)
+        #expect(defaults.double(forKey: "fontSize") == 200)
+
+        view.fontSizeBinding.wrappedValue = 3
+        #expect(view.fontSizeBinding.wrappedValue == TextStyle.sizeRange.lowerBound)
+        #expect(makeStore().textStyle.fontSize == 12)
+    }
+
+    // MARK: Color
+
+    @Test func settingTheColorStoresItsComponentsIncludingOpacity() throws {
+        let settings = makeStore()
+        let view = DesignSettingsView(settings: settings)
+
+        view.colorBinding.wrappedValue = Color(.sRGB, red: 0.2, green: 0.4, blue: 0.6, opacity: 0.5)
+
+        let stored = makeStore().textStyle.color
+        #expect(abs(stored.red - 0.2) < 0.01)
+        #expect(abs(stored.green - 0.4) < 0.01)
+        #expect(abs(stored.blue - 0.6) < 0.01)
+        #expect(abs(stored.opacity - 0.5) < 0.01)
+        #expect(settings.textStyle.color == stored)
+    }
+
+    // MARK: Family
+
+    @Test func choosingAFamilyAndThenTheSystemFontWritesThrough() {
+        let settings = makeStore()
+        let view = DesignSettingsView(settings: settings)
+
+        view.fontFamilyBinding.wrappedValue = "Helvetica Neue"
+        #expect(settings.textStyle.fontFamily == "Helvetica Neue")
+        #expect(defaults.string(forKey: "fontFamily") == "Helvetica Neue")
+
+        view.fontFamilyBinding.wrappedValue = nil
+        #expect(settings.textStyle.fontFamily == nil)
+        #expect(defaults.object(forKey: "fontFamily") == nil)
+    }
+
+    @Test func theFamilyOptionsListInstalledFamiliesAndKeepAStoredMissingFamily() {
+        let installed = ["Avenir", "Helvetica Neue"]
+
+        #expect(DesignSettingsView.familyOptions(installed: installed, stored: nil) == installed)
+        #expect(DesignSettingsView.familyOptions(installed: installed, stored: "Avenir") == installed)
+        #expect(
+            DesignSettingsView.familyOptions(installed: installed, stored: "Gone Sans")
+                == ["Avenir", "Helvetica Neue", "Gone Sans"]
+        )
+    }
+
+    @Test func theTabOffersTheInstalledFamilies() {
+        let view = DesignSettingsView(settings: makeStore())
+        #expect(view.fontFamilies == FontResolver().availableFamilies())
+    }
+
+    // MARK: Position
+
+    @Test func choosingAPositionWritesThrough() {
+        let settings = makeStore()
+        let view = DesignSettingsView(settings: settings)
+
+        view.positionBinding.wrappedValue = .bottomTrailing
+        #expect(settings.textStyle.position == .bottomTrailing)
+        #expect(makeStore().textStyle.position == .bottomTrailing)
+    }
+}
