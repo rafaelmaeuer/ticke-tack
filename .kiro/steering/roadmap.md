@@ -21,7 +21,7 @@ The work splits into a pure, data-driven phrase engine and a thin menu-bar app t
 
 ## Constraints
 
-- Swift 6 (strict concurrency), SwiftUI, AppKit only where needed; macOS 14 Sonoma minimum; arm64 (Universal optional).
+- Swift 6 (strict concurrency), SwiftUI, AppKit only where needed; macOS 14 Sonoma minimum; arm64 only (decided in desktop-overlay-app).
 - Prefer Apple frameworks; no third-party packages without justification.
 - Never copy assets, HTML, CSS, fonts or audio from `original/`. Phrase tables are re-authored in Swift/JSON using the original JS only as a behavior reference.
 - Work happens on `main` (user decision); the main-only versioned changelog flow applies.

@@ -56,7 +56,7 @@ git ls-files -z '*.swift' | xargs -0 xcrun swift-format lint --strict --configur
 # Engine tests
 swift test --package-path Packages/TimePhraseEngine
 # App build and tests
-xcodebuild test -scheme TickeTack -destination 'platform=macOS'
+xcodebuild test -project TickeTack.xcodeproj -scheme TickeTack -destination 'platform=macOS' CODE_SIGNING_ALLOWED=NO
 ```
 
 ## Key Technical Decisions

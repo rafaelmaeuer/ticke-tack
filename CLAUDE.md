@@ -1,6 +1,6 @@
 # CLAUDE.md — TickeTack
 
-Native rewrite of the **TICKE-TACK** macOS word-clock app. The original (v1.8, 2017, bundle `de.augenzucker.ticketack`) ships as an x86_64-only binary and stops running once Rosetta 2 is removed (macOS 28). This repo rebuilds it as a Universal (arm64 + x86_64) Swift/SwiftUI app.
+Native rewrite of the **TICKE-TACK** macOS word-clock app. The original (v1.8, 2017, bundle `de.augenzucker.ticketack`) ships as an x86_64-only binary and stops running once Rosetta 2 is removed (macOS 28). This repo rebuilds it as a native Apple silicon (arm64) Swift/SwiftUI app for macOS 14+.
 
 ---
 
@@ -24,8 +24,8 @@ Native rewrite of the **TICKE-TACK** macOS word-clock app. The original (v1.8, 2
 | ---------- | -------------------------------------------------------------- |
 | Language   | Swift 6 (strict concurrency)                                   |
 | UI         | SwiftUI, AppKit only where SwiftUI has no equivalent           |
-| Arch       | Universal binary (arm64 + x86_64)                              |
-| Min. macOS | Decided in the first spec                                      |
+| Arch       | arm64 (Apple silicon only)                                     |
+| Min. macOS | 14 Sonoma                                                      |
 | Tests      | Swift Testing / XCTest via `xcodebuild test`                   |
 | Formatting | `swift-format` (bundled with Xcode), config in `.swift-format` |
 | Login item | `SMAppService` (replaces the embedded launcher helper)         |
@@ -42,7 +42,7 @@ git ls-files -z '*.swift' | xargs -0 xcrun swift-format lint --strict --configur
 git ls-files -z '*.swift' | xargs -0 xcrun swift-format format --in-place --configuration .swift-format
 
 # Build & test (scheme name set in .github/workflows/build-main.yml)
-xcodebuild test -scheme TickeTack -destination 'platform=macOS'
+xcodebuild test -project TickeTack.xcodeproj -scheme TickeTack -destination 'platform=macOS' CODE_SIGNING_ALLOWED=NO
 ```
 
 ---
