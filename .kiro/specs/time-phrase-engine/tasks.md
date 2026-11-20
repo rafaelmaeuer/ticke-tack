@@ -54,7 +54,7 @@
     - _Requirements: 5.5, 6.2, 6.3_
 
 - [ ] 3. Variant data model and composition
-- [ ] 3.1 Implement the variant definition model
+- [x] 3.1 Implement the variant definition model
     - Test first (template rule, softening-word table and definition tests): template rules match by displayed minute and fuzzy factor with absent constraints meaning any; the first matching rule wins; minute-word overrides apply only to their hour indices; softening-word lists keep order, duplicates and empty entries
     - Implement the variant definition with hour words, minute words, minute-word overrides, softening-word table, special cases by wall-clock time, rollover threshold and ordered template rules
     - Done when the rule, override and table tests pass using small hand-written definitions
@@ -151,3 +151,4 @@
 - 1.2: fixtures are bundled with `.copy("Fixtures")` → load via `Bundle.module.url(forResource: id, withExtension: "json", subdirectory: "Fixtures")`; JSON is Prettier-formatted (pre-commit runs Prettier on JSON).
 - 1.3: `ReferenceFixture.load(_:)` takes a String id; switch to `VariantID` once 2.4 lands. `CountingRandomNumberGenerator` is test-only (Tests/…/Support).
 - 2.3: `PhraseTemplate.render(preposition:minutes:hour:)` keeps whitespace as-is; composer (3.2) must call render then `normalizeWhitespace`. Shipped templates only use p/m/h tokens.
+- 3.1: lookups live on `VariantDefinition` (`specialCase(at:)`, `templateRule(for:)`, `minuteWord(forDisplayedMinute:hourIndex:)`, `hourWord(forHourIndex:)`); composer (3.2) must call them and map nil → "". de5 override = hourIndices [1, 8, 11] on displayed index.
