@@ -116,7 +116,7 @@
     - _Depends: 3.3_
     - _Requirements: 3.4, 4.4, 5.1, 5.4, 6.3_
 
-- [ ] 5. Integration: catalog and public facade
+- [x] 5. Integration: catalog and public facade
 - [x] 5.1 Register all variants in the catalog
     - Test first: the catalog lists exactly 7 entries in the order `de`, `de2`, `de7`, `de5`, `de3`, `de4`, `de6` with the display names and sample phrases from the requirements; lookup returns the entry for known and nothing for unknown identifiers
     - Test first: structural validation of every registered definition (12 hour words, minute keys 5 to 55 in every table, non-empty softening lists, last template rule unconditional, no leftover placeholders, valid special-case times, special-case texts equal their whitespace-normalized form, catalog identifier equals definition identifier)
@@ -125,7 +125,7 @@
     - _Depends: 4.1, 4.2, 4.3, 4.4, 4.5_
     - _Requirements: 3.6, 5.1, 6.1, 6.2, 6.3, 6.4, 6.5_
 
-- [ ] 5.2 Implement the public phrase facade
+- [x] 5.2 Implement the public phrase facade
     - Test first: unknown identifier reports the unknown-variant error; every catalog identifier yields a phrase; same date, calendar, variant and seed give the same phrase; the minute seed is equal within one minute and differs between minutes; a non-UTC calendar yields the local-time phrase
     - Test first: calling the facade concurrently from a task group with independent seeded generators returns only fixture phrases
     - Implement the generic random-source entry point, the seed convenience and the minute seed helper, with doc comments on all public API
@@ -156,3 +156,4 @@
 - 3.3: per-variant tests call `ReferenceFixture.load(.deX).expectMatches(definition)` (Support/ReferenceFixture.swift); report lists missing/unexpected phrases per minute.
 - 4.1: variant files are `extension VariantDefinition { static let <name> }` in Sources/…/Variants/, tests in Tests/…/Variants/<Name>Tests.swift; data duplicated per file on purpose (independent variants).
 - 5.1: `VariantCatalog.definition(for:)` (internal) is the facade lookup; `all` derives from the same definitions array.
+- 5.2: placeholder EnginePackage + smoke test removed; PhraseEngineTests is the public-API smoke test. `minuteSeed` returns 0 for NaN/out-of-range dates (no trap).
