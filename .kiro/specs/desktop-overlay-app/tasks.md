@@ -169,7 +169,7 @@
     - _Requirements: 8.2, 8.3_
 
 - [ ] 6. Validation
-- [ ] 6.1 Run the automated quality gates
+- [x] 6.1 Run the automated quality gates
     - Run the full app test suite with the final CI test command, strict swift-format lint over all Swift files, and confirm the scheme's test action contains no engine test target
     - Review that every non-private type and function has a `///` doc comment, as the tech steering requires (the lint configuration does not enforce this rule)
     - Confirm the built app is arm64 only, has no entitlements, and that no file in the app or tests was copied from the original app's assets, fonts, images, HTML or CSS
@@ -202,3 +202,9 @@
 - 5.1: AppDelegate must hold the coordinator STRONGLY (closures are weak) and call `stop()` in applicationWillTerminate. Never call `AppCoordinator.production()` in the test host (reads .standard defaults + SMAppService status). Scenes use `coordinator.settings/.loginItem/.screens`.
 - 5.2: launch verified (UIElement, one full-screen window at desktop+1, clean quit). Deferred to 6.2 manual checklist (no Screen Recording permission for automated screenshots): phrase visibly rendered, desktop icons clickable, menu Einstellungen…/Beenden actions, settings restored after relaunch, settings window title.
 - 5.3: new UI strings must be added to BOTH Localizable.xcstrings (manual, de translated) and LocalizationCatalogTests.allKeys. Prettier skips .xcstrings (--ignore-unknown).
+- 6.1: CI command `xcodebuild test -project TickeTack.xcodeproj -scheme TickeTack -destination 'platform=macOS' CODE_SIGNING_ALLOWED=NO` → 168 tests in 29 suites passed; clean build-for-testing has 0 Swift warnings.
+- 6.1: strict swift-format lint over all Swift files → no findings.
+- 6.1: scheme test action testables = TickeTackTests only; engine runs separately (`swift test --package-path Packages/TimePhraseEngine`, 180 pass).
+- 6.1: doc audit — only gap `OverlayWindow.init?(coder:)` now documented; no undocumented non-private declarations remain.
+- 6.1: built app arm64 only; no entitlements; no CODE_SIGN_ENTITLEMENTS; no .entitlements file.
+- 6.1: no files from original/ (no filename/shasum matches); only non-Swift files are two Contents.json + Localizable.xcstrings; AppIcon has no images.

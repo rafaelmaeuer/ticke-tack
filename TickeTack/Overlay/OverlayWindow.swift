@@ -43,6 +43,7 @@ final class OverlayWindow: NSWindow {
         super.init(contentRect: contentRect, styleMask: style, backing: backingStoreType, defer: flag)
     }
 
+    /// Unavailable: overlay windows are never decoded from a nib or storyboard.
     @available(*, unavailable)
     required init?(coder: NSCoder) {
         nil
