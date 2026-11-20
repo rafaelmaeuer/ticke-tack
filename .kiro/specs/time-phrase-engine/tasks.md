@@ -75,7 +75,7 @@
     - _Requirements: 4.5, 7.1, 7.2_
 
 - [ ] 4. Re-authored variant data
-- [ ] 4.1 (P) Author the regional and standard German variants
+- [x] 4.1 (P) Author the regional and standard German variants
     - Re-type hour words, minute expressions, softening words, special cases and templates of `de` (threshold 12) and `de2` (threshold 22) from the behavior reference, with display names and sample phrases from the original language list
     - Test first: spot checks such as `de` 11:45 "dreiviertel zwölf", `de2` 11:45 "viertel vor zwölf" and 12:00 "Es ist Mittag."; fidelity of each definition against its fixture through the shared check
     - Done when both variant test files pass with no differing minute against the fixtures
@@ -154,3 +154,4 @@
 - 3.1: lookups live on `VariantDefinition` (`specialCase(at:)`, `templateRule(for:)`, `minuteWord(forDisplayedMinute:hourIndex:)`, `hourWord(forHourIndex:)`); composer (3.2) must call them and map nil → "". de5 override = hourIndices [1, 8, 11] on displayed index.
 - 3.2: composer draws once per phrase (JS draws per `{{ p }}` occurrence; identical since no shipped template repeats `{{ p }}`). `PhraseComposer.possiblePhrases` mirrors fixture phrase sets; missing rule/word degrades to ""/literal spacing — 5.1 validation must prevent it.
 - 3.3: per-variant tests call `ReferenceFixture.load(.deX).expectMatches(definition)` (Support/ReferenceFixture.swift); report lists missing/unexpected phrases per minute.
+- 4.1: variant files are `extension VariantDefinition { static let <name> }` in Sources/…/Variants/, tests in Tests/…/Variants/<Name>Tests.swift; data duplicated per file on purpose (independent variants).
