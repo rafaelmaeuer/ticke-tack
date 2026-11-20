@@ -24,7 +24,7 @@
     - _Requirements: 4.4, 7.1, 7.3_
 
 - [ ] 2. Core value types
-- [ ] 2.1 (P) Implement the wall-clock and fuzzy time model
+- [x] 2.1 (P) Implement the wall-clock and fuzzy time model
     - Test first: the same instant in UTC, Berlin and Los Angeles gives the local hour; seconds are ignored; Berlin DST change days map to local wall-clock time
     - Test first: all 60 minutes give the expected displayed minute and fuzzy factor; rollover past thresholds 12 and 22; hour 23 rolls to the twelve index; hours 0 and 12 map to the twelve index
     - Extract hour and minute from the supplied date in the supplied calendar's time zone without reading ambient clock or time zone; covers the fuzzy factor type as well
