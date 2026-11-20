@@ -39,7 +39,7 @@
     - _Boundary: SeededRandomNumberGenerator_
     - _Requirements: 2.3, 2.4, 7.4_
 
-- [ ] 2.3 (P) Implement phrase templates
+- [x] 2.3 (P) Implement phrase templates
     - Test first: parsing of preposition, minute and hour placeholders with and without inner spaces; unknown placeholders stay literal; detection of whether a template contains the preposition placeholder
     - Implement parsing into literal and placeholder segments and rendering with supplied words
     - Done when the template tests pass, including a template containing a tab character
@@ -150,3 +150,4 @@
 - 1.1: placeholder `EnginePackage` (EnginePackage.swift + PackageSmokeTests.swift) exists only for the smoke test; remove both once the real public API lands (5.2).
 - 1.2: fixtures are bundled with `.copy("Fixtures")` → load via `Bundle.module.url(forResource: id, withExtension: "json", subdirectory: "Fixtures")`; JSON is Prettier-formatted (pre-commit runs Prettier on JSON).
 - 1.3: `ReferenceFixture.load(_:)` takes a String id; switch to `VariantID` once 2.4 lands. `CountingRandomNumberGenerator` is test-only (Tests/…/Support).
+- 2.3: `PhraseTemplate.render(preposition:minutes:hour:)` keeps whitespace as-is; composer (3.2) must call render then `normalizeWhitespace`. Shipped templates only use p/m/h tokens.
