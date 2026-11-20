@@ -87,7 +87,7 @@
     - Requires the engine's public phrase API (`time-phrase-engine` 5.2)
     - _Requirements: 1.4, 1.10, 2.2, 2.5, 2.7_
 
-- [ ] 3. Overlay windows
+- [x] 3. Overlay windows
 - [x] 3.1 Build the overlay window and the phrase view
     - Test first: a created overlay window has the level one above the desktop window level, joins all Spaces, is stationary and ignored by window cycling, ignores mouse events, is transparent without shadow, is excluded from the Window menu, cannot become key or main, has no open/close animation, covers the screen frame, and its hosting view has empty sizing options
     - Build the phrase view: styled text in the resolved font, color and position inside the layout insets, wrapping at the maximum width, subtle dark shadow, hidden from accessibility
@@ -97,7 +97,7 @@
     - _Depends: 2.5, 2.7_
     - _Requirements: 1.2, 1.3, 1.5, 1.6, 1.7, 1.9, 4.4, 4.5, 4.6, 4.7_
 
-- [ ] 3.2 Build the overlay controller
+- [x] 3.2 Build the overlay controller
     - Test first with a fake screen provider and real windows: starting with two screens and all displays creates two windows; selecting one display and reconciling leaves one; removing that display falls back to the main display; re-adding that display to the fake provider and reconciling leaves only that display; tearing down leaves no windows
     - Debounce screen-parameter change notifications by 0.5 s before reconciling; key windows by display ID; give each window its own screen layout
     - Every test tears down the controller and its windows before returning, and the suite runs serialized
@@ -195,3 +195,4 @@
 - 2.6: German string "Anmeldeobjekt konnte nicht geändert werden." must be added to Localizable.xcstrings in 5.3. Tests never touch real SMAppService (pure static status mapper only).
 - 2.7: PhraseProvider auto-recompute is async (one MainActor hop after change) — tests use `waitUntil` (Support/WaitUntil.swift). Calendar injected as closure: production passes `{ .autoupdatingCurrent }`; coordinator calls clock.refresh() then provider.recompute() on time-zone/locale events. TimeBox/ChangeCounter now in Support/.
 - 3.1: OverlayWindow is created hidden — the controller (3.2) must `orderFrontRegardless()`; `update(screen:content:)` swaps root view + frame. View is `PhraseOverlayView(provider:settings:layout:fontResolver:onTextFrameChange:)` (hook nil in prod). Window tests: `.serialized`, `defer close`, skip without screens.
+- 3.2: OverlayController teardown is `tearDown()`; debounce delay comes from the injected Debouncer — 5.1 must build `Debouncer(delay: .milliseconds(500))`. Monitor-selection observation belongs to 5.1. ManualSleeper now in Support/. Scheme test target is parallelizable=NO (suites run one at a time).
