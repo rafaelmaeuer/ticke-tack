@@ -127,7 +127,7 @@
     - _Boundary: LanguageSettingsView_
     - _Requirements: 5.1, 5.2, 5.3, 5.5, 8.7_
 
-- [ ] 4.3 (P) Build the general tab
+- [x] 4.3 (P) Build the general tab
     - Monitor picker with "Alle Monitore", one entry per current display by name, and the stored but absent display labelled as not connected
     - Launch-at-login toggle bound to the login item model, approval hint with a button that opens System Settings, error text with a warning icon; re-read login status and screens whenever the tab appears
     - Test first with the fake screen provider and fake login service: the hosted tab lists all-displays plus each fake screen and the absent stored display; approval and error states are exposed; toggling calls register or unregister on the fake
@@ -197,3 +197,4 @@
 - 3.1: OverlayWindow is created hidden — the controller (3.2) must `orderFrontRegardless()`; `update(screen:content:)` swaps root view + frame. View is `PhraseOverlayView(provider:settings:layout:fontResolver:onTextFrameChange:)` (hook nil in prod). Window tests: `.serialized`, `defer close`, skip without screens.
 - 3.2: OverlayController teardown is `tearDown()`; debounce delay comes from the injected Debouncer — 5.1 must build `Debouncer(delay: .milliseconds(500))`. Monitor-selection observation belongs to 5.1. ManualSleeper now in Support/. Scheme test target is parallelizable=NO (suites run one at a time).
 - 4.1: catalog strings for 5.3: "Schrift", "Systemschrift", "Schriftgröße", "Textfarbe", "Position", "%lld Punkt", "%lld pt", positions "oben links/oben Mitte/oben rechts/Mitte links/Mitte/Mitte rechts/unten links/unten Mitte/unten rechts". DesignSettingsView reads font families in init — 4.4 container may cache. Bindings exposed as internal computed props for tests.
+- 4.3: catalog strings for 5.3: "Monitorauswahl", "Alle Monitore", "%@ (nicht verbunden)", "TickeTack beim Anmelden öffnen", "Das Öffnen beim Anmelden muss in den Systemeinstellungen erlaubt werden.", "Systemeinstellungen öffnen", "Fehler: %@". Construct as `GeneralSettingsView(settings:loginItem:screenProvider:)`.
