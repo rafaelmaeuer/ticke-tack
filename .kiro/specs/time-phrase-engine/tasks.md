@@ -32,7 +32,7 @@
     - _Boundary: WallClockTime, FuzzyTime, FuzzyFactor_
     - _Requirements: 1.1, 1.2, 1.3, 1.4, 1.5, 1.7, 1.8, 2.1, 2.2_
 
-- [ ] 2.2 (P) Implement the seeded random generator
+- [x] 2.2 (P) Implement the seeded random generator
     - Test first: equal seeds give equal sequences; the first outputs for seed 0 equal published SplitMix64 reference values
     - Implement the public seeded generator conforming to the standard random-number-generator protocol, with doc comments on its public API
     - Done when the generator tests pass and the generator is usable with standard library random APIs
