@@ -84,29 +84,3 @@ import Testing
         #expect(!scheduler.hasPendingSchedule)
     }
 }
-
-/// A mutable "now" shared between a test and the clock's time provider.
-@MainActor
-final class TimeBox {
-    /// The time the clock reads.
-    var date: Date
-
-    /// Creates a box holding `date`.
-    init(_ date: Date) {
-        self.date = date
-    }
-}
-
-/// Counts observation change callbacks, which may arrive from a nonisolated context.
-final class ChangeCounter: @unchecked Sendable {
-    private let lock = NSLock()
-    private var value = 0
-
-    /// The number of recorded changes.
-    var count: Int { lock.withLock { value } }
-
-    /// Records one change.
-    func increment() {
-        lock.withLock { value += 1 }
-    }
-}

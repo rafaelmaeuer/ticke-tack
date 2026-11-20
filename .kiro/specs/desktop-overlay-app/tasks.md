@@ -28,7 +28,7 @@
     - Done when the value-type tests pass and all six types are concurrency-safe values usable by every later task
     - _Requirements: 3.7, 4.2, 4.3, 4.4, 4.9_
 
-- [ ] 2. Core: models, pure logic and system adapters
+- [x] 2. Core: models, pure logic and system adapters
 - [x] 2.1 (P) Implement minute arithmetic, the one-shot scheduler and the minute clock
     - Test first: start of minute drops seconds; next boundary is strictly later and exactly one minute after the start of the current minute
     - Test first with a fake scheduler (in the test support folder) and a controllable "now": starting schedules the next boundary; firing advances the current minute; refreshing after a simulated clock jump sets the new minute and reschedules; repeated refreshes within one minute leave the current minute unchanged and keep a single pending schedule
@@ -77,7 +77,7 @@
     - _Boundary: LoginItemService, SystemLoginItemService, LoginItemModel_
     - _Requirements: 7.1, 7.2, 7.3, 7.4, 7.5, 7.6_
 
-- [ ] 2.7 Implement the phrase provider
+- [x] 2.7 Implement the phrase provider
     - Test first with the real engine, a fixed minute and fixed calendars: the phrase equals the engine's phrase for that minute, variant and per-minute seed; recomputing within the minute keeps the phrase; changing the variant to `de3` changes it; Berlin and Los Angeles calendars give different hour words
     - Test first: setting a variant identifier the engine catalog does not know on the store while the app runs (the engine's identifier type accepts any raw string) makes the engine throw unknown-variant, which resets the store to `de2` and yields a `de2` phrase
     - Recompute automatically when the current minute or the variant changes, not when only the text style changes
@@ -193,3 +193,4 @@
 - 2.4: `ScreenDescriptor.isMain` = CGMainDisplayID (menu-bar display, not NSScreen.main). `FakeScreenProvider.connectedScreens` is mutable for reconnect tests; `ScreenDescriptor.fake(id:name:isMain:)` helper in Support. Real-screen tests skip when NSScreen.screens is empty.
 - 2.5: Debouncer has optional `sleep:` init param (tests use ManualSleeper in DebouncerTests.swift — move to Support/ if reused); no deinit cancel, a pending action still runs after release (owner is long-lived). FontResolver hides "."-prefixed system families; installed family uses weight 5 (regular).
 - 2.6: German string "Anmeldeobjekt konnte nicht geändert werden." must be added to Localizable.xcstrings in 5.3. Tests never touch real SMAppService (pure static status mapper only).
+- 2.7: PhraseProvider auto-recompute is async (one MainActor hop after change) — tests use `waitUntil` (Support/WaitUntil.swift). Calendar injected as closure: production passes `{ .autoupdatingCurrent }`; coordinator calls clock.refresh() then provider.recompute() on time-zone/locale events. TimeBox/ChangeCounter now in Support/.
