@@ -105,7 +105,7 @@
     - _Depends: 2.4, 2.5, 2.7, 3.1_
     - _Requirements: 1.1, 3.2, 3.3, 3.4, 3.5, 3.6, 6.4_
 
-- [ ] 4. Settings window and menu bar
+- [x] 4. Settings window and menu bar
 
 > Tasks 4.1–4.4 use German string literals only and do not edit the String Catalog; task 5.3 adds all catalog entries.
 
@@ -136,7 +136,7 @@
     - _Boundary: GeneralSettingsView_
     - _Requirements: 3.1, 3.4, 3.8, 7.1, 7.4, 7.5, 7.6, 8.7_
 
-- [ ] 4.4 Build the settings window container and the menu bar menu
+- [x] 4.4 Build the settings window container and the menu bar menu
     - Tabbed settings window "TickeTack Einstellungen" with the tabs Design, Sprache and Allgemein
     - Menu bar menu with "Einstellungen…" (opens settings and activates the app so the window comes to the front) and "TickeTack beenden"
     - Done when a hosted test lays out the settings container with all three tabs and the menu content with both actions without errors
@@ -198,3 +198,4 @@
 - 3.2: OverlayController teardown is `tearDown()`; debounce delay comes from the injected Debouncer — 5.1 must build `Debouncer(delay: .milliseconds(500))`. Monitor-selection observation belongs to 5.1. ManualSleeper now in Support/. Scheme test target is parallelizable=NO (suites run one at a time).
 - 4.1: catalog strings for 5.3: "Schrift", "Systemschrift", "Schriftgröße", "Textfarbe", "Position", "%lld Punkt", "%lld pt", positions "oben links/oben Mitte/oben rechts/Mitte links/Mitte/Mitte rechts/unten links/unten Mitte/unten rechts". DesignSettingsView reads font families in init — 4.4 container may cache. Bindings exposed as internal computed props for tests.
 - 4.3: catalog strings for 5.3: "Monitorauswahl", "Alle Monitore", "%@ (nicht verbunden)", "TickeTack beim Anmelden öffnen", "Das Öffnen beim Anmelden muss in den Systemeinstellungen erlaubt werden.", "Systemeinstellungen öffnen", "Fehler: %@". Construct as `GeneralSettingsView(settings:loginItem:screenProvider:)`.
+- 4.4: catalog strings for 5.3: "TickeTack Einstellungen", "Design", "Sprache", "Allgemein", "Einstellungen…", "TickeTack beenden". `Settings` scene not added yet (5.2) — `openSettings()` no-ops until then. Window title via .navigationTitle may be overridden by tab name in a Settings scene: verify in the launched app (5.2/6.2).
