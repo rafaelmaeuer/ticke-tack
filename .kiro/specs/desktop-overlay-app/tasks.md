@@ -37,7 +37,7 @@
     - _Boundary: MinuteBoundary, MinuteScheduling, TimerMinuteScheduler, MinuteClock_
     - _Requirements: 2.1, 2.2, 2.4, 2.8_
 
-- [ ] 2.2 (P) Implement the system time event monitor
+- [x] 2.2 (P) Implement the system time event monitor
     - Test first: posting wake, screens-wake, clock-change, time-zone-change, day-change and locale-change notifications on injected private notification centers calls the handler with the matching event; after stopping, no further calls
     - Observe the workspace center for the two wake events and the default center for the other four, on the main queue
     - Done when the event monitor tests pass for all six events and for stop
@@ -188,3 +188,4 @@
 - 1.1: hosted tests load unsigned → CI keeps `CODE_SIGNING_ALLOWED=NO`. Synchronized folders: new files in TickeTack/ and TickeTackTests/ need no pbxproj edits. Use `-derivedDataPath` outside the repo. Placeholder MenuBarExtra in TickeTackApp.swift is replaced in 4.4/5.2.
 - 1.3: RGBAColor clamps on init/decode only (components are `var` per design); TextStyle.fontSize clamps via didSet. ScreenDescriptor/LoginItemStatus tests live in TextStyleTests.swift (may move later).
 - 2.1: MinuteClock seeds currentMinute in init (readable before start()); refresh() is idempotent and re-arms only while running. Test helpers TimeBox/ChangeCounter live in MinuteClockTests.swift — move to Support/ if reused. design.md "ScheduledTick token" comment is stale (contract has schedule/cancel only).
+- 2.2: SystemTimeEventMonitor has no deinit cleanup — owner (5.1 coordinator) must call stop(); coordinator also calls NSTimeZone.resetSystemTimeZone() on .timeZoneChanged. workspaceCenter has no default: pass NSWorkspace.shared.notificationCenter.
