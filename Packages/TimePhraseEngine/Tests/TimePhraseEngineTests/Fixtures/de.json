@@ -1,0 +1,2865 @@
+{
+    "variant": "de",
+    "phrases": {
+        "00:00": ["Es ist Mitternacht."],
+        "00:01": ["Es ist nach Mitternacht."],
+        "00:02": ["Es ist nach Mitternacht."],
+        "00:03": ["Es ist fast fünf nach zwölf.", "Es ist gleich fünf nach zwölf."],
+        "00:04": ["Es ist fast fünf nach zwölf.", "Es ist gleich fünf nach zwölf."],
+        "00:05": [
+            "Es ist exakt fünf nach zwölf.",
+            "Es ist fünf nach zwölf.",
+            "Es ist genau fünf nach zwölf.",
+            "Es ist jetzt fünf nach zwölf."
+        ],
+        "00:06": ["Es ist circa fünf nach zwölf.", "Es ist etwa fünf nach zwölf."],
+        "00:07": ["Es ist circa fünf nach zwölf.", "Es ist etwa fünf nach zwölf."],
+        "00:08": ["Es ist fast zehn nach zwölf.", "Es ist gleich zehn nach zwölf."],
+        "00:09": ["Es ist fast zehn nach zwölf.", "Es ist gleich zehn nach zwölf."],
+        "00:10": [
+            "Es ist exakt zehn nach zwölf.",
+            "Es ist genau zehn nach zwölf.",
+            "Es ist jetzt zehn nach zwölf.",
+            "Es ist zehn nach zwölf."
+        ],
+        "00:11": ["Es ist circa zehn nach zwölf.", "Es ist etwa zehn nach zwölf."],
+        "00:12": ["Es ist circa zehn nach zwölf.", "Es ist etwa zehn nach zwölf."],
+        "00:13": ["Es ist fast viertel eins.", "Es ist gleich viertel eins."],
+        "00:14": ["Es ist fast viertel eins.", "Es ist gleich viertel eins."],
+        "00:15": [
+            "Es ist exakt viertel eins.",
+            "Es ist genau viertel eins.",
+            "Es ist jetzt viertel eins.",
+            "Es ist viertel eins."
+        ],
+        "00:16": ["Es ist circa viertel eins.", "Es ist etwa viertel eins."],
+        "00:17": ["Es ist circa viertel eins.", "Es ist etwa viertel eins."],
+        "00:18": ["Es ist fast zehn vor halb eins.", "Es ist gleich zehn vor halb eins."],
+        "00:19": ["Es ist fast zehn vor halb eins.", "Es ist gleich zehn vor halb eins."],
+        "00:20": [
+            "Es ist exakt zehn vor halb eins.",
+            "Es ist genau zehn vor halb eins.",
+            "Es ist jetzt zehn vor halb eins.",
+            "Es ist zehn vor halb eins."
+        ],
+        "00:21": ["Es ist circa zehn vor halb eins.", "Es ist etwa zehn vor halb eins."],
+        "00:22": ["Es ist circa zehn vor halb eins.", "Es ist etwa zehn vor halb eins."],
+        "00:23": ["Es ist fast fünf vor halb eins.", "Es ist gleich fünf vor halb eins."],
+        "00:24": ["Es ist fast fünf vor halb eins.", "Es ist gleich fünf vor halb eins."],
+        "00:25": [
+            "Es ist exakt fünf vor halb eins.",
+            "Es ist fünf vor halb eins.",
+            "Es ist genau fünf vor halb eins.",
+            "Es ist jetzt fünf vor halb eins."
+        ],
+        "00:26": ["Es ist circa fünf vor halb eins.", "Es ist etwa fünf vor halb eins."],
+        "00:27": ["Es ist circa fünf vor halb eins.", "Es ist etwa fünf vor halb eins."],
+        "00:28": ["Es ist fast halb eins.", "Es ist gleich halb eins."],
+        "00:29": ["Es ist fast halb eins.", "Es ist gleich halb eins."],
+        "00:30": [
+            "Es ist exakt halb eins.",
+            "Es ist genau halb eins.",
+            "Es ist halb eins.",
+            "Es ist jetzt halb eins."
+        ],
+        "00:31": ["Es ist circa halb eins.", "Es ist etwa halb eins."],
+        "00:32": ["Es ist circa halb eins.", "Es ist etwa halb eins."],
+        "00:33": ["Es ist fast fünf nach halb eins.", "Es ist gleich fünf nach halb eins."],
+        "00:34": ["Es ist fast fünf nach halb eins.", "Es ist gleich fünf nach halb eins."],
+        "00:35": [
+            "Es ist exakt fünf nach halb eins.",
+            "Es ist fünf nach halb eins.",
+            "Es ist genau fünf nach halb eins.",
+            "Es ist jetzt fünf nach halb eins."
+        ],
+        "00:36": ["Es ist circa fünf nach halb eins.", "Es ist etwa fünf nach halb eins."],
+        "00:37": ["Es ist circa fünf nach halb eins.", "Es ist etwa fünf nach halb eins."],
+        "00:38": ["Es ist fast zehn nach halb eins.", "Es ist gleich zehn nach halb eins."],
+        "00:39": ["Es ist fast zehn nach halb eins.", "Es ist gleich zehn nach halb eins."],
+        "00:40": [
+            "Es ist exakt zehn nach halb eins.",
+            "Es ist genau zehn nach halb eins.",
+            "Es ist jetzt zehn nach halb eins.",
+            "Es ist zehn nach halb eins."
+        ],
+        "00:41": ["Es ist circa zehn nach halb eins.", "Es ist etwa zehn nach halb eins."],
+        "00:42": ["Es ist circa zehn nach halb eins.", "Es ist etwa zehn nach halb eins."],
+        "00:43": ["Es ist fast dreiviertel eins.", "Es ist gleich dreiviertel eins."],
+        "00:44": ["Es ist fast dreiviertel eins.", "Es ist gleich dreiviertel eins."],
+        "00:45": [
+            "Es ist dreiviertel eins.",
+            "Es ist exakt dreiviertel eins.",
+            "Es ist genau dreiviertel eins.",
+            "Es ist jetzt dreiviertel eins."
+        ],
+        "00:46": ["Es ist circa dreiviertel eins.", "Es ist etwa dreiviertel eins."],
+        "00:47": ["Es ist circa dreiviertel eins.", "Es ist etwa dreiviertel eins."],
+        "00:48": ["Es ist fast zehn vor eins.", "Es ist gleich zehn vor eins."],
+        "00:49": ["Es ist fast zehn vor eins.", "Es ist gleich zehn vor eins."],
+        "00:50": [
+            "Es ist exakt zehn vor eins.",
+            "Es ist genau zehn vor eins.",
+            "Es ist jetzt zehn vor eins.",
+            "Es ist zehn vor eins."
+        ],
+        "00:51": ["Es ist circa zehn vor eins.", "Es ist etwa zehn vor eins."],
+        "00:52": ["Es ist circa zehn vor eins.", "Es ist etwa zehn vor eins."],
+        "00:53": ["Es ist fast fünf vor eins.", "Es ist gleich fünf vor eins."],
+        "00:54": ["Es ist fast fünf vor eins.", "Es ist gleich fünf vor eins."],
+        "00:55": [
+            "Es ist exakt fünf vor eins.",
+            "Es ist fünf vor eins.",
+            "Es ist genau fünf vor eins.",
+            "Es ist jetzt fünf vor eins."
+        ],
+        "00:56": ["Es ist circa fünf vor eins.", "Es ist etwa fünf vor eins."],
+        "00:57": ["Es ist circa fünf vor eins.", "Es ist etwa fünf vor eins."],
+        "00:58": ["Es ist demnächst ein Uhr."],
+        "00:59": ["Es ist kurz vor ein Uhr."],
+        "01:00": ["Es ist ein Uhr."],
+        "01:01": ["Es ist kurz nach ein Uhr."],
+        "01:02": ["Es ist kurz nach ein Uhr."],
+        "01:03": ["Es ist fast fünf nach eins.", "Es ist gleich fünf nach eins."],
+        "01:04": ["Es ist fast fünf nach eins.", "Es ist gleich fünf nach eins."],
+        "01:05": [
+            "Es ist exakt fünf nach eins.",
+            "Es ist fünf nach eins.",
+            "Es ist genau fünf nach eins.",
+            "Es ist jetzt fünf nach eins."
+        ],
+        "01:06": ["Es ist circa fünf nach eins.", "Es ist etwa fünf nach eins."],
+        "01:07": ["Es ist circa fünf nach eins.", "Es ist etwa fünf nach eins."],
+        "01:08": ["Es ist fast zehn nach eins.", "Es ist gleich zehn nach eins."],
+        "01:09": ["Es ist fast zehn nach eins.", "Es ist gleich zehn nach eins."],
+        "01:10": [
+            "Es ist exakt zehn nach eins.",
+            "Es ist genau zehn nach eins.",
+            "Es ist jetzt zehn nach eins.",
+            "Es ist zehn nach eins."
+        ],
+        "01:11": ["Es ist circa zehn nach eins.", "Es ist etwa zehn nach eins."],
+        "01:12": ["Es ist circa zehn nach eins.", "Es ist etwa zehn nach eins."],
+        "01:13": ["Es ist fast viertel zwei.", "Es ist gleich viertel zwei."],
+        "01:14": ["Es ist fast viertel zwei.", "Es ist gleich viertel zwei."],
+        "01:15": [
+            "Es ist exakt viertel zwei.",
+            "Es ist genau viertel zwei.",
+            "Es ist jetzt viertel zwei.",
+            "Es ist viertel zwei."
+        ],
+        "01:16": ["Es ist circa viertel zwei.", "Es ist etwa viertel zwei."],
+        "01:17": ["Es ist circa viertel zwei.", "Es ist etwa viertel zwei."],
+        "01:18": ["Es ist fast zehn vor halb zwei.", "Es ist gleich zehn vor halb zwei."],
+        "01:19": ["Es ist fast zehn vor halb zwei.", "Es ist gleich zehn vor halb zwei."],
+        "01:20": [
+            "Es ist exakt zehn vor halb zwei.",
+            "Es ist genau zehn vor halb zwei.",
+            "Es ist jetzt zehn vor halb zwei.",
+            "Es ist zehn vor halb zwei."
+        ],
+        "01:21": ["Es ist circa zehn vor halb zwei.", "Es ist etwa zehn vor halb zwei."],
+        "01:22": ["Es ist circa zehn vor halb zwei.", "Es ist etwa zehn vor halb zwei."],
+        "01:23": ["Es ist fast fünf vor halb zwei.", "Es ist gleich fünf vor halb zwei."],
+        "01:24": ["Es ist fast fünf vor halb zwei.", "Es ist gleich fünf vor halb zwei."],
+        "01:25": [
+            "Es ist exakt fünf vor halb zwei.",
+            "Es ist fünf vor halb zwei.",
+            "Es ist genau fünf vor halb zwei.",
+            "Es ist jetzt fünf vor halb zwei."
+        ],
+        "01:26": ["Es ist circa fünf vor halb zwei.", "Es ist etwa fünf vor halb zwei."],
+        "01:27": ["Es ist circa fünf vor halb zwei.", "Es ist etwa fünf vor halb zwei."],
+        "01:28": ["Es ist fast halb zwei.", "Es ist gleich halb zwei."],
+        "01:29": ["Es ist fast halb zwei.", "Es ist gleich halb zwei."],
+        "01:30": [
+            "Es ist exakt halb zwei.",
+            "Es ist genau halb zwei.",
+            "Es ist halb zwei.",
+            "Es ist jetzt halb zwei."
+        ],
+        "01:31": ["Es ist circa halb zwei.", "Es ist etwa halb zwei."],
+        "01:32": ["Es ist circa halb zwei.", "Es ist etwa halb zwei."],
+        "01:33": ["Es ist fast fünf nach halb zwei.", "Es ist gleich fünf nach halb zwei."],
+        "01:34": ["Es ist fast fünf nach halb zwei.", "Es ist gleich fünf nach halb zwei."],
+        "01:35": [
+            "Es ist exakt fünf nach halb zwei.",
+            "Es ist fünf nach halb zwei.",
+            "Es ist genau fünf nach halb zwei.",
+            "Es ist jetzt fünf nach halb zwei."
+        ],
+        "01:36": ["Es ist circa fünf nach halb zwei.", "Es ist etwa fünf nach halb zwei."],
+        "01:37": ["Es ist circa fünf nach halb zwei.", "Es ist etwa fünf nach halb zwei."],
+        "01:38": ["Es ist fast zehn nach halb zwei.", "Es ist gleich zehn nach halb zwei."],
+        "01:39": ["Es ist fast zehn nach halb zwei.", "Es ist gleich zehn nach halb zwei."],
+        "01:40": [
+            "Es ist exakt zehn nach halb zwei.",
+            "Es ist genau zehn nach halb zwei.",
+            "Es ist jetzt zehn nach halb zwei.",
+            "Es ist zehn nach halb zwei."
+        ],
+        "01:41": ["Es ist circa zehn nach halb zwei.", "Es ist etwa zehn nach halb zwei."],
+        "01:42": ["Es ist circa zehn nach halb zwei.", "Es ist etwa zehn nach halb zwei."],
+        "01:43": ["Es ist fast dreiviertel zwei.", "Es ist gleich dreiviertel zwei."],
+        "01:44": ["Es ist fast dreiviertel zwei.", "Es ist gleich dreiviertel zwei."],
+        "01:45": [
+            "Es ist dreiviertel zwei.",
+            "Es ist exakt dreiviertel zwei.",
+            "Es ist genau dreiviertel zwei.",
+            "Es ist jetzt dreiviertel zwei."
+        ],
+        "01:46": ["Es ist circa dreiviertel zwei.", "Es ist etwa dreiviertel zwei."],
+        "01:47": ["Es ist circa dreiviertel zwei.", "Es ist etwa dreiviertel zwei."],
+        "01:48": ["Es ist fast zehn vor zwei.", "Es ist gleich zehn vor zwei."],
+        "01:49": ["Es ist fast zehn vor zwei.", "Es ist gleich zehn vor zwei."],
+        "01:50": [
+            "Es ist exakt zehn vor zwei.",
+            "Es ist genau zehn vor zwei.",
+            "Es ist jetzt zehn vor zwei.",
+            "Es ist zehn vor zwei."
+        ],
+        "01:51": ["Es ist circa zehn vor zwei.", "Es ist etwa zehn vor zwei."],
+        "01:52": ["Es ist circa zehn vor zwei.", "Es ist etwa zehn vor zwei."],
+        "01:53": ["Es ist fast fünf vor zwei.", "Es ist gleich fünf vor zwei."],
+        "01:54": ["Es ist fast fünf vor zwei.", "Es ist gleich fünf vor zwei."],
+        "01:55": [
+            "Es ist exakt fünf vor zwei.",
+            "Es ist fünf vor zwei.",
+            "Es ist genau fünf vor zwei.",
+            "Es ist jetzt fünf vor zwei."
+        ],
+        "01:56": ["Es ist circa fünf vor zwei.", "Es ist etwa fünf vor zwei."],
+        "01:57": ["Es ist circa fünf vor zwei.", "Es ist etwa fünf vor zwei."],
+        "01:58": ["Es ist fast zwei Uhr.", "Es ist gleich zwei Uhr."],
+        "01:59": ["Es ist fast zwei Uhr.", "Es ist gleich zwei Uhr."],
+        "02:00": [
+            "Es ist exakt zwei Uhr.",
+            "Es ist genau zwei Uhr.",
+            "Es ist jetzt zwei Uhr.",
+            "Es ist zwei Uhr."
+        ],
+        "02:01": ["Es ist circa zwei Uhr.", "Es ist etwa zwei Uhr."],
+        "02:02": ["Es ist circa zwei Uhr.", "Es ist etwa zwei Uhr."],
+        "02:03": ["Es ist fast fünf nach zwei.", "Es ist gleich fünf nach zwei."],
+        "02:04": ["Es ist fast fünf nach zwei.", "Es ist gleich fünf nach zwei."],
+        "02:05": [
+            "Es ist exakt fünf nach zwei.",
+            "Es ist fünf nach zwei.",
+            "Es ist genau fünf nach zwei.",
+            "Es ist jetzt fünf nach zwei."
+        ],
+        "02:06": ["Es ist circa fünf nach zwei.", "Es ist etwa fünf nach zwei."],
+        "02:07": ["Es ist circa fünf nach zwei.", "Es ist etwa fünf nach zwei."],
+        "02:08": ["Es ist fast zehn nach zwei.", "Es ist gleich zehn nach zwei."],
+        "02:09": ["Es ist fast zehn nach zwei.", "Es ist gleich zehn nach zwei."],
+        "02:10": [
+            "Es ist exakt zehn nach zwei.",
+            "Es ist genau zehn nach zwei.",
+            "Es ist jetzt zehn nach zwei.",
+            "Es ist zehn nach zwei."
+        ],
+        "02:11": ["Es ist circa zehn nach zwei.", "Es ist etwa zehn nach zwei."],
+        "02:12": ["Es ist circa zehn nach zwei.", "Es ist etwa zehn nach zwei."],
+        "02:13": ["Es ist fast viertel drei.", "Es ist gleich viertel drei."],
+        "02:14": ["Es ist fast viertel drei.", "Es ist gleich viertel drei."],
+        "02:15": [
+            "Es ist exakt viertel drei.",
+            "Es ist genau viertel drei.",
+            "Es ist jetzt viertel drei.",
+            "Es ist viertel drei."
+        ],
+        "02:16": ["Es ist circa viertel drei.", "Es ist etwa viertel drei."],
+        "02:17": ["Es ist circa viertel drei.", "Es ist etwa viertel drei."],
+        "02:18": ["Es ist fast zehn vor halb drei.", "Es ist gleich zehn vor halb drei."],
+        "02:19": ["Es ist fast zehn vor halb drei.", "Es ist gleich zehn vor halb drei."],
+        "02:20": [
+            "Es ist exakt zehn vor halb drei.",
+            "Es ist genau zehn vor halb drei.",
+            "Es ist jetzt zehn vor halb drei.",
+            "Es ist zehn vor halb drei."
+        ],
+        "02:21": ["Es ist circa zehn vor halb drei.", "Es ist etwa zehn vor halb drei."],
+        "02:22": ["Es ist circa zehn vor halb drei.", "Es ist etwa zehn vor halb drei."],
+        "02:23": ["Es ist fast fünf vor halb drei.", "Es ist gleich fünf vor halb drei."],
+        "02:24": ["Es ist fast fünf vor halb drei.", "Es ist gleich fünf vor halb drei."],
+        "02:25": [
+            "Es ist exakt fünf vor halb drei.",
+            "Es ist fünf vor halb drei.",
+            "Es ist genau fünf vor halb drei.",
+            "Es ist jetzt fünf vor halb drei."
+        ],
+        "02:26": ["Es ist circa fünf vor halb drei.", "Es ist etwa fünf vor halb drei."],
+        "02:27": ["Es ist circa fünf vor halb drei.", "Es ist etwa fünf vor halb drei."],
+        "02:28": ["Es ist fast halb drei.", "Es ist gleich halb drei."],
+        "02:29": ["Es ist fast halb drei.", "Es ist gleich halb drei."],
+        "02:30": [
+            "Es ist exakt halb drei.",
+            "Es ist genau halb drei.",
+            "Es ist halb drei.",
+            "Es ist jetzt halb drei."
+        ],
+        "02:31": ["Es ist circa halb drei.", "Es ist etwa halb drei."],
+        "02:32": ["Es ist circa halb drei.", "Es ist etwa halb drei."],
+        "02:33": ["Es ist fast fünf nach halb drei.", "Es ist gleich fünf nach halb drei."],
+        "02:34": ["Es ist fast fünf nach halb drei.", "Es ist gleich fünf nach halb drei."],
+        "02:35": [
+            "Es ist exakt fünf nach halb drei.",
+            "Es ist fünf nach halb drei.",
+            "Es ist genau fünf nach halb drei.",
+            "Es ist jetzt fünf nach halb drei."
+        ],
+        "02:36": ["Es ist circa fünf nach halb drei.", "Es ist etwa fünf nach halb drei."],
+        "02:37": ["Es ist circa fünf nach halb drei.", "Es ist etwa fünf nach halb drei."],
+        "02:38": ["Es ist fast zehn nach halb drei.", "Es ist gleich zehn nach halb drei."],
+        "02:39": ["Es ist fast zehn nach halb drei.", "Es ist gleich zehn nach halb drei."],
+        "02:40": [
+            "Es ist exakt zehn nach halb drei.",
+            "Es ist genau zehn nach halb drei.",
+            "Es ist jetzt zehn nach halb drei.",
+            "Es ist zehn nach halb drei."
+        ],
+        "02:41": ["Es ist circa zehn nach halb drei.", "Es ist etwa zehn nach halb drei."],
+        "02:42": ["Es ist circa zehn nach halb drei.", "Es ist etwa zehn nach halb drei."],
+        "02:43": ["Es ist fast dreiviertel drei.", "Es ist gleich dreiviertel drei."],
+        "02:44": ["Es ist fast dreiviertel drei.", "Es ist gleich dreiviertel drei."],
+        "02:45": [
+            "Es ist dreiviertel drei.",
+            "Es ist exakt dreiviertel drei.",
+            "Es ist genau dreiviertel drei.",
+            "Es ist jetzt dreiviertel drei."
+        ],
+        "02:46": ["Es ist circa dreiviertel drei.", "Es ist etwa dreiviertel drei."],
+        "02:47": ["Es ist circa dreiviertel drei.", "Es ist etwa dreiviertel drei."],
+        "02:48": ["Es ist fast zehn vor drei.", "Es ist gleich zehn vor drei."],
+        "02:49": ["Es ist fast zehn vor drei.", "Es ist gleich zehn vor drei."],
+        "02:50": [
+            "Es ist exakt zehn vor drei.",
+            "Es ist genau zehn vor drei.",
+            "Es ist jetzt zehn vor drei.",
+            "Es ist zehn vor drei."
+        ],
+        "02:51": ["Es ist circa zehn vor drei.", "Es ist etwa zehn vor drei."],
+        "02:52": ["Es ist circa zehn vor drei.", "Es ist etwa zehn vor drei."],
+        "02:53": ["Es ist fast fünf vor drei.", "Es ist gleich fünf vor drei."],
+        "02:54": ["Es ist fast fünf vor drei.", "Es ist gleich fünf vor drei."],
+        "02:55": [
+            "Es ist exakt fünf vor drei.",
+            "Es ist fünf vor drei.",
+            "Es ist genau fünf vor drei.",
+            "Es ist jetzt fünf vor drei."
+        ],
+        "02:56": ["Es ist circa fünf vor drei.", "Es ist etwa fünf vor drei."],
+        "02:57": ["Es ist circa fünf vor drei.", "Es ist etwa fünf vor drei."],
+        "02:58": ["Es ist fast drei Uhr.", "Es ist gleich drei Uhr."],
+        "02:59": ["Es ist fast drei Uhr.", "Es ist gleich drei Uhr."],
+        "03:00": [
+            "Es ist drei Uhr.",
+            "Es ist exakt drei Uhr.",
+            "Es ist genau drei Uhr.",
+            "Es ist jetzt drei Uhr."
+        ],
+        "03:01": ["Es ist circa drei Uhr.", "Es ist etwa drei Uhr."],
+        "03:02": ["Es ist circa drei Uhr.", "Es ist etwa drei Uhr."],
+        "03:03": ["Es ist fast fünf nach drei.", "Es ist gleich fünf nach drei."],
+        "03:04": ["Es ist fast fünf nach drei.", "Es ist gleich fünf nach drei."],
+        "03:05": [
+            "Es ist exakt fünf nach drei.",
+            "Es ist fünf nach drei.",
+            "Es ist genau fünf nach drei.",
+            "Es ist jetzt fünf nach drei."
+        ],
+        "03:06": ["Es ist circa fünf nach drei.", "Es ist etwa fünf nach drei."],
+        "03:07": ["Es ist circa fünf nach drei.", "Es ist etwa fünf nach drei."],
+        "03:08": ["Es ist fast zehn nach drei.", "Es ist gleich zehn nach drei."],
+        "03:09": ["Es ist fast zehn nach drei.", "Es ist gleich zehn nach drei."],
+        "03:10": [
+            "Es ist exakt zehn nach drei.",
+            "Es ist genau zehn nach drei.",
+            "Es ist jetzt zehn nach drei.",
+            "Es ist zehn nach drei."
+        ],
+        "03:11": ["Es ist circa zehn nach drei.", "Es ist etwa zehn nach drei."],
+        "03:12": ["Es ist circa zehn nach drei.", "Es ist etwa zehn nach drei."],
+        "03:13": ["Es ist fast viertel vier.", "Es ist gleich viertel vier."],
+        "03:14": ["Es ist fast viertel vier.", "Es ist gleich viertel vier."],
+        "03:15": [
+            "Es ist exakt viertel vier.",
+            "Es ist genau viertel vier.",
+            "Es ist jetzt viertel vier.",
+            "Es ist viertel vier."
+        ],
+        "03:16": ["Es ist circa viertel vier.", "Es ist etwa viertel vier."],
+        "03:17": ["Es ist circa viertel vier.", "Es ist etwa viertel vier."],
+        "03:18": ["Es ist fast zehn vor halb vier.", "Es ist gleich zehn vor halb vier."],
+        "03:19": ["Es ist fast zehn vor halb vier.", "Es ist gleich zehn vor halb vier."],
+        "03:20": [
+            "Es ist exakt zehn vor halb vier.",
+            "Es ist genau zehn vor halb vier.",
+            "Es ist jetzt zehn vor halb vier.",
+            "Es ist zehn vor halb vier."
+        ],
+        "03:21": ["Es ist circa zehn vor halb vier.", "Es ist etwa zehn vor halb vier."],
+        "03:22": ["Es ist circa zehn vor halb vier.", "Es ist etwa zehn vor halb vier."],
+        "03:23": ["Es ist fast fünf vor halb vier.", "Es ist gleich fünf vor halb vier."],
+        "03:24": ["Es ist fast fünf vor halb vier.", "Es ist gleich fünf vor halb vier."],
+        "03:25": [
+            "Es ist exakt fünf vor halb vier.",
+            "Es ist fünf vor halb vier.",
+            "Es ist genau fünf vor halb vier.",
+            "Es ist jetzt fünf vor halb vier."
+        ],
+        "03:26": ["Es ist circa fünf vor halb vier.", "Es ist etwa fünf vor halb vier."],
+        "03:27": ["Es ist circa fünf vor halb vier.", "Es ist etwa fünf vor halb vier."],
+        "03:28": ["Es ist fast halb vier.", "Es ist gleich halb vier."],
+        "03:29": ["Es ist fast halb vier.", "Es ist gleich halb vier."],
+        "03:30": [
+            "Es ist exakt halb vier.",
+            "Es ist genau halb vier.",
+            "Es ist halb vier.",
+            "Es ist jetzt halb vier."
+        ],
+        "03:31": ["Es ist circa halb vier.", "Es ist etwa halb vier."],
+        "03:32": ["Es ist circa halb vier.", "Es ist etwa halb vier."],
+        "03:33": ["Es ist fast fünf nach halb vier.", "Es ist gleich fünf nach halb vier."],
+        "03:34": ["Es ist fast fünf nach halb vier.", "Es ist gleich fünf nach halb vier."],
+        "03:35": [
+            "Es ist exakt fünf nach halb vier.",
+            "Es ist fünf nach halb vier.",
+            "Es ist genau fünf nach halb vier.",
+            "Es ist jetzt fünf nach halb vier."
+        ],
+        "03:36": ["Es ist circa fünf nach halb vier.", "Es ist etwa fünf nach halb vier."],
+        "03:37": ["Es ist circa fünf nach halb vier.", "Es ist etwa fünf nach halb vier."],
+        "03:38": ["Es ist fast zehn nach halb vier.", "Es ist gleich zehn nach halb vier."],
+        "03:39": ["Es ist fast zehn nach halb vier.", "Es ist gleich zehn nach halb vier."],
+        "03:40": [
+            "Es ist exakt zehn nach halb vier.",
+            "Es ist genau zehn nach halb vier.",
+            "Es ist jetzt zehn nach halb vier.",
+            "Es ist zehn nach halb vier."
+        ],
+        "03:41": ["Es ist circa zehn nach halb vier.", "Es ist etwa zehn nach halb vier."],
+        "03:42": ["Es ist circa zehn nach halb vier.", "Es ist etwa zehn nach halb vier."],
+        "03:43": ["Es ist fast dreiviertel vier.", "Es ist gleich dreiviertel vier."],
+        "03:44": ["Es ist fast dreiviertel vier.", "Es ist gleich dreiviertel vier."],
+        "03:45": [
+            "Es ist dreiviertel vier.",
+            "Es ist exakt dreiviertel vier.",
+            "Es ist genau dreiviertel vier.",
+            "Es ist jetzt dreiviertel vier."
+        ],
+        "03:46": ["Es ist circa dreiviertel vier.", "Es ist etwa dreiviertel vier."],
+        "03:47": ["Es ist circa dreiviertel vier.", "Es ist etwa dreiviertel vier."],
+        "03:48": ["Es ist fast zehn vor vier.", "Es ist gleich zehn vor vier."],
+        "03:49": ["Es ist fast zehn vor vier.", "Es ist gleich zehn vor vier."],
+        "03:50": [
+            "Es ist exakt zehn vor vier.",
+            "Es ist genau zehn vor vier.",
+            "Es ist jetzt zehn vor vier.",
+            "Es ist zehn vor vier."
+        ],
+        "03:51": ["Es ist circa zehn vor vier.", "Es ist etwa zehn vor vier."],
+        "03:52": ["Es ist circa zehn vor vier.", "Es ist etwa zehn vor vier."],
+        "03:53": ["Es ist fast fünf vor vier.", "Es ist gleich fünf vor vier."],
+        "03:54": ["Es ist fast fünf vor vier.", "Es ist gleich fünf vor vier."],
+        "03:55": [
+            "Es ist exakt fünf vor vier.",
+            "Es ist fünf vor vier.",
+            "Es ist genau fünf vor vier.",
+            "Es ist jetzt fünf vor vier."
+        ],
+        "03:56": ["Es ist circa fünf vor vier.", "Es ist etwa fünf vor vier."],
+        "03:57": ["Es ist circa fünf vor vier.", "Es ist etwa fünf vor vier."],
+        "03:58": ["Es ist fast vier Uhr.", "Es ist gleich vier Uhr."],
+        "03:59": ["Es ist fast vier Uhr.", "Es ist gleich vier Uhr."],
+        "04:00": [
+            "Es ist exakt vier Uhr.",
+            "Es ist genau vier Uhr.",
+            "Es ist jetzt vier Uhr.",
+            "Es ist vier Uhr."
+        ],
+        "04:01": ["Es ist circa vier Uhr.", "Es ist etwa vier Uhr."],
+        "04:02": ["Es ist circa vier Uhr.", "Es ist etwa vier Uhr."],
+        "04:03": ["Es ist fast fünf nach vier.", "Es ist gleich fünf nach vier."],
+        "04:04": ["Es ist fast fünf nach vier.", "Es ist gleich fünf nach vier."],
+        "04:05": [
+            "Es ist exakt fünf nach vier.",
+            "Es ist fünf nach vier.",
+            "Es ist genau fünf nach vier.",
+            "Es ist jetzt fünf nach vier."
+        ],
+        "04:06": ["Es ist circa fünf nach vier.", "Es ist etwa fünf nach vier."],
+        "04:07": ["Es ist circa fünf nach vier.", "Es ist etwa fünf nach vier."],
+        "04:08": ["Es ist fast zehn nach vier.", "Es ist gleich zehn nach vier."],
+        "04:09": ["Es ist fast zehn nach vier.", "Es ist gleich zehn nach vier."],
+        "04:10": [
+            "Es ist exakt zehn nach vier.",
+            "Es ist genau zehn nach vier.",
+            "Es ist jetzt zehn nach vier.",
+            "Es ist zehn nach vier."
+        ],
+        "04:11": ["Es ist circa zehn nach vier.", "Es ist etwa zehn nach vier."],
+        "04:12": ["Es ist circa zehn nach vier.", "Es ist etwa zehn nach vier."],
+        "04:13": ["Es ist fast viertel fünf.", "Es ist gleich viertel fünf."],
+        "04:14": ["Es ist fast viertel fünf.", "Es ist gleich viertel fünf."],
+        "04:15": [
+            "Es ist exakt viertel fünf.",
+            "Es ist genau viertel fünf.",
+            "Es ist jetzt viertel fünf.",
+            "Es ist viertel fünf."
+        ],
+        "04:16": ["Es ist circa viertel fünf.", "Es ist etwa viertel fünf."],
+        "04:17": ["Es ist circa viertel fünf.", "Es ist etwa viertel fünf."],
+        "04:18": ["Es ist fast zehn vor halb fünf.", "Es ist gleich zehn vor halb fünf."],
+        "04:19": ["Es ist fast zehn vor halb fünf.", "Es ist gleich zehn vor halb fünf."],
+        "04:20": [
+            "Es ist exakt zehn vor halb fünf.",
+            "Es ist genau zehn vor halb fünf.",
+            "Es ist jetzt zehn vor halb fünf.",
+            "Es ist zehn vor halb fünf."
+        ],
+        "04:21": ["Es ist circa zehn vor halb fünf.", "Es ist etwa zehn vor halb fünf."],
+        "04:22": ["Es ist circa zehn vor halb fünf.", "Es ist etwa zehn vor halb fünf."],
+        "04:23": ["Es ist fast fünf vor halb fünf.", "Es ist gleich fünf vor halb fünf."],
+        "04:24": ["Es ist fast fünf vor halb fünf.", "Es ist gleich fünf vor halb fünf."],
+        "04:25": [
+            "Es ist exakt fünf vor halb fünf.",
+            "Es ist fünf vor halb fünf.",
+            "Es ist genau fünf vor halb fünf.",
+            "Es ist jetzt fünf vor halb fünf."
+        ],
+        "04:26": ["Es ist circa fünf vor halb fünf.", "Es ist etwa fünf vor halb fünf."],
+        "04:27": ["Es ist circa fünf vor halb fünf.", "Es ist etwa fünf vor halb fünf."],
+        "04:28": ["Es ist fast halb fünf.", "Es ist gleich halb fünf."],
+        "04:29": ["Es ist fast halb fünf.", "Es ist gleich halb fünf."],
+        "04:30": [
+            "Es ist exakt halb fünf.",
+            "Es ist genau halb fünf.",
+            "Es ist halb fünf.",
+            "Es ist jetzt halb fünf."
+        ],
+        "04:31": ["Es ist circa halb fünf.", "Es ist etwa halb fünf."],
+        "04:32": ["Es ist circa halb fünf.", "Es ist etwa halb fünf."],
+        "04:33": ["Es ist fast fünf nach halb fünf.", "Es ist gleich fünf nach halb fünf."],
+        "04:34": ["Es ist fast fünf nach halb fünf.", "Es ist gleich fünf nach halb fünf."],
+        "04:35": [
+            "Es ist exakt fünf nach halb fünf.",
+            "Es ist fünf nach halb fünf.",
+            "Es ist genau fünf nach halb fünf.",
+            "Es ist jetzt fünf nach halb fünf."
+        ],
+        "04:36": ["Es ist circa fünf nach halb fünf.", "Es ist etwa fünf nach halb fünf."],
+        "04:37": ["Es ist circa fünf nach halb fünf.", "Es ist etwa fünf nach halb fünf."],
+        "04:38": ["Es ist fast zehn nach halb fünf.", "Es ist gleich zehn nach halb fünf."],
+        "04:39": ["Es ist fast zehn nach halb fünf.", "Es ist gleich zehn nach halb fünf."],
+        "04:40": [
+            "Es ist exakt zehn nach halb fünf.",
+            "Es ist genau zehn nach halb fünf.",
+            "Es ist jetzt zehn nach halb fünf.",
+            "Es ist zehn nach halb fünf."
+        ],
+        "04:41": ["Es ist circa zehn nach halb fünf.", "Es ist etwa zehn nach halb fünf."],
+        "04:42": ["Es ist circa zehn nach halb fünf.", "Es ist etwa zehn nach halb fünf."],
+        "04:43": ["Es ist fast dreiviertel fünf.", "Es ist gleich dreiviertel fünf."],
+        "04:44": ["Es ist fast dreiviertel fünf.", "Es ist gleich dreiviertel fünf."],
+        "04:45": [
+            "Es ist dreiviertel fünf.",
+            "Es ist exakt dreiviertel fünf.",
+            "Es ist genau dreiviertel fünf.",
+            "Es ist jetzt dreiviertel fünf."
+        ],
+        "04:46": ["Es ist circa dreiviertel fünf.", "Es ist etwa dreiviertel fünf."],
+        "04:47": ["Es ist circa dreiviertel fünf.", "Es ist etwa dreiviertel fünf."],
+        "04:48": ["Es ist fast zehn vor fünf.", "Es ist gleich zehn vor fünf."],
+        "04:49": ["Es ist fast zehn vor fünf.", "Es ist gleich zehn vor fünf."],
+        "04:50": [
+            "Es ist exakt zehn vor fünf.",
+            "Es ist genau zehn vor fünf.",
+            "Es ist jetzt zehn vor fünf.",
+            "Es ist zehn vor fünf."
+        ],
+        "04:51": ["Es ist circa zehn vor fünf.", "Es ist etwa zehn vor fünf."],
+        "04:52": ["Es ist circa zehn vor fünf.", "Es ist etwa zehn vor fünf."],
+        "04:53": ["Es ist fast fünf vor fünf.", "Es ist gleich fünf vor fünf."],
+        "04:54": ["Es ist fast fünf vor fünf.", "Es ist gleich fünf vor fünf."],
+        "04:55": [
+            "Es ist exakt fünf vor fünf.",
+            "Es ist fünf vor fünf.",
+            "Es ist genau fünf vor fünf.",
+            "Es ist jetzt fünf vor fünf."
+        ],
+        "04:56": ["Es ist circa fünf vor fünf.", "Es ist etwa fünf vor fünf."],
+        "04:57": ["Es ist circa fünf vor fünf.", "Es ist etwa fünf vor fünf."],
+        "04:58": ["Es ist fast fünf Uhr.", "Es ist gleich fünf Uhr."],
+        "04:59": ["Es ist fast fünf Uhr.", "Es ist gleich fünf Uhr."],
+        "05:00": [
+            "Es ist exakt fünf Uhr.",
+            "Es ist fünf Uhr.",
+            "Es ist genau fünf Uhr.",
+            "Es ist jetzt fünf Uhr."
+        ],
+        "05:01": ["Es ist circa fünf Uhr.", "Es ist etwa fünf Uhr."],
+        "05:02": ["Es ist circa fünf Uhr.", "Es ist etwa fünf Uhr."],
+        "05:03": ["Es ist fast fünf nach fünf.", "Es ist gleich fünf nach fünf."],
+        "05:04": ["Es ist fast fünf nach fünf.", "Es ist gleich fünf nach fünf."],
+        "05:05": [
+            "Es ist exakt fünf nach fünf.",
+            "Es ist fünf nach fünf.",
+            "Es ist genau fünf nach fünf.",
+            "Es ist jetzt fünf nach fünf."
+        ],
+        "05:06": ["Es ist circa fünf nach fünf.", "Es ist etwa fünf nach fünf."],
+        "05:07": ["Es ist circa fünf nach fünf.", "Es ist etwa fünf nach fünf."],
+        "05:08": ["Es ist fast zehn nach fünf.", "Es ist gleich zehn nach fünf."],
+        "05:09": ["Es ist fast zehn nach fünf.", "Es ist gleich zehn nach fünf."],
+        "05:10": [
+            "Es ist exakt zehn nach fünf.",
+            "Es ist genau zehn nach fünf.",
+            "Es ist jetzt zehn nach fünf.",
+            "Es ist zehn nach fünf."
+        ],
+        "05:11": ["Es ist circa zehn nach fünf.", "Es ist etwa zehn nach fünf."],
+        "05:12": ["Es ist circa zehn nach fünf.", "Es ist etwa zehn nach fünf."],
+        "05:13": ["Es ist fast viertel sechs.", "Es ist gleich viertel sechs."],
+        "05:14": ["Es ist fast viertel sechs.", "Es ist gleich viertel sechs."],
+        "05:15": [
+            "Es ist exakt viertel sechs.",
+            "Es ist genau viertel sechs.",
+            "Es ist jetzt viertel sechs.",
+            "Es ist viertel sechs."
+        ],
+        "05:16": ["Es ist circa viertel sechs.", "Es ist etwa viertel sechs."],
+        "05:17": ["Es ist circa viertel sechs.", "Es ist etwa viertel sechs."],
+        "05:18": ["Es ist fast zehn vor halb sechs.", "Es ist gleich zehn vor halb sechs."],
+        "05:19": ["Es ist fast zehn vor halb sechs.", "Es ist gleich zehn vor halb sechs."],
+        "05:20": [
+            "Es ist exakt zehn vor halb sechs.",
+            "Es ist genau zehn vor halb sechs.",
+            "Es ist jetzt zehn vor halb sechs.",
+            "Es ist zehn vor halb sechs."
+        ],
+        "05:21": ["Es ist circa zehn vor halb sechs.", "Es ist etwa zehn vor halb sechs."],
+        "05:22": ["Es ist circa zehn vor halb sechs.", "Es ist etwa zehn vor halb sechs."],
+        "05:23": ["Es ist fast fünf vor halb sechs.", "Es ist gleich fünf vor halb sechs."],
+        "05:24": ["Es ist fast fünf vor halb sechs.", "Es ist gleich fünf vor halb sechs."],
+        "05:25": [
+            "Es ist exakt fünf vor halb sechs.",
+            "Es ist fünf vor halb sechs.",
+            "Es ist genau fünf vor halb sechs.",
+            "Es ist jetzt fünf vor halb sechs."
+        ],
+        "05:26": ["Es ist circa fünf vor halb sechs.", "Es ist etwa fünf vor halb sechs."],
+        "05:27": ["Es ist circa fünf vor halb sechs.", "Es ist etwa fünf vor halb sechs."],
+        "05:28": ["Es ist fast halb sechs.", "Es ist gleich halb sechs."],
+        "05:29": ["Es ist fast halb sechs.", "Es ist gleich halb sechs."],
+        "05:30": [
+            "Es ist exakt halb sechs.",
+            "Es ist genau halb sechs.",
+            "Es ist halb sechs.",
+            "Es ist jetzt halb sechs."
+        ],
+        "05:31": ["Es ist circa halb sechs.", "Es ist etwa halb sechs."],
+        "05:32": ["Es ist circa halb sechs.", "Es ist etwa halb sechs."],
+        "05:33": ["Es ist fast fünf nach halb sechs.", "Es ist gleich fünf nach halb sechs."],
+        "05:34": ["Es ist fast fünf nach halb sechs.", "Es ist gleich fünf nach halb sechs."],
+        "05:35": [
+            "Es ist exakt fünf nach halb sechs.",
+            "Es ist fünf nach halb sechs.",
+            "Es ist genau fünf nach halb sechs.",
+            "Es ist jetzt fünf nach halb sechs."
+        ],
+        "05:36": ["Es ist circa fünf nach halb sechs.", "Es ist etwa fünf nach halb sechs."],
+        "05:37": ["Es ist circa fünf nach halb sechs.", "Es ist etwa fünf nach halb sechs."],
+        "05:38": ["Es ist fast zehn nach halb sechs.", "Es ist gleich zehn nach halb sechs."],
+        "05:39": ["Es ist fast zehn nach halb sechs.", "Es ist gleich zehn nach halb sechs."],
+        "05:40": [
+            "Es ist exakt zehn nach halb sechs.",
+            "Es ist genau zehn nach halb sechs.",
+            "Es ist jetzt zehn nach halb sechs.",
+            "Es ist zehn nach halb sechs."
+        ],
+        "05:41": ["Es ist circa zehn nach halb sechs.", "Es ist etwa zehn nach halb sechs."],
+        "05:42": ["Es ist circa zehn nach halb sechs.", "Es ist etwa zehn nach halb sechs."],
+        "05:43": ["Es ist fast dreiviertel sechs.", "Es ist gleich dreiviertel sechs."],
+        "05:44": ["Es ist fast dreiviertel sechs.", "Es ist gleich dreiviertel sechs."],
+        "05:45": [
+            "Es ist dreiviertel sechs.",
+            "Es ist exakt dreiviertel sechs.",
+            "Es ist genau dreiviertel sechs.",
+            "Es ist jetzt dreiviertel sechs."
+        ],
+        "05:46": ["Es ist circa dreiviertel sechs.", "Es ist etwa dreiviertel sechs."],
+        "05:47": ["Es ist circa dreiviertel sechs.", "Es ist etwa dreiviertel sechs."],
+        "05:48": ["Es ist fast zehn vor sechs.", "Es ist gleich zehn vor sechs."],
+        "05:49": ["Es ist fast zehn vor sechs.", "Es ist gleich zehn vor sechs."],
+        "05:50": [
+            "Es ist exakt zehn vor sechs.",
+            "Es ist genau zehn vor sechs.",
+            "Es ist jetzt zehn vor sechs.",
+            "Es ist zehn vor sechs."
+        ],
+        "05:51": ["Es ist circa zehn vor sechs.", "Es ist etwa zehn vor sechs."],
+        "05:52": ["Es ist circa zehn vor sechs.", "Es ist etwa zehn vor sechs."],
+        "05:53": ["Es ist fast fünf vor sechs.", "Es ist gleich fünf vor sechs."],
+        "05:54": ["Es ist fast fünf vor sechs.", "Es ist gleich fünf vor sechs."],
+        "05:55": [
+            "Es ist exakt fünf vor sechs.",
+            "Es ist fünf vor sechs.",
+            "Es ist genau fünf vor sechs.",
+            "Es ist jetzt fünf vor sechs."
+        ],
+        "05:56": ["Es ist circa fünf vor sechs.", "Es ist etwa fünf vor sechs."],
+        "05:57": ["Es ist circa fünf vor sechs.", "Es ist etwa fünf vor sechs."],
+        "05:58": ["Es ist fast sechs Uhr.", "Es ist gleich sechs Uhr."],
+        "05:59": ["Es ist fast sechs Uhr.", "Es ist gleich sechs Uhr."],
+        "06:00": [
+            "Es ist exakt sechs Uhr.",
+            "Es ist genau sechs Uhr.",
+            "Es ist jetzt sechs Uhr.",
+            "Es ist sechs Uhr."
+        ],
+        "06:01": ["Es ist circa sechs Uhr.", "Es ist etwa sechs Uhr."],
+        "06:02": ["Es ist circa sechs Uhr.", "Es ist etwa sechs Uhr."],
+        "06:03": ["Es ist fast fünf nach sechs.", "Es ist gleich fünf nach sechs."],
+        "06:04": ["Es ist fast fünf nach sechs.", "Es ist gleich fünf nach sechs."],
+        "06:05": [
+            "Es ist exakt fünf nach sechs.",
+            "Es ist fünf nach sechs.",
+            "Es ist genau fünf nach sechs.",
+            "Es ist jetzt fünf nach sechs."
+        ],
+        "06:06": ["Es ist circa fünf nach sechs.", "Es ist etwa fünf nach sechs."],
+        "06:07": ["Es ist circa fünf nach sechs.", "Es ist etwa fünf nach sechs."],
+        "06:08": ["Es ist fast zehn nach sechs.", "Es ist gleich zehn nach sechs."],
+        "06:09": ["Es ist fast zehn nach sechs.", "Es ist gleich zehn nach sechs."],
+        "06:10": [
+            "Es ist exakt zehn nach sechs.",
+            "Es ist genau zehn nach sechs.",
+            "Es ist jetzt zehn nach sechs.",
+            "Es ist zehn nach sechs."
+        ],
+        "06:11": ["Es ist circa zehn nach sechs.", "Es ist etwa zehn nach sechs."],
+        "06:12": ["Es ist circa zehn nach sechs.", "Es ist etwa zehn nach sechs."],
+        "06:13": ["Es ist fast viertel sieben.", "Es ist gleich viertel sieben."],
+        "06:14": ["Es ist fast viertel sieben.", "Es ist gleich viertel sieben."],
+        "06:15": [
+            "Es ist exakt viertel sieben.",
+            "Es ist genau viertel sieben.",
+            "Es ist jetzt viertel sieben.",
+            "Es ist viertel sieben."
+        ],
+        "06:16": ["Es ist circa viertel sieben.", "Es ist etwa viertel sieben."],
+        "06:17": ["Es ist circa viertel sieben.", "Es ist etwa viertel sieben."],
+        "06:18": ["Es ist fast zehn vor halb sieben.", "Es ist gleich zehn vor halb sieben."],
+        "06:19": ["Es ist fast zehn vor halb sieben.", "Es ist gleich zehn vor halb sieben."],
+        "06:20": [
+            "Es ist exakt zehn vor halb sieben.",
+            "Es ist genau zehn vor halb sieben.",
+            "Es ist jetzt zehn vor halb sieben.",
+            "Es ist zehn vor halb sieben."
+        ],
+        "06:21": ["Es ist circa zehn vor halb sieben.", "Es ist etwa zehn vor halb sieben."],
+        "06:22": ["Es ist circa zehn vor halb sieben.", "Es ist etwa zehn vor halb sieben."],
+        "06:23": ["Es ist fast fünf vor halb sieben.", "Es ist gleich fünf vor halb sieben."],
+        "06:24": ["Es ist fast fünf vor halb sieben.", "Es ist gleich fünf vor halb sieben."],
+        "06:25": [
+            "Es ist exakt fünf vor halb sieben.",
+            "Es ist fünf vor halb sieben.",
+            "Es ist genau fünf vor halb sieben.",
+            "Es ist jetzt fünf vor halb sieben."
+        ],
+        "06:26": ["Es ist circa fünf vor halb sieben.", "Es ist etwa fünf vor halb sieben."],
+        "06:27": ["Es ist circa fünf vor halb sieben.", "Es ist etwa fünf vor halb sieben."],
+        "06:28": ["Es ist fast halb sieben.", "Es ist gleich halb sieben."],
+        "06:29": ["Es ist fast halb sieben.", "Es ist gleich halb sieben."],
+        "06:30": [
+            "Es ist exakt halb sieben.",
+            "Es ist genau halb sieben.",
+            "Es ist halb sieben.",
+            "Es ist jetzt halb sieben."
+        ],
+        "06:31": ["Es ist circa halb sieben.", "Es ist etwa halb sieben."],
+        "06:32": ["Es ist circa halb sieben.", "Es ist etwa halb sieben."],
+        "06:33": ["Es ist fast fünf nach halb sieben.", "Es ist gleich fünf nach halb sieben."],
+        "06:34": ["Es ist fast fünf nach halb sieben.", "Es ist gleich fünf nach halb sieben."],
+        "06:35": [
+            "Es ist exakt fünf nach halb sieben.",
+            "Es ist fünf nach halb sieben.",
+            "Es ist genau fünf nach halb sieben.",
+            "Es ist jetzt fünf nach halb sieben."
+        ],
+        "06:36": ["Es ist circa fünf nach halb sieben.", "Es ist etwa fünf nach halb sieben."],
+        "06:37": ["Es ist circa fünf nach halb sieben.", "Es ist etwa fünf nach halb sieben."],
+        "06:38": ["Es ist fast zehn nach halb sieben.", "Es ist gleich zehn nach halb sieben."],
+        "06:39": ["Es ist fast zehn nach halb sieben.", "Es ist gleich zehn nach halb sieben."],
+        "06:40": [
+            "Es ist exakt zehn nach halb sieben.",
+            "Es ist genau zehn nach halb sieben.",
+            "Es ist jetzt zehn nach halb sieben.",
+            "Es ist zehn nach halb sieben."
+        ],
+        "06:41": ["Es ist circa zehn nach halb sieben.", "Es ist etwa zehn nach halb sieben."],
+        "06:42": ["Es ist circa zehn nach halb sieben.", "Es ist etwa zehn nach halb sieben."],
+        "06:43": ["Es ist fast dreiviertel sieben.", "Es ist gleich dreiviertel sieben."],
+        "06:44": ["Es ist fast dreiviertel sieben.", "Es ist gleich dreiviertel sieben."],
+        "06:45": [
+            "Es ist dreiviertel sieben.",
+            "Es ist exakt dreiviertel sieben.",
+            "Es ist genau dreiviertel sieben.",
+            "Es ist jetzt dreiviertel sieben."
+        ],
+        "06:46": ["Es ist circa dreiviertel sieben.", "Es ist etwa dreiviertel sieben."],
+        "06:47": ["Es ist circa dreiviertel sieben.", "Es ist etwa dreiviertel sieben."],
+        "06:48": ["Es ist fast zehn vor sieben.", "Es ist gleich zehn vor sieben."],
+        "06:49": ["Es ist fast zehn vor sieben.", "Es ist gleich zehn vor sieben."],
+        "06:50": [
+            "Es ist exakt zehn vor sieben.",
+            "Es ist genau zehn vor sieben.",
+            "Es ist jetzt zehn vor sieben.",
+            "Es ist zehn vor sieben."
+        ],
+        "06:51": ["Es ist circa zehn vor sieben.", "Es ist etwa zehn vor sieben."],
+        "06:52": ["Es ist circa zehn vor sieben.", "Es ist etwa zehn vor sieben."],
+        "06:53": ["Es ist fast fünf vor sieben.", "Es ist gleich fünf vor sieben."],
+        "06:54": ["Es ist fast fünf vor sieben.", "Es ist gleich fünf vor sieben."],
+        "06:55": [
+            "Es ist exakt fünf vor sieben.",
+            "Es ist fünf vor sieben.",
+            "Es ist genau fünf vor sieben.",
+            "Es ist jetzt fünf vor sieben."
+        ],
+        "06:56": ["Es ist circa fünf vor sieben.", "Es ist etwa fünf vor sieben."],
+        "06:57": ["Es ist circa fünf vor sieben.", "Es ist etwa fünf vor sieben."],
+        "06:58": ["Es ist fast sieben Uhr.", "Es ist gleich sieben Uhr."],
+        "06:59": ["Es ist fast sieben Uhr.", "Es ist gleich sieben Uhr."],
+        "07:00": [
+            "Es ist exakt sieben Uhr.",
+            "Es ist genau sieben Uhr.",
+            "Es ist jetzt sieben Uhr.",
+            "Es ist sieben Uhr."
+        ],
+        "07:01": ["Es ist circa sieben Uhr.", "Es ist etwa sieben Uhr."],
+        "07:02": ["Es ist circa sieben Uhr.", "Es ist etwa sieben Uhr."],
+        "07:03": ["Es ist fast fünf nach sieben.", "Es ist gleich fünf nach sieben."],
+        "07:04": ["Es ist fast fünf nach sieben.", "Es ist gleich fünf nach sieben."],
+        "07:05": [
+            "Es ist exakt fünf nach sieben.",
+            "Es ist fünf nach sieben.",
+            "Es ist genau fünf nach sieben.",
+            "Es ist jetzt fünf nach sieben."
+        ],
+        "07:06": ["Es ist circa fünf nach sieben.", "Es ist etwa fünf nach sieben."],
+        "07:07": ["Es ist circa fünf nach sieben.", "Es ist etwa fünf nach sieben."],
+        "07:08": ["Es ist fast zehn nach sieben.", "Es ist gleich zehn nach sieben."],
+        "07:09": ["Es ist fast zehn nach sieben.", "Es ist gleich zehn nach sieben."],
+        "07:10": [
+            "Es ist exakt zehn nach sieben.",
+            "Es ist genau zehn nach sieben.",
+            "Es ist jetzt zehn nach sieben.",
+            "Es ist zehn nach sieben."
+        ],
+        "07:11": ["Es ist circa zehn nach sieben.", "Es ist etwa zehn nach sieben."],
+        "07:12": ["Es ist circa zehn nach sieben.", "Es ist etwa zehn nach sieben."],
+        "07:13": ["Es ist fast viertel acht.", "Es ist gleich viertel acht."],
+        "07:14": ["Es ist fast viertel acht.", "Es ist gleich viertel acht."],
+        "07:15": [
+            "Es ist exakt viertel acht.",
+            "Es ist genau viertel acht.",
+            "Es ist jetzt viertel acht.",
+            "Es ist viertel acht."
+        ],
+        "07:16": ["Es ist circa viertel acht.", "Es ist etwa viertel acht."],
+        "07:17": ["Es ist circa viertel acht.", "Es ist etwa viertel acht."],
+        "07:18": ["Es ist fast zehn vor halb acht.", "Es ist gleich zehn vor halb acht."],
+        "07:19": ["Es ist fast zehn vor halb acht.", "Es ist gleich zehn vor halb acht."],
+        "07:20": [
+            "Es ist exakt zehn vor halb acht.",
+            "Es ist genau zehn vor halb acht.",
+            "Es ist jetzt zehn vor halb acht.",
+            "Es ist zehn vor halb acht."
+        ],
+        "07:21": ["Es ist circa zehn vor halb acht.", "Es ist etwa zehn vor halb acht."],
+        "07:22": ["Es ist circa zehn vor halb acht.", "Es ist etwa zehn vor halb acht."],
+        "07:23": ["Es ist fast fünf vor halb acht.", "Es ist gleich fünf vor halb acht."],
+        "07:24": ["Es ist fast fünf vor halb acht.", "Es ist gleich fünf vor halb acht."],
+        "07:25": [
+            "Es ist exakt fünf vor halb acht.",
+            "Es ist fünf vor halb acht.",
+            "Es ist genau fünf vor halb acht.",
+            "Es ist jetzt fünf vor halb acht."
+        ],
+        "07:26": ["Es ist circa fünf vor halb acht.", "Es ist etwa fünf vor halb acht."],
+        "07:27": ["Es ist circa fünf vor halb acht.", "Es ist etwa fünf vor halb acht."],
+        "07:28": ["Es ist fast halb acht.", "Es ist gleich halb acht."],
+        "07:29": ["Es ist fast halb acht.", "Es ist gleich halb acht."],
+        "07:30": [
+            "Es ist exakt halb acht.",
+            "Es ist genau halb acht.",
+            "Es ist halb acht.",
+            "Es ist jetzt halb acht."
+        ],
+        "07:31": ["Es ist circa halb acht.", "Es ist etwa halb acht."],
+        "07:32": ["Es ist circa halb acht.", "Es ist etwa halb acht."],
+        "07:33": ["Es ist fast fünf nach halb acht.", "Es ist gleich fünf nach halb acht."],
+        "07:34": ["Es ist fast fünf nach halb acht.", "Es ist gleich fünf nach halb acht."],
+        "07:35": [
+            "Es ist exakt fünf nach halb acht.",
+            "Es ist fünf nach halb acht.",
+            "Es ist genau fünf nach halb acht.",
+            "Es ist jetzt fünf nach halb acht."
+        ],
+        "07:36": ["Es ist circa fünf nach halb acht.", "Es ist etwa fünf nach halb acht."],
+        "07:37": ["Es ist circa fünf nach halb acht.", "Es ist etwa fünf nach halb acht."],
+        "07:38": ["Es ist fast zehn nach halb acht.", "Es ist gleich zehn nach halb acht."],
+        "07:39": ["Es ist fast zehn nach halb acht.", "Es ist gleich zehn nach halb acht."],
+        "07:40": [
+            "Es ist exakt zehn nach halb acht.",
+            "Es ist genau zehn nach halb acht.",
+            "Es ist jetzt zehn nach halb acht.",
+            "Es ist zehn nach halb acht."
+        ],
+        "07:41": ["Es ist circa zehn nach halb acht.", "Es ist etwa zehn nach halb acht."],
+        "07:42": ["Es ist circa zehn nach halb acht.", "Es ist etwa zehn nach halb acht."],
+        "07:43": ["Es ist fast dreiviertel acht.", "Es ist gleich dreiviertel acht."],
+        "07:44": ["Es ist fast dreiviertel acht.", "Es ist gleich dreiviertel acht."],
+        "07:45": [
+            "Es ist dreiviertel acht.",
+            "Es ist exakt dreiviertel acht.",
+            "Es ist genau dreiviertel acht.",
+            "Es ist jetzt dreiviertel acht."
+        ],
+        "07:46": ["Es ist circa dreiviertel acht.", "Es ist etwa dreiviertel acht."],
+        "07:47": ["Es ist circa dreiviertel acht.", "Es ist etwa dreiviertel acht."],
+        "07:48": ["Es ist fast zehn vor acht.", "Es ist gleich zehn vor acht."],
+        "07:49": ["Es ist fast zehn vor acht.", "Es ist gleich zehn vor acht."],
+        "07:50": [
+            "Es ist exakt zehn vor acht.",
+            "Es ist genau zehn vor acht.",
+            "Es ist jetzt zehn vor acht.",
+            "Es ist zehn vor acht."
+        ],
+        "07:51": ["Es ist circa zehn vor acht.", "Es ist etwa zehn vor acht."],
+        "07:52": ["Es ist circa zehn vor acht.", "Es ist etwa zehn vor acht."],
+        "07:53": ["Es ist fast fünf vor acht.", "Es ist gleich fünf vor acht."],
+        "07:54": ["Es ist fast fünf vor acht.", "Es ist gleich fünf vor acht."],
+        "07:55": [
+            "Es ist exakt fünf vor acht.",
+            "Es ist fünf vor acht.",
+            "Es ist genau fünf vor acht.",
+            "Es ist jetzt fünf vor acht."
+        ],
+        "07:56": ["Es ist circa fünf vor acht.", "Es ist etwa fünf vor acht."],
+        "07:57": ["Es ist circa fünf vor acht.", "Es ist etwa fünf vor acht."],
+        "07:58": ["Es ist fast acht Uhr.", "Es ist gleich acht Uhr."],
+        "07:59": ["Es ist fast acht Uhr.", "Es ist gleich acht Uhr."],
+        "08:00": [
+            "Es ist acht Uhr.",
+            "Es ist exakt acht Uhr.",
+            "Es ist genau acht Uhr.",
+            "Es ist jetzt acht Uhr."
+        ],
+        "08:01": ["Es ist circa acht Uhr.", "Es ist etwa acht Uhr."],
+        "08:02": ["Es ist circa acht Uhr.", "Es ist etwa acht Uhr."],
+        "08:03": ["Es ist fast fünf nach acht.", "Es ist gleich fünf nach acht."],
+        "08:04": ["Es ist fast fünf nach acht.", "Es ist gleich fünf nach acht."],
+        "08:05": [
+            "Es ist exakt fünf nach acht.",
+            "Es ist fünf nach acht.",
+            "Es ist genau fünf nach acht.",
+            "Es ist jetzt fünf nach acht."
+        ],
+        "08:06": ["Es ist circa fünf nach acht.", "Es ist etwa fünf nach acht."],
+        "08:07": ["Es ist circa fünf nach acht.", "Es ist etwa fünf nach acht."],
+        "08:08": ["Es ist fast zehn nach acht.", "Es ist gleich zehn nach acht."],
+        "08:09": ["Es ist fast zehn nach acht.", "Es ist gleich zehn nach acht."],
+        "08:10": [
+            "Es ist exakt zehn nach acht.",
+            "Es ist genau zehn nach acht.",
+            "Es ist jetzt zehn nach acht.",
+            "Es ist zehn nach acht."
+        ],
+        "08:11": ["Es ist circa zehn nach acht.", "Es ist etwa zehn nach acht."],
+        "08:12": ["Es ist circa zehn nach acht.", "Es ist etwa zehn nach acht."],
+        "08:13": ["Es ist fast viertel neun.", "Es ist gleich viertel neun."],
+        "08:14": ["Es ist fast viertel neun.", "Es ist gleich viertel neun."],
+        "08:15": [
+            "Es ist exakt viertel neun.",
+            "Es ist genau viertel neun.",
+            "Es ist jetzt viertel neun.",
+            "Es ist viertel neun."
+        ],
+        "08:16": ["Es ist circa viertel neun.", "Es ist etwa viertel neun."],
+        "08:17": ["Es ist circa viertel neun.", "Es ist etwa viertel neun."],
+        "08:18": ["Es ist fast zehn vor halb neun.", "Es ist gleich zehn vor halb neun."],
+        "08:19": ["Es ist fast zehn vor halb neun.", "Es ist gleich zehn vor halb neun."],
+        "08:20": [
+            "Es ist exakt zehn vor halb neun.",
+            "Es ist genau zehn vor halb neun.",
+            "Es ist jetzt zehn vor halb neun.",
+            "Es ist zehn vor halb neun."
+        ],
+        "08:21": ["Es ist circa zehn vor halb neun.", "Es ist etwa zehn vor halb neun."],
+        "08:22": ["Es ist circa zehn vor halb neun.", "Es ist etwa zehn vor halb neun."],
+        "08:23": ["Es ist fast fünf vor halb neun.", "Es ist gleich fünf vor halb neun."],
+        "08:24": ["Es ist fast fünf vor halb neun.", "Es ist gleich fünf vor halb neun."],
+        "08:25": [
+            "Es ist exakt fünf vor halb neun.",
+            "Es ist fünf vor halb neun.",
+            "Es ist genau fünf vor halb neun.",
+            "Es ist jetzt fünf vor halb neun."
+        ],
+        "08:26": ["Es ist circa fünf vor halb neun.", "Es ist etwa fünf vor halb neun."],
+        "08:27": ["Es ist circa fünf vor halb neun.", "Es ist etwa fünf vor halb neun."],
+        "08:28": ["Es ist fast halb neun.", "Es ist gleich halb neun."],
+        "08:29": ["Es ist fast halb neun.", "Es ist gleich halb neun."],
+        "08:30": [
+            "Es ist exakt halb neun.",
+            "Es ist genau halb neun.",
+            "Es ist halb neun.",
+            "Es ist jetzt halb neun."
+        ],
+        "08:31": ["Es ist circa halb neun.", "Es ist etwa halb neun."],
+        "08:32": ["Es ist circa halb neun.", "Es ist etwa halb neun."],
+        "08:33": ["Es ist fast fünf nach halb neun.", "Es ist gleich fünf nach halb neun."],
+        "08:34": ["Es ist fast fünf nach halb neun.", "Es ist gleich fünf nach halb neun."],
+        "08:35": [
+            "Es ist exakt fünf nach halb neun.",
+            "Es ist fünf nach halb neun.",
+            "Es ist genau fünf nach halb neun.",
+            "Es ist jetzt fünf nach halb neun."
+        ],
+        "08:36": ["Es ist circa fünf nach halb neun.", "Es ist etwa fünf nach halb neun."],
+        "08:37": ["Es ist circa fünf nach halb neun.", "Es ist etwa fünf nach halb neun."],
+        "08:38": ["Es ist fast zehn nach halb neun.", "Es ist gleich zehn nach halb neun."],
+        "08:39": ["Es ist fast zehn nach halb neun.", "Es ist gleich zehn nach halb neun."],
+        "08:40": [
+            "Es ist exakt zehn nach halb neun.",
+            "Es ist genau zehn nach halb neun.",
+            "Es ist jetzt zehn nach halb neun.",
+            "Es ist zehn nach halb neun."
+        ],
+        "08:41": ["Es ist circa zehn nach halb neun.", "Es ist etwa zehn nach halb neun."],
+        "08:42": ["Es ist circa zehn nach halb neun.", "Es ist etwa zehn nach halb neun."],
+        "08:43": ["Es ist fast dreiviertel neun.", "Es ist gleich dreiviertel neun."],
+        "08:44": ["Es ist fast dreiviertel neun.", "Es ist gleich dreiviertel neun."],
+        "08:45": [
+            "Es ist dreiviertel neun.",
+            "Es ist exakt dreiviertel neun.",
+            "Es ist genau dreiviertel neun.",
+            "Es ist jetzt dreiviertel neun."
+        ],
+        "08:46": ["Es ist circa dreiviertel neun.", "Es ist etwa dreiviertel neun."],
+        "08:47": ["Es ist circa dreiviertel neun.", "Es ist etwa dreiviertel neun."],
+        "08:48": ["Es ist fast zehn vor neun.", "Es ist gleich zehn vor neun."],
+        "08:49": ["Es ist fast zehn vor neun.", "Es ist gleich zehn vor neun."],
+        "08:50": [
+            "Es ist exakt zehn vor neun.",
+            "Es ist genau zehn vor neun.",
+            "Es ist jetzt zehn vor neun.",
+            "Es ist zehn vor neun."
+        ],
+        "08:51": ["Es ist circa zehn vor neun.", "Es ist etwa zehn vor neun."],
+        "08:52": ["Es ist circa zehn vor neun.", "Es ist etwa zehn vor neun."],
+        "08:53": ["Es ist fast fünf vor neun.", "Es ist gleich fünf vor neun."],
+        "08:54": ["Es ist fast fünf vor neun.", "Es ist gleich fünf vor neun."],
+        "08:55": [
+            "Es ist exakt fünf vor neun.",
+            "Es ist fünf vor neun.",
+            "Es ist genau fünf vor neun.",
+            "Es ist jetzt fünf vor neun."
+        ],
+        "08:56": ["Es ist circa fünf vor neun.", "Es ist etwa fünf vor neun."],
+        "08:57": ["Es ist circa fünf vor neun.", "Es ist etwa fünf vor neun."],
+        "08:58": ["Es ist fast neun Uhr.", "Es ist gleich neun Uhr."],
+        "08:59": ["Es ist fast neun Uhr.", "Es ist gleich neun Uhr."],
+        "09:00": [
+            "Es ist exakt neun Uhr.",
+            "Es ist genau neun Uhr.",
+            "Es ist jetzt neun Uhr.",
+            "Es ist neun Uhr."
+        ],
+        "09:01": ["Es ist circa neun Uhr.", "Es ist etwa neun Uhr."],
+        "09:02": ["Es ist circa neun Uhr.", "Es ist etwa neun Uhr."],
+        "09:03": ["Es ist fast fünf nach neun.", "Es ist gleich fünf nach neun."],
+        "09:04": ["Es ist fast fünf nach neun.", "Es ist gleich fünf nach neun."],
+        "09:05": [
+            "Es ist exakt fünf nach neun.",
+            "Es ist fünf nach neun.",
+            "Es ist genau fünf nach neun.",
+            "Es ist jetzt fünf nach neun."
+        ],
+        "09:06": ["Es ist circa fünf nach neun.", "Es ist etwa fünf nach neun."],
+        "09:07": ["Es ist circa fünf nach neun.", "Es ist etwa fünf nach neun."],
+        "09:08": ["Es ist fast zehn nach neun.", "Es ist gleich zehn nach neun."],
+        "09:09": ["Es ist fast zehn nach neun.", "Es ist gleich zehn nach neun."],
+        "09:10": [
+            "Es ist exakt zehn nach neun.",
+            "Es ist genau zehn nach neun.",
+            "Es ist jetzt zehn nach neun.",
+            "Es ist zehn nach neun."
+        ],
+        "09:11": ["Es ist circa zehn nach neun.", "Es ist etwa zehn nach neun."],
+        "09:12": ["Es ist circa zehn nach neun.", "Es ist etwa zehn nach neun."],
+        "09:13": ["Es ist fast viertel zehn.", "Es ist gleich viertel zehn."],
+        "09:14": ["Es ist fast viertel zehn.", "Es ist gleich viertel zehn."],
+        "09:15": [
+            "Es ist exakt viertel zehn.",
+            "Es ist genau viertel zehn.",
+            "Es ist jetzt viertel zehn.",
+            "Es ist viertel zehn."
+        ],
+        "09:16": ["Es ist circa viertel zehn.", "Es ist etwa viertel zehn."],
+        "09:17": ["Es ist circa viertel zehn.", "Es ist etwa viertel zehn."],
+        "09:18": ["Es ist fast zehn vor halb zehn.", "Es ist gleich zehn vor halb zehn."],
+        "09:19": ["Es ist fast zehn vor halb zehn.", "Es ist gleich zehn vor halb zehn."],
+        "09:20": [
+            "Es ist exakt zehn vor halb zehn.",
+            "Es ist genau zehn vor halb zehn.",
+            "Es ist jetzt zehn vor halb zehn.",
+            "Es ist zehn vor halb zehn."
+        ],
+        "09:21": ["Es ist circa zehn vor halb zehn.", "Es ist etwa zehn vor halb zehn."],
+        "09:22": ["Es ist circa zehn vor halb zehn.", "Es ist etwa zehn vor halb zehn."],
+        "09:23": ["Es ist fast fünf vor halb zehn.", "Es ist gleich fünf vor halb zehn."],
+        "09:24": ["Es ist fast fünf vor halb zehn.", "Es ist gleich fünf vor halb zehn."],
+        "09:25": [
+            "Es ist exakt fünf vor halb zehn.",
+            "Es ist fünf vor halb zehn.",
+            "Es ist genau fünf vor halb zehn.",
+            "Es ist jetzt fünf vor halb zehn."
+        ],
+        "09:26": ["Es ist circa fünf vor halb zehn.", "Es ist etwa fünf vor halb zehn."],
+        "09:27": ["Es ist circa fünf vor halb zehn.", "Es ist etwa fünf vor halb zehn."],
+        "09:28": ["Es ist fast halb zehn.", "Es ist gleich halb zehn."],
+        "09:29": ["Es ist fast halb zehn.", "Es ist gleich halb zehn."],
+        "09:30": [
+            "Es ist exakt halb zehn.",
+            "Es ist genau halb zehn.",
+            "Es ist halb zehn.",
+            "Es ist jetzt halb zehn."
+        ],
+        "09:31": ["Es ist circa halb zehn.", "Es ist etwa halb zehn."],
+        "09:32": ["Es ist circa halb zehn.", "Es ist etwa halb zehn."],
+        "09:33": ["Es ist fast fünf nach halb zehn.", "Es ist gleich fünf nach halb zehn."],
+        "09:34": ["Es ist fast fünf nach halb zehn.", "Es ist gleich fünf nach halb zehn."],
+        "09:35": [
+            "Es ist exakt fünf nach halb zehn.",
+            "Es ist fünf nach halb zehn.",
+            "Es ist genau fünf nach halb zehn.",
+            "Es ist jetzt fünf nach halb zehn."
+        ],
+        "09:36": ["Es ist circa fünf nach halb zehn.", "Es ist etwa fünf nach halb zehn."],
+        "09:37": ["Es ist circa fünf nach halb zehn.", "Es ist etwa fünf nach halb zehn."],
+        "09:38": ["Es ist fast zehn nach halb zehn.", "Es ist gleich zehn nach halb zehn."],
+        "09:39": ["Es ist fast zehn nach halb zehn.", "Es ist gleich zehn nach halb zehn."],
+        "09:40": [
+            "Es ist exakt zehn nach halb zehn.",
+            "Es ist genau zehn nach halb zehn.",
+            "Es ist jetzt zehn nach halb zehn.",
+            "Es ist zehn nach halb zehn."
+        ],
+        "09:41": ["Es ist circa zehn nach halb zehn.", "Es ist etwa zehn nach halb zehn."],
+        "09:42": ["Es ist circa zehn nach halb zehn.", "Es ist etwa zehn nach halb zehn."],
+        "09:43": ["Es ist fast dreiviertel zehn.", "Es ist gleich dreiviertel zehn."],
+        "09:44": ["Es ist fast dreiviertel zehn.", "Es ist gleich dreiviertel zehn."],
+        "09:45": [
+            "Es ist dreiviertel zehn.",
+            "Es ist exakt dreiviertel zehn.",
+            "Es ist genau dreiviertel zehn.",
+            "Es ist jetzt dreiviertel zehn."
+        ],
+        "09:46": ["Es ist circa dreiviertel zehn.", "Es ist etwa dreiviertel zehn."],
+        "09:47": ["Es ist circa dreiviertel zehn.", "Es ist etwa dreiviertel zehn."],
+        "09:48": ["Es ist fast zehn vor zehn.", "Es ist gleich zehn vor zehn."],
+        "09:49": ["Es ist fast zehn vor zehn.", "Es ist gleich zehn vor zehn."],
+        "09:50": [
+            "Es ist exakt zehn vor zehn.",
+            "Es ist genau zehn vor zehn.",
+            "Es ist jetzt zehn vor zehn.",
+            "Es ist zehn vor zehn."
+        ],
+        "09:51": ["Es ist circa zehn vor zehn.", "Es ist etwa zehn vor zehn."],
+        "09:52": ["Es ist circa zehn vor zehn.", "Es ist etwa zehn vor zehn."],
+        "09:53": ["Es ist fast fünf vor zehn.", "Es ist gleich fünf vor zehn."],
+        "09:54": ["Es ist fast fünf vor zehn.", "Es ist gleich fünf vor zehn."],
+        "09:55": [
+            "Es ist exakt fünf vor zehn.",
+            "Es ist fünf vor zehn.",
+            "Es ist genau fünf vor zehn.",
+            "Es ist jetzt fünf vor zehn."
+        ],
+        "09:56": ["Es ist circa fünf vor zehn.", "Es ist etwa fünf vor zehn."],
+        "09:57": ["Es ist circa fünf vor zehn.", "Es ist etwa fünf vor zehn."],
+        "09:58": ["Es ist fast zehn Uhr.", "Es ist gleich zehn Uhr."],
+        "09:59": ["Es ist fast zehn Uhr.", "Es ist gleich zehn Uhr."],
+        "10:00": [
+            "Es ist exakt zehn Uhr.",
+            "Es ist genau zehn Uhr.",
+            "Es ist jetzt zehn Uhr.",
+            "Es ist zehn Uhr."
+        ],
+        "10:01": ["Es ist circa zehn Uhr.", "Es ist etwa zehn Uhr."],
+        "10:02": ["Es ist circa zehn Uhr.", "Es ist etwa zehn Uhr."],
+        "10:03": ["Es ist fast fünf nach zehn.", "Es ist gleich fünf nach zehn."],
+        "10:04": ["Es ist fast fünf nach zehn.", "Es ist gleich fünf nach zehn."],
+        "10:05": [
+            "Es ist exakt fünf nach zehn.",
+            "Es ist fünf nach zehn.",
+            "Es ist genau fünf nach zehn.",
+            "Es ist jetzt fünf nach zehn."
+        ],
+        "10:06": ["Es ist circa fünf nach zehn.", "Es ist etwa fünf nach zehn."],
+        "10:07": ["Es ist circa fünf nach zehn.", "Es ist etwa fünf nach zehn."],
+        "10:08": ["Es ist fast zehn nach zehn.", "Es ist gleich zehn nach zehn."],
+        "10:09": ["Es ist fast zehn nach zehn.", "Es ist gleich zehn nach zehn."],
+        "10:10": [
+            "Es ist exakt zehn nach zehn.",
+            "Es ist genau zehn nach zehn.",
+            "Es ist jetzt zehn nach zehn.",
+            "Es ist zehn nach zehn."
+        ],
+        "10:11": ["Es ist circa zehn nach zehn.", "Es ist etwa zehn nach zehn."],
+        "10:12": ["Es ist circa zehn nach zehn.", "Es ist etwa zehn nach zehn."],
+        "10:13": ["Es ist fast viertel elf.", "Es ist gleich viertel elf."],
+        "10:14": ["Es ist fast viertel elf.", "Es ist gleich viertel elf."],
+        "10:15": [
+            "Es ist exakt viertel elf.",
+            "Es ist genau viertel elf.",
+            "Es ist jetzt viertel elf.",
+            "Es ist viertel elf."
+        ],
+        "10:16": ["Es ist circa viertel elf.", "Es ist etwa viertel elf."],
+        "10:17": ["Es ist circa viertel elf.", "Es ist etwa viertel elf."],
+        "10:18": ["Es ist fast zehn vor halb elf.", "Es ist gleich zehn vor halb elf."],
+        "10:19": ["Es ist fast zehn vor halb elf.", "Es ist gleich zehn vor halb elf."],
+        "10:20": [
+            "Es ist exakt zehn vor halb elf.",
+            "Es ist genau zehn vor halb elf.",
+            "Es ist jetzt zehn vor halb elf.",
+            "Es ist zehn vor halb elf."
+        ],
+        "10:21": ["Es ist circa zehn vor halb elf.", "Es ist etwa zehn vor halb elf."],
+        "10:22": ["Es ist circa zehn vor halb elf.", "Es ist etwa zehn vor halb elf."],
+        "10:23": ["Es ist fast fünf vor halb elf.", "Es ist gleich fünf vor halb elf."],
+        "10:24": ["Es ist fast fünf vor halb elf.", "Es ist gleich fünf vor halb elf."],
+        "10:25": [
+            "Es ist exakt fünf vor halb elf.",
+            "Es ist fünf vor halb elf.",
+            "Es ist genau fünf vor halb elf.",
+            "Es ist jetzt fünf vor halb elf."
+        ],
+        "10:26": ["Es ist circa fünf vor halb elf.", "Es ist etwa fünf vor halb elf."],
+        "10:27": ["Es ist circa fünf vor halb elf.", "Es ist etwa fünf vor halb elf."],
+        "10:28": ["Es ist fast halb elf.", "Es ist gleich halb elf."],
+        "10:29": ["Es ist fast halb elf.", "Es ist gleich halb elf."],
+        "10:30": [
+            "Es ist exakt halb elf.",
+            "Es ist genau halb elf.",
+            "Es ist halb elf.",
+            "Es ist jetzt halb elf."
+        ],
+        "10:31": ["Es ist circa halb elf.", "Es ist etwa halb elf."],
+        "10:32": ["Es ist circa halb elf.", "Es ist etwa halb elf."],
+        "10:33": ["Es ist fast fünf nach halb elf.", "Es ist gleich fünf nach halb elf."],
+        "10:34": ["Es ist fast fünf nach halb elf.", "Es ist gleich fünf nach halb elf."],
+        "10:35": [
+            "Es ist exakt fünf nach halb elf.",
+            "Es ist fünf nach halb elf.",
+            "Es ist genau fünf nach halb elf.",
+            "Es ist jetzt fünf nach halb elf."
+        ],
+        "10:36": ["Es ist circa fünf nach halb elf.", "Es ist etwa fünf nach halb elf."],
+        "10:37": ["Es ist circa fünf nach halb elf.", "Es ist etwa fünf nach halb elf."],
+        "10:38": ["Es ist fast zehn nach halb elf.", "Es ist gleich zehn nach halb elf."],
+        "10:39": ["Es ist fast zehn nach halb elf.", "Es ist gleich zehn nach halb elf."],
+        "10:40": [
+            "Es ist exakt zehn nach halb elf.",
+            "Es ist genau zehn nach halb elf.",
+            "Es ist jetzt zehn nach halb elf.",
+            "Es ist zehn nach halb elf."
+        ],
+        "10:41": ["Es ist circa zehn nach halb elf.", "Es ist etwa zehn nach halb elf."],
+        "10:42": ["Es ist circa zehn nach halb elf.", "Es ist etwa zehn nach halb elf."],
+        "10:43": ["Es ist fast dreiviertel elf.", "Es ist gleich dreiviertel elf."],
+        "10:44": ["Es ist fast dreiviertel elf.", "Es ist gleich dreiviertel elf."],
+        "10:45": [
+            "Es ist dreiviertel elf.",
+            "Es ist exakt dreiviertel elf.",
+            "Es ist genau dreiviertel elf.",
+            "Es ist jetzt dreiviertel elf."
+        ],
+        "10:46": ["Es ist circa dreiviertel elf.", "Es ist etwa dreiviertel elf."],
+        "10:47": ["Es ist circa dreiviertel elf.", "Es ist etwa dreiviertel elf."],
+        "10:48": ["Es ist fast zehn vor elf.", "Es ist gleich zehn vor elf."],
+        "10:49": ["Es ist fast zehn vor elf.", "Es ist gleich zehn vor elf."],
+        "10:50": [
+            "Es ist exakt zehn vor elf.",
+            "Es ist genau zehn vor elf.",
+            "Es ist jetzt zehn vor elf.",
+            "Es ist zehn vor elf."
+        ],
+        "10:51": ["Es ist circa zehn vor elf.", "Es ist etwa zehn vor elf."],
+        "10:52": ["Es ist circa zehn vor elf.", "Es ist etwa zehn vor elf."],
+        "10:53": ["Es ist fast fünf vor elf.", "Es ist gleich fünf vor elf."],
+        "10:54": ["Es ist fast fünf vor elf.", "Es ist gleich fünf vor elf."],
+        "10:55": [
+            "Es ist exakt fünf vor elf.",
+            "Es ist fünf vor elf.",
+            "Es ist genau fünf vor elf.",
+            "Es ist jetzt fünf vor elf."
+        ],
+        "10:56": ["Es ist circa fünf vor elf.", "Es ist etwa fünf vor elf."],
+        "10:57": ["Es ist circa fünf vor elf.", "Es ist etwa fünf vor elf."],
+        "10:58": ["Es ist fast elf Uhr.", "Es ist gleich elf Uhr."],
+        "10:59": ["Es ist fast elf Uhr.", "Es ist gleich elf Uhr."],
+        "11:00": [
+            "Es ist elf Uhr.",
+            "Es ist exakt elf Uhr.",
+            "Es ist genau elf Uhr.",
+            "Es ist jetzt elf Uhr."
+        ],
+        "11:01": ["Es ist circa elf Uhr.", "Es ist etwa elf Uhr."],
+        "11:02": ["Es ist circa elf Uhr.", "Es ist etwa elf Uhr."],
+        "11:03": ["Es ist fast fünf nach elf.", "Es ist gleich fünf nach elf."],
+        "11:04": ["Es ist fast fünf nach elf.", "Es ist gleich fünf nach elf."],
+        "11:05": [
+            "Es ist exakt fünf nach elf.",
+            "Es ist fünf nach elf.",
+            "Es ist genau fünf nach elf.",
+            "Es ist jetzt fünf nach elf."
+        ],
+        "11:06": ["Es ist circa fünf nach elf.", "Es ist etwa fünf nach elf."],
+        "11:07": ["Es ist circa fünf nach elf.", "Es ist etwa fünf nach elf."],
+        "11:08": ["Es ist fast zehn nach elf.", "Es ist gleich zehn nach elf."],
+        "11:09": ["Es ist fast zehn nach elf.", "Es ist gleich zehn nach elf."],
+        "11:10": [
+            "Es ist exakt zehn nach elf.",
+            "Es ist genau zehn nach elf.",
+            "Es ist jetzt zehn nach elf.",
+            "Es ist zehn nach elf."
+        ],
+        "11:11": ["Es ist circa zehn nach elf.", "Es ist etwa zehn nach elf."],
+        "11:12": ["Es ist circa zehn nach elf.", "Es ist etwa zehn nach elf."],
+        "11:13": ["Es ist fast viertel zwölf.", "Es ist gleich viertel zwölf."],
+        "11:14": ["Es ist fast viertel zwölf.", "Es ist gleich viertel zwölf."],
+        "11:15": [
+            "Es ist exakt viertel zwölf.",
+            "Es ist genau viertel zwölf.",
+            "Es ist jetzt viertel zwölf.",
+            "Es ist viertel zwölf."
+        ],
+        "11:16": ["Es ist circa viertel zwölf.", "Es ist etwa viertel zwölf."],
+        "11:17": ["Es ist circa viertel zwölf.", "Es ist etwa viertel zwölf."],
+        "11:18": ["Es ist fast zehn vor halb zwölf.", "Es ist gleich zehn vor halb zwölf."],
+        "11:19": ["Es ist fast zehn vor halb zwölf.", "Es ist gleich zehn vor halb zwölf."],
+        "11:20": [
+            "Es ist exakt zehn vor halb zwölf.",
+            "Es ist genau zehn vor halb zwölf.",
+            "Es ist jetzt zehn vor halb zwölf.",
+            "Es ist zehn vor halb zwölf."
+        ],
+        "11:21": ["Es ist circa zehn vor halb zwölf.", "Es ist etwa zehn vor halb zwölf."],
+        "11:22": ["Es ist circa zehn vor halb zwölf.", "Es ist etwa zehn vor halb zwölf."],
+        "11:23": ["Es ist fast fünf vor halb zwölf.", "Es ist gleich fünf vor halb zwölf."],
+        "11:24": ["Es ist fast fünf vor halb zwölf.", "Es ist gleich fünf vor halb zwölf."],
+        "11:25": [
+            "Es ist exakt fünf vor halb zwölf.",
+            "Es ist fünf vor halb zwölf.",
+            "Es ist genau fünf vor halb zwölf.",
+            "Es ist jetzt fünf vor halb zwölf."
+        ],
+        "11:26": ["Es ist circa fünf vor halb zwölf.", "Es ist etwa fünf vor halb zwölf."],
+        "11:27": ["Es ist circa fünf vor halb zwölf.", "Es ist etwa fünf vor halb zwölf."],
+        "11:28": ["Es ist fast halb zwölf.", "Es ist gleich halb zwölf."],
+        "11:29": ["Es ist fast halb zwölf.", "Es ist gleich halb zwölf."],
+        "11:30": [
+            "Es ist exakt halb zwölf.",
+            "Es ist genau halb zwölf.",
+            "Es ist halb zwölf.",
+            "Es ist jetzt halb zwölf."
+        ],
+        "11:31": ["Es ist circa halb zwölf.", "Es ist etwa halb zwölf."],
+        "11:32": ["Es ist circa halb zwölf.", "Es ist etwa halb zwölf."],
+        "11:33": ["Es ist fast fünf nach halb zwölf.", "Es ist gleich fünf nach halb zwölf."],
+        "11:34": ["Es ist fast fünf nach halb zwölf.", "Es ist gleich fünf nach halb zwölf."],
+        "11:35": [
+            "Es ist exakt fünf nach halb zwölf.",
+            "Es ist fünf nach halb zwölf.",
+            "Es ist genau fünf nach halb zwölf.",
+            "Es ist jetzt fünf nach halb zwölf."
+        ],
+        "11:36": ["Es ist circa fünf nach halb zwölf.", "Es ist etwa fünf nach halb zwölf."],
+        "11:37": ["Es ist circa fünf nach halb zwölf.", "Es ist etwa fünf nach halb zwölf."],
+        "11:38": ["Es ist fast zehn nach halb zwölf.", "Es ist gleich zehn nach halb zwölf."],
+        "11:39": ["Es ist fast zehn nach halb zwölf.", "Es ist gleich zehn nach halb zwölf."],
+        "11:40": [
+            "Es ist exakt zehn nach halb zwölf.",
+            "Es ist genau zehn nach halb zwölf.",
+            "Es ist jetzt zehn nach halb zwölf.",
+            "Es ist zehn nach halb zwölf."
+        ],
+        "11:41": ["Es ist circa zehn nach halb zwölf.", "Es ist etwa zehn nach halb zwölf."],
+        "11:42": ["Es ist circa zehn nach halb zwölf.", "Es ist etwa zehn nach halb zwölf."],
+        "11:43": ["Es ist fast dreiviertel zwölf.", "Es ist gleich dreiviertel zwölf."],
+        "11:44": ["Es ist fast dreiviertel zwölf.", "Es ist gleich dreiviertel zwölf."],
+        "11:45": [
+            "Es ist dreiviertel zwölf.",
+            "Es ist exakt dreiviertel zwölf.",
+            "Es ist genau dreiviertel zwölf.",
+            "Es ist jetzt dreiviertel zwölf."
+        ],
+        "11:46": ["Es ist circa dreiviertel zwölf.", "Es ist etwa dreiviertel zwölf."],
+        "11:47": ["Es ist circa dreiviertel zwölf.", "Es ist etwa dreiviertel zwölf."],
+        "11:48": ["Es ist fast zehn vor zwölf.", "Es ist gleich zehn vor zwölf."],
+        "11:49": ["Es ist fast zehn vor zwölf.", "Es ist gleich zehn vor zwölf."],
+        "11:50": [
+            "Es ist exakt zehn vor zwölf.",
+            "Es ist genau zehn vor zwölf.",
+            "Es ist jetzt zehn vor zwölf.",
+            "Es ist zehn vor zwölf."
+        ],
+        "11:51": ["Es ist circa zehn vor zwölf.", "Es ist etwa zehn vor zwölf."],
+        "11:52": ["Es ist circa zehn vor zwölf.", "Es ist etwa zehn vor zwölf."],
+        "11:53": ["Es ist fast fünf vor zwölf.", "Es ist gleich fünf vor zwölf."],
+        "11:54": ["Es ist fast fünf vor zwölf.", "Es ist gleich fünf vor zwölf."],
+        "11:55": [
+            "Es ist exakt fünf vor zwölf.",
+            "Es ist fünf vor zwölf.",
+            "Es ist genau fünf vor zwölf.",
+            "Es ist jetzt fünf vor zwölf."
+        ],
+        "11:56": ["Es ist circa fünf vor zwölf.", "Es ist etwa fünf vor zwölf."],
+        "11:57": ["Es ist circa fünf vor zwölf.", "Es ist etwa fünf vor zwölf."],
+        "11:58": ["Es ist fast zwölf Uhr.", "Es ist gleich zwölf Uhr."],
+        "11:59": ["Es ist fast zwölf Uhr.", "Es ist gleich zwölf Uhr."],
+        "12:00": ["Es ist Mittag."],
+        "12:01": ["Es ist circa zwölf Uhr.", "Es ist etwa zwölf Uhr."],
+        "12:02": ["Es ist circa zwölf Uhr.", "Es ist etwa zwölf Uhr."],
+        "12:03": ["Es ist fast fünf nach zwölf.", "Es ist gleich fünf nach zwölf."],
+        "12:04": ["Es ist fast fünf nach zwölf.", "Es ist gleich fünf nach zwölf."],
+        "12:05": [
+            "Es ist exakt fünf nach zwölf.",
+            "Es ist fünf nach zwölf.",
+            "Es ist genau fünf nach zwölf.",
+            "Es ist jetzt fünf nach zwölf."
+        ],
+        "12:06": ["Es ist circa fünf nach zwölf.", "Es ist etwa fünf nach zwölf."],
+        "12:07": ["Es ist circa fünf nach zwölf.", "Es ist etwa fünf nach zwölf."],
+        "12:08": ["Es ist fast zehn nach zwölf.", "Es ist gleich zehn nach zwölf."],
+        "12:09": ["Es ist fast zehn nach zwölf.", "Es ist gleich zehn nach zwölf."],
+        "12:10": [
+            "Es ist exakt zehn nach zwölf.",
+            "Es ist genau zehn nach zwölf.",
+            "Es ist jetzt zehn nach zwölf.",
+            "Es ist zehn nach zwölf."
+        ],
+        "12:11": ["Es ist circa zehn nach zwölf.", "Es ist etwa zehn nach zwölf."],
+        "12:12": ["Es ist circa zehn nach zwölf.", "Es ist etwa zehn nach zwölf."],
+        "12:13": ["Es ist fast viertel eins.", "Es ist gleich viertel eins."],
+        "12:14": ["Es ist fast viertel eins.", "Es ist gleich viertel eins."],
+        "12:15": [
+            "Es ist exakt viertel eins.",
+            "Es ist genau viertel eins.",
+            "Es ist jetzt viertel eins.",
+            "Es ist viertel eins."
+        ],
+        "12:16": ["Es ist circa viertel eins.", "Es ist etwa viertel eins."],
+        "12:17": ["Es ist circa viertel eins.", "Es ist etwa viertel eins."],
+        "12:18": ["Es ist fast zehn vor halb eins.", "Es ist gleich zehn vor halb eins."],
+        "12:19": ["Es ist fast zehn vor halb eins.", "Es ist gleich zehn vor halb eins."],
+        "12:20": [
+            "Es ist exakt zehn vor halb eins.",
+            "Es ist genau zehn vor halb eins.",
+            "Es ist jetzt zehn vor halb eins.",
+            "Es ist zehn vor halb eins."
+        ],
+        "12:21": ["Es ist circa zehn vor halb eins.", "Es ist etwa zehn vor halb eins."],
+        "12:22": ["Es ist circa zehn vor halb eins.", "Es ist etwa zehn vor halb eins."],
+        "12:23": ["Es ist fast fünf vor halb eins.", "Es ist gleich fünf vor halb eins."],
+        "12:24": ["Es ist fast fünf vor halb eins.", "Es ist gleich fünf vor halb eins."],
+        "12:25": [
+            "Es ist exakt fünf vor halb eins.",
+            "Es ist fünf vor halb eins.",
+            "Es ist genau fünf vor halb eins.",
+            "Es ist jetzt fünf vor halb eins."
+        ],
+        "12:26": ["Es ist circa fünf vor halb eins.", "Es ist etwa fünf vor halb eins."],
+        "12:27": ["Es ist circa fünf vor halb eins.", "Es ist etwa fünf vor halb eins."],
+        "12:28": ["Es ist fast halb eins.", "Es ist gleich halb eins."],
+        "12:29": ["Es ist fast halb eins.", "Es ist gleich halb eins."],
+        "12:30": [
+            "Es ist exakt halb eins.",
+            "Es ist genau halb eins.",
+            "Es ist halb eins.",
+            "Es ist jetzt halb eins."
+        ],
+        "12:31": ["Es ist circa halb eins.", "Es ist etwa halb eins."],
+        "12:32": ["Es ist circa halb eins.", "Es ist etwa halb eins."],
+        "12:33": ["Es ist fast fünf nach halb eins.", "Es ist gleich fünf nach halb eins."],
+        "12:34": ["Es ist fast fünf nach halb eins.", "Es ist gleich fünf nach halb eins."],
+        "12:35": [
+            "Es ist exakt fünf nach halb eins.",
+            "Es ist fünf nach halb eins.",
+            "Es ist genau fünf nach halb eins.",
+            "Es ist jetzt fünf nach halb eins."
+        ],
+        "12:36": ["Es ist circa fünf nach halb eins.", "Es ist etwa fünf nach halb eins."],
+        "12:37": ["Es ist circa fünf nach halb eins.", "Es ist etwa fünf nach halb eins."],
+        "12:38": ["Es ist fast zehn nach halb eins.", "Es ist gleich zehn nach halb eins."],
+        "12:39": ["Es ist fast zehn nach halb eins.", "Es ist gleich zehn nach halb eins."],
+        "12:40": [
+            "Es ist exakt zehn nach halb eins.",
+            "Es ist genau zehn nach halb eins.",
+            "Es ist jetzt zehn nach halb eins.",
+            "Es ist zehn nach halb eins."
+        ],
+        "12:41": ["Es ist circa zehn nach halb eins.", "Es ist etwa zehn nach halb eins."],
+        "12:42": ["Es ist circa zehn nach halb eins.", "Es ist etwa zehn nach halb eins."],
+        "12:43": ["Es ist fast dreiviertel eins.", "Es ist gleich dreiviertel eins."],
+        "12:44": ["Es ist fast dreiviertel eins.", "Es ist gleich dreiviertel eins."],
+        "12:45": [
+            "Es ist dreiviertel eins.",
+            "Es ist exakt dreiviertel eins.",
+            "Es ist genau dreiviertel eins.",
+            "Es ist jetzt dreiviertel eins."
+        ],
+        "12:46": ["Es ist circa dreiviertel eins.", "Es ist etwa dreiviertel eins."],
+        "12:47": ["Es ist circa dreiviertel eins.", "Es ist etwa dreiviertel eins."],
+        "12:48": ["Es ist fast zehn vor eins.", "Es ist gleich zehn vor eins."],
+        "12:49": ["Es ist fast zehn vor eins.", "Es ist gleich zehn vor eins."],
+        "12:50": [
+            "Es ist exakt zehn vor eins.",
+            "Es ist genau zehn vor eins.",
+            "Es ist jetzt zehn vor eins.",
+            "Es ist zehn vor eins."
+        ],
+        "12:51": ["Es ist circa zehn vor eins.", "Es ist etwa zehn vor eins."],
+        "12:52": ["Es ist circa zehn vor eins.", "Es ist etwa zehn vor eins."],
+        "12:53": ["Es ist fast fünf vor eins.", "Es ist gleich fünf vor eins."],
+        "12:54": ["Es ist fast fünf vor eins.", "Es ist gleich fünf vor eins."],
+        "12:55": [
+            "Es ist exakt fünf vor eins.",
+            "Es ist fünf vor eins.",
+            "Es ist genau fünf vor eins.",
+            "Es ist jetzt fünf vor eins."
+        ],
+        "12:56": ["Es ist circa fünf vor eins.", "Es ist etwa fünf vor eins."],
+        "12:57": ["Es ist circa fünf vor eins.", "Es ist etwa fünf vor eins."],
+        "12:58": ["Es ist demnächst ein Uhr."],
+        "12:59": ["Es ist kurz vor ein Uhr."],
+        "13:00": ["Es ist ein Uhr."],
+        "13:01": ["Es ist kurz nach ein Uhr."],
+        "13:02": ["Es ist kurz nach ein Uhr."],
+        "13:03": ["Es ist fast fünf nach eins.", "Es ist gleich fünf nach eins."],
+        "13:04": ["Es ist fast fünf nach eins.", "Es ist gleich fünf nach eins."],
+        "13:05": [
+            "Es ist exakt fünf nach eins.",
+            "Es ist fünf nach eins.",
+            "Es ist genau fünf nach eins.",
+            "Es ist jetzt fünf nach eins."
+        ],
+        "13:06": ["Es ist circa fünf nach eins.", "Es ist etwa fünf nach eins."],
+        "13:07": ["Es ist circa fünf nach eins.", "Es ist etwa fünf nach eins."],
+        "13:08": ["Es ist fast zehn nach eins.", "Es ist gleich zehn nach eins."],
+        "13:09": ["Es ist fast zehn nach eins.", "Es ist gleich zehn nach eins."],
+        "13:10": [
+            "Es ist exakt zehn nach eins.",
+            "Es ist genau zehn nach eins.",
+            "Es ist jetzt zehn nach eins.",
+            "Es ist zehn nach eins."
+        ],
+        "13:11": ["Es ist circa zehn nach eins.", "Es ist etwa zehn nach eins."],
+        "13:12": ["Es ist circa zehn nach eins.", "Es ist etwa zehn nach eins."],
+        "13:13": ["Es ist fast viertel zwei.", "Es ist gleich viertel zwei."],
+        "13:14": ["Es ist fast viertel zwei.", "Es ist gleich viertel zwei."],
+        "13:15": [
+            "Es ist exakt viertel zwei.",
+            "Es ist genau viertel zwei.",
+            "Es ist jetzt viertel zwei.",
+            "Es ist viertel zwei."
+        ],
+        "13:16": ["Es ist circa viertel zwei.", "Es ist etwa viertel zwei."],
+        "13:17": ["Es ist circa viertel zwei.", "Es ist etwa viertel zwei."],
+        "13:18": ["Es ist fast zehn vor halb zwei.", "Es ist gleich zehn vor halb zwei."],
+        "13:19": ["Es ist fast zehn vor halb zwei.", "Es ist gleich zehn vor halb zwei."],
+        "13:20": [
+            "Es ist exakt zehn vor halb zwei.",
+            "Es ist genau zehn vor halb zwei.",
+            "Es ist jetzt zehn vor halb zwei.",
+            "Es ist zehn vor halb zwei."
+        ],
+        "13:21": ["Es ist circa zehn vor halb zwei.", "Es ist etwa zehn vor halb zwei."],
+        "13:22": ["Es ist circa zehn vor halb zwei.", "Es ist etwa zehn vor halb zwei."],
+        "13:23": ["Es ist fast fünf vor halb zwei.", "Es ist gleich fünf vor halb zwei."],
+        "13:24": ["Es ist fast fünf vor halb zwei.", "Es ist gleich fünf vor halb zwei."],
+        "13:25": [
+            "Es ist exakt fünf vor halb zwei.",
+            "Es ist fünf vor halb zwei.",
+            "Es ist genau fünf vor halb zwei.",
+            "Es ist jetzt fünf vor halb zwei."
+        ],
+        "13:26": ["Es ist circa fünf vor halb zwei.", "Es ist etwa fünf vor halb zwei."],
+        "13:27": ["Es ist circa fünf vor halb zwei.", "Es ist etwa fünf vor halb zwei."],
+        "13:28": ["Es ist fast halb zwei.", "Es ist gleich halb zwei."],
+        "13:29": ["Es ist fast halb zwei.", "Es ist gleich halb zwei."],
+        "13:30": [
+            "Es ist exakt halb zwei.",
+            "Es ist genau halb zwei.",
+            "Es ist halb zwei.",
+            "Es ist jetzt halb zwei."
+        ],
+        "13:31": ["Es ist circa halb zwei.", "Es ist etwa halb zwei."],
+        "13:32": ["Es ist circa halb zwei.", "Es ist etwa halb zwei."],
+        "13:33": ["Es ist fast fünf nach halb zwei.", "Es ist gleich fünf nach halb zwei."],
+        "13:34": ["Es ist fast fünf nach halb zwei.", "Es ist gleich fünf nach halb zwei."],
+        "13:35": [
+            "Es ist exakt fünf nach halb zwei.",
+            "Es ist fünf nach halb zwei.",
+            "Es ist genau fünf nach halb zwei.",
+            "Es ist jetzt fünf nach halb zwei."
+        ],
+        "13:36": ["Es ist circa fünf nach halb zwei.", "Es ist etwa fünf nach halb zwei."],
+        "13:37": ["Es ist circa fünf nach halb zwei.", "Es ist etwa fünf nach halb zwei."],
+        "13:38": ["Es ist fast zehn nach halb zwei.", "Es ist gleich zehn nach halb zwei."],
+        "13:39": ["Es ist fast zehn nach halb zwei.", "Es ist gleich zehn nach halb zwei."],
+        "13:40": [
+            "Es ist exakt zehn nach halb zwei.",
+            "Es ist genau zehn nach halb zwei.",
+            "Es ist jetzt zehn nach halb zwei.",
+            "Es ist zehn nach halb zwei."
+        ],
+        "13:41": ["Es ist circa zehn nach halb zwei.", "Es ist etwa zehn nach halb zwei."],
+        "13:42": ["Es ist circa zehn nach halb zwei.", "Es ist etwa zehn nach halb zwei."],
+        "13:43": ["Es ist fast dreiviertel zwei.", "Es ist gleich dreiviertel zwei."],
+        "13:44": ["Es ist fast dreiviertel zwei.", "Es ist gleich dreiviertel zwei."],
+        "13:45": [
+            "Es ist dreiviertel zwei.",
+            "Es ist exakt dreiviertel zwei.",
+            "Es ist genau dreiviertel zwei.",
+            "Es ist jetzt dreiviertel zwei."
+        ],
+        "13:46": ["Es ist circa dreiviertel zwei.", "Es ist etwa dreiviertel zwei."],
+        "13:47": ["Es ist circa dreiviertel zwei.", "Es ist etwa dreiviertel zwei."],
+        "13:48": ["Es ist fast zehn vor zwei.", "Es ist gleich zehn vor zwei."],
+        "13:49": ["Es ist fast zehn vor zwei.", "Es ist gleich zehn vor zwei."],
+        "13:50": [
+            "Es ist exakt zehn vor zwei.",
+            "Es ist genau zehn vor zwei.",
+            "Es ist jetzt zehn vor zwei.",
+            "Es ist zehn vor zwei."
+        ],
+        "13:51": ["Es ist circa zehn vor zwei.", "Es ist etwa zehn vor zwei."],
+        "13:52": ["Es ist circa zehn vor zwei.", "Es ist etwa zehn vor zwei."],
+        "13:53": ["Es ist fast fünf vor zwei.", "Es ist gleich fünf vor zwei."],
+        "13:54": ["Es ist fast fünf vor zwei.", "Es ist gleich fünf vor zwei."],
+        "13:55": [
+            "Es ist exakt fünf vor zwei.",
+            "Es ist fünf vor zwei.",
+            "Es ist genau fünf vor zwei.",
+            "Es ist jetzt fünf vor zwei."
+        ],
+        "13:56": ["Es ist circa fünf vor zwei.", "Es ist etwa fünf vor zwei."],
+        "13:57": ["Es ist circa fünf vor zwei.", "Es ist etwa fünf vor zwei."],
+        "13:58": ["Es ist fast zwei Uhr.", "Es ist gleich zwei Uhr."],
+        "13:59": ["Es ist fast zwei Uhr.", "Es ist gleich zwei Uhr."],
+        "14:00": [
+            "Es ist exakt zwei Uhr.",
+            "Es ist genau zwei Uhr.",
+            "Es ist jetzt zwei Uhr.",
+            "Es ist zwei Uhr."
+        ],
+        "14:01": ["Es ist circa zwei Uhr.", "Es ist etwa zwei Uhr."],
+        "14:02": ["Es ist circa zwei Uhr.", "Es ist etwa zwei Uhr."],
+        "14:03": ["Es ist fast fünf nach zwei.", "Es ist gleich fünf nach zwei."],
+        "14:04": ["Es ist fast fünf nach zwei.", "Es ist gleich fünf nach zwei."],
+        "14:05": [
+            "Es ist exakt fünf nach zwei.",
+            "Es ist fünf nach zwei.",
+            "Es ist genau fünf nach zwei.",
+            "Es ist jetzt fünf nach zwei."
+        ],
+        "14:06": ["Es ist circa fünf nach zwei.", "Es ist etwa fünf nach zwei."],
+        "14:07": ["Es ist circa fünf nach zwei.", "Es ist etwa fünf nach zwei."],
+        "14:08": ["Es ist fast zehn nach zwei.", "Es ist gleich zehn nach zwei."],
+        "14:09": ["Es ist fast zehn nach zwei.", "Es ist gleich zehn nach zwei."],
+        "14:10": [
+            "Es ist exakt zehn nach zwei.",
+            "Es ist genau zehn nach zwei.",
+            "Es ist jetzt zehn nach zwei.",
+            "Es ist zehn nach zwei."
+        ],
+        "14:11": ["Es ist circa zehn nach zwei.", "Es ist etwa zehn nach zwei."],
+        "14:12": ["Es ist circa zehn nach zwei.", "Es ist etwa zehn nach zwei."],
+        "14:13": ["Es ist fast viertel drei.", "Es ist gleich viertel drei."],
+        "14:14": ["Es ist fast viertel drei.", "Es ist gleich viertel drei."],
+        "14:15": [
+            "Es ist exakt viertel drei.",
+            "Es ist genau viertel drei.",
+            "Es ist jetzt viertel drei.",
+            "Es ist viertel drei."
+        ],
+        "14:16": ["Es ist circa viertel drei.", "Es ist etwa viertel drei."],
+        "14:17": ["Es ist circa viertel drei.", "Es ist etwa viertel drei."],
+        "14:18": ["Es ist fast zehn vor halb drei.", "Es ist gleich zehn vor halb drei."],
+        "14:19": ["Es ist fast zehn vor halb drei.", "Es ist gleich zehn vor halb drei."],
+        "14:20": [
+            "Es ist exakt zehn vor halb drei.",
+            "Es ist genau zehn vor halb drei.",
+            "Es ist jetzt zehn vor halb drei.",
+            "Es ist zehn vor halb drei."
+        ],
+        "14:21": ["Es ist circa zehn vor halb drei.", "Es ist etwa zehn vor halb drei."],
+        "14:22": ["Es ist circa zehn vor halb drei.", "Es ist etwa zehn vor halb drei."],
+        "14:23": ["Es ist fast fünf vor halb drei.", "Es ist gleich fünf vor halb drei."],
+        "14:24": ["Es ist fast fünf vor halb drei.", "Es ist gleich fünf vor halb drei."],
+        "14:25": [
+            "Es ist exakt fünf vor halb drei.",
+            "Es ist fünf vor halb drei.",
+            "Es ist genau fünf vor halb drei.",
+            "Es ist jetzt fünf vor halb drei."
+        ],
+        "14:26": ["Es ist circa fünf vor halb drei.", "Es ist etwa fünf vor halb drei."],
+        "14:27": ["Es ist circa fünf vor halb drei.", "Es ist etwa fünf vor halb drei."],
+        "14:28": ["Es ist fast halb drei.", "Es ist gleich halb drei."],
+        "14:29": ["Es ist fast halb drei.", "Es ist gleich halb drei."],
+        "14:30": [
+            "Es ist exakt halb drei.",
+            "Es ist genau halb drei.",
+            "Es ist halb drei.",
+            "Es ist jetzt halb drei."
+        ],
+        "14:31": ["Es ist circa halb drei.", "Es ist etwa halb drei."],
+        "14:32": ["Es ist circa halb drei.", "Es ist etwa halb drei."],
+        "14:33": ["Es ist fast fünf nach halb drei.", "Es ist gleich fünf nach halb drei."],
+        "14:34": ["Es ist fast fünf nach halb drei.", "Es ist gleich fünf nach halb drei."],
+        "14:35": [
+            "Es ist exakt fünf nach halb drei.",
+            "Es ist fünf nach halb drei.",
+            "Es ist genau fünf nach halb drei.",
+            "Es ist jetzt fünf nach halb drei."
+        ],
+        "14:36": ["Es ist circa fünf nach halb drei.", "Es ist etwa fünf nach halb drei."],
+        "14:37": ["Es ist circa fünf nach halb drei.", "Es ist etwa fünf nach halb drei."],
+        "14:38": ["Es ist fast zehn nach halb drei.", "Es ist gleich zehn nach halb drei."],
+        "14:39": ["Es ist fast zehn nach halb drei.", "Es ist gleich zehn nach halb drei."],
+        "14:40": [
+            "Es ist exakt zehn nach halb drei.",
+            "Es ist genau zehn nach halb drei.",
+            "Es ist jetzt zehn nach halb drei.",
+            "Es ist zehn nach halb drei."
+        ],
+        "14:41": ["Es ist circa zehn nach halb drei.", "Es ist etwa zehn nach halb drei."],
+        "14:42": ["Es ist circa zehn nach halb drei.", "Es ist etwa zehn nach halb drei."],
+        "14:43": ["Es ist fast dreiviertel drei.", "Es ist gleich dreiviertel drei."],
+        "14:44": ["Es ist fast dreiviertel drei.", "Es ist gleich dreiviertel drei."],
+        "14:45": [
+            "Es ist dreiviertel drei.",
+            "Es ist exakt dreiviertel drei.",
+            "Es ist genau dreiviertel drei.",
+            "Es ist jetzt dreiviertel drei."
+        ],
+        "14:46": ["Es ist circa dreiviertel drei.", "Es ist etwa dreiviertel drei."],
+        "14:47": ["Es ist circa dreiviertel drei.", "Es ist etwa dreiviertel drei."],
+        "14:48": ["Es ist fast zehn vor drei.", "Es ist gleich zehn vor drei."],
+        "14:49": ["Es ist fast zehn vor drei.", "Es ist gleich zehn vor drei."],
+        "14:50": [
+            "Es ist exakt zehn vor drei.",
+            "Es ist genau zehn vor drei.",
+            "Es ist jetzt zehn vor drei.",
+            "Es ist zehn vor drei."
+        ],
+        "14:51": ["Es ist circa zehn vor drei.", "Es ist etwa zehn vor drei."],
+        "14:52": ["Es ist circa zehn vor drei.", "Es ist etwa zehn vor drei."],
+        "14:53": ["Es ist fast fünf vor drei.", "Es ist gleich fünf vor drei."],
+        "14:54": ["Es ist fast fünf vor drei.", "Es ist gleich fünf vor drei."],
+        "14:55": [
+            "Es ist exakt fünf vor drei.",
+            "Es ist fünf vor drei.",
+            "Es ist genau fünf vor drei.",
+            "Es ist jetzt fünf vor drei."
+        ],
+        "14:56": ["Es ist circa fünf vor drei.", "Es ist etwa fünf vor drei."],
+        "14:57": ["Es ist circa fünf vor drei.", "Es ist etwa fünf vor drei."],
+        "14:58": ["Es ist fast drei Uhr.", "Es ist gleich drei Uhr."],
+        "14:59": ["Es ist fast drei Uhr.", "Es ist gleich drei Uhr."],
+        "15:00": [
+            "Es ist drei Uhr.",
+            "Es ist exakt drei Uhr.",
+            "Es ist genau drei Uhr.",
+            "Es ist jetzt drei Uhr."
+        ],
+        "15:01": ["Es ist circa drei Uhr.", "Es ist etwa drei Uhr."],
+        "15:02": ["Es ist circa drei Uhr.", "Es ist etwa drei Uhr."],
+        "15:03": ["Es ist fast fünf nach drei.", "Es ist gleich fünf nach drei."],
+        "15:04": ["Es ist fast fünf nach drei.", "Es ist gleich fünf nach drei."],
+        "15:05": [
+            "Es ist exakt fünf nach drei.",
+            "Es ist fünf nach drei.",
+            "Es ist genau fünf nach drei.",
+            "Es ist jetzt fünf nach drei."
+        ],
+        "15:06": ["Es ist circa fünf nach drei.", "Es ist etwa fünf nach drei."],
+        "15:07": ["Es ist circa fünf nach drei.", "Es ist etwa fünf nach drei."],
+        "15:08": ["Es ist fast zehn nach drei.", "Es ist gleich zehn nach drei."],
+        "15:09": ["Es ist fast zehn nach drei.", "Es ist gleich zehn nach drei."],
+        "15:10": [
+            "Es ist exakt zehn nach drei.",
+            "Es ist genau zehn nach drei.",
+            "Es ist jetzt zehn nach drei.",
+            "Es ist zehn nach drei."
+        ],
+        "15:11": ["Es ist circa zehn nach drei.", "Es ist etwa zehn nach drei."],
+        "15:12": ["Es ist circa zehn nach drei.", "Es ist etwa zehn nach drei."],
+        "15:13": ["Es ist fast viertel vier.", "Es ist gleich viertel vier."],
+        "15:14": ["Es ist fast viertel vier.", "Es ist gleich viertel vier."],
+        "15:15": [
+            "Es ist exakt viertel vier.",
+            "Es ist genau viertel vier.",
+            "Es ist jetzt viertel vier.",
+            "Es ist viertel vier."
+        ],
+        "15:16": ["Es ist circa viertel vier.", "Es ist etwa viertel vier."],
+        "15:17": ["Es ist circa viertel vier.", "Es ist etwa viertel vier."],
+        "15:18": ["Es ist fast zehn vor halb vier.", "Es ist gleich zehn vor halb vier."],
+        "15:19": ["Es ist fast zehn vor halb vier.", "Es ist gleich zehn vor halb vier."],
+        "15:20": [
+            "Es ist exakt zehn vor halb vier.",
+            "Es ist genau zehn vor halb vier.",
+            "Es ist jetzt zehn vor halb vier.",
+            "Es ist zehn vor halb vier."
+        ],
+        "15:21": ["Es ist circa zehn vor halb vier.", "Es ist etwa zehn vor halb vier."],
+        "15:22": ["Es ist circa zehn vor halb vier.", "Es ist etwa zehn vor halb vier."],
+        "15:23": ["Es ist fast fünf vor halb vier.", "Es ist gleich fünf vor halb vier."],
+        "15:24": ["Es ist fast fünf vor halb vier.", "Es ist gleich fünf vor halb vier."],
+        "15:25": [
+            "Es ist exakt fünf vor halb vier.",
+            "Es ist fünf vor halb vier.",
+            "Es ist genau fünf vor halb vier.",
+            "Es ist jetzt fünf vor halb vier."
+        ],
+        "15:26": ["Es ist circa fünf vor halb vier.", "Es ist etwa fünf vor halb vier."],
+        "15:27": ["Es ist circa fünf vor halb vier.", "Es ist etwa fünf vor halb vier."],
+        "15:28": ["Es ist fast halb vier.", "Es ist gleich halb vier."],
+        "15:29": ["Es ist fast halb vier.", "Es ist gleich halb vier."],
+        "15:30": [
+            "Es ist exakt halb vier.",
+            "Es ist genau halb vier.",
+            "Es ist halb vier.",
+            "Es ist jetzt halb vier."
+        ],
+        "15:31": ["Es ist circa halb vier.", "Es ist etwa halb vier."],
+        "15:32": ["Es ist circa halb vier.", "Es ist etwa halb vier."],
+        "15:33": ["Es ist fast fünf nach halb vier.", "Es ist gleich fünf nach halb vier."],
+        "15:34": ["Es ist fast fünf nach halb vier.", "Es ist gleich fünf nach halb vier."],
+        "15:35": [
+            "Es ist exakt fünf nach halb vier.",
+            "Es ist fünf nach halb vier.",
+            "Es ist genau fünf nach halb vier.",
+            "Es ist jetzt fünf nach halb vier."
+        ],
+        "15:36": ["Es ist circa fünf nach halb vier.", "Es ist etwa fünf nach halb vier."],
+        "15:37": ["Es ist circa fünf nach halb vier.", "Es ist etwa fünf nach halb vier."],
+        "15:38": ["Es ist fast zehn nach halb vier.", "Es ist gleich zehn nach halb vier."],
+        "15:39": ["Es ist fast zehn nach halb vier.", "Es ist gleich zehn nach halb vier."],
+        "15:40": [
+            "Es ist exakt zehn nach halb vier.",
+            "Es ist genau zehn nach halb vier.",
+            "Es ist jetzt zehn nach halb vier.",
+            "Es ist zehn nach halb vier."
+        ],
+        "15:41": ["Es ist circa zehn nach halb vier.", "Es ist etwa zehn nach halb vier."],
+        "15:42": ["Es ist circa zehn nach halb vier.", "Es ist etwa zehn nach halb vier."],
+        "15:43": ["Es ist fast dreiviertel vier.", "Es ist gleich dreiviertel vier."],
+        "15:44": ["Es ist fast dreiviertel vier.", "Es ist gleich dreiviertel vier."],
+        "15:45": [
+            "Es ist dreiviertel vier.",
+            "Es ist exakt dreiviertel vier.",
+            "Es ist genau dreiviertel vier.",
+            "Es ist jetzt dreiviertel vier."
+        ],
+        "15:46": ["Es ist circa dreiviertel vier.", "Es ist etwa dreiviertel vier."],
+        "15:47": ["Es ist circa dreiviertel vier.", "Es ist etwa dreiviertel vier."],
+        "15:48": ["Es ist fast zehn vor vier.", "Es ist gleich zehn vor vier."],
+        "15:49": ["Es ist fast zehn vor vier.", "Es ist gleich zehn vor vier."],
+        "15:50": [
+            "Es ist exakt zehn vor vier.",
+            "Es ist genau zehn vor vier.",
+            "Es ist jetzt zehn vor vier.",
+            "Es ist zehn vor vier."
+        ],
+        "15:51": ["Es ist circa zehn vor vier.", "Es ist etwa zehn vor vier."],
+        "15:52": ["Es ist circa zehn vor vier.", "Es ist etwa zehn vor vier."],
+        "15:53": ["Es ist fast fünf vor vier.", "Es ist gleich fünf vor vier."],
+        "15:54": ["Es ist fast fünf vor vier.", "Es ist gleich fünf vor vier."],
+        "15:55": [
+            "Es ist exakt fünf vor vier.",
+            "Es ist fünf vor vier.",
+            "Es ist genau fünf vor vier.",
+            "Es ist jetzt fünf vor vier."
+        ],
+        "15:56": ["Es ist circa fünf vor vier.", "Es ist etwa fünf vor vier."],
+        "15:57": ["Es ist circa fünf vor vier.", "Es ist etwa fünf vor vier."],
+        "15:58": ["Es ist fast vier Uhr.", "Es ist gleich vier Uhr."],
+        "15:59": ["Es ist fast vier Uhr.", "Es ist gleich vier Uhr."],
+        "16:00": [
+            "Es ist exakt vier Uhr.",
+            "Es ist genau vier Uhr.",
+            "Es ist jetzt vier Uhr.",
+            "Es ist vier Uhr."
+        ],
+        "16:01": ["Es ist circa vier Uhr.", "Es ist etwa vier Uhr."],
+        "16:02": ["Es ist circa vier Uhr.", "Es ist etwa vier Uhr."],
+        "16:03": ["Es ist fast fünf nach vier.", "Es ist gleich fünf nach vier."],
+        "16:04": ["Es ist fast fünf nach vier.", "Es ist gleich fünf nach vier."],
+        "16:05": [
+            "Es ist exakt fünf nach vier.",
+            "Es ist fünf nach vier.",
+            "Es ist genau fünf nach vier.",
+            "Es ist jetzt fünf nach vier."
+        ],
+        "16:06": ["Es ist circa fünf nach vier.", "Es ist etwa fünf nach vier."],
+        "16:07": ["Es ist circa fünf nach vier.", "Es ist etwa fünf nach vier."],
+        "16:08": ["Es ist fast zehn nach vier.", "Es ist gleich zehn nach vier."],
+        "16:09": ["Es ist fast zehn nach vier.", "Es ist gleich zehn nach vier."],
+        "16:10": [
+            "Es ist exakt zehn nach vier.",
+            "Es ist genau zehn nach vier.",
+            "Es ist jetzt zehn nach vier.",
+            "Es ist zehn nach vier."
+        ],
+        "16:11": ["Es ist circa zehn nach vier.", "Es ist etwa zehn nach vier."],
+        "16:12": ["Es ist circa zehn nach vier.", "Es ist etwa zehn nach vier."],
+        "16:13": ["Es ist fast viertel fünf.", "Es ist gleich viertel fünf."],
+        "16:14": ["Es ist fast viertel fünf.", "Es ist gleich viertel fünf."],
+        "16:15": [
+            "Es ist exakt viertel fünf.",
+            "Es ist genau viertel fünf.",
+            "Es ist jetzt viertel fünf.",
+            "Es ist viertel fünf."
+        ],
+        "16:16": ["Es ist circa viertel fünf.", "Es ist etwa viertel fünf."],
+        "16:17": ["Es ist circa viertel fünf.", "Es ist etwa viertel fünf."],
+        "16:18": ["Es ist fast zehn vor halb fünf.", "Es ist gleich zehn vor halb fünf."],
+        "16:19": ["Es ist fast zehn vor halb fünf.", "Es ist gleich zehn vor halb fünf."],
+        "16:20": [
+            "Es ist exakt zehn vor halb fünf.",
+            "Es ist genau zehn vor halb fünf.",
+            "Es ist jetzt zehn vor halb fünf.",
+            "Es ist zehn vor halb fünf."
+        ],
+        "16:21": ["Es ist circa zehn vor halb fünf.", "Es ist etwa zehn vor halb fünf."],
+        "16:22": ["Es ist circa zehn vor halb fünf.", "Es ist etwa zehn vor halb fünf."],
+        "16:23": ["Es ist fast fünf vor halb fünf.", "Es ist gleich fünf vor halb fünf."],
+        "16:24": ["Es ist fast fünf vor halb fünf.", "Es ist gleich fünf vor halb fünf."],
+        "16:25": [
+            "Es ist exakt fünf vor halb fünf.",
+            "Es ist fünf vor halb fünf.",
+            "Es ist genau fünf vor halb fünf.",
+            "Es ist jetzt fünf vor halb fünf."
+        ],
+        "16:26": ["Es ist circa fünf vor halb fünf.", "Es ist etwa fünf vor halb fünf."],
+        "16:27": ["Es ist circa fünf vor halb fünf.", "Es ist etwa fünf vor halb fünf."],
+        "16:28": ["Es ist fast halb fünf.", "Es ist gleich halb fünf."],
+        "16:29": ["Es ist fast halb fünf.", "Es ist gleich halb fünf."],
+        "16:30": [
+            "Es ist exakt halb fünf.",
+            "Es ist genau halb fünf.",
+            "Es ist halb fünf.",
+            "Es ist jetzt halb fünf."
+        ],
+        "16:31": ["Es ist circa halb fünf.", "Es ist etwa halb fünf."],
+        "16:32": ["Es ist circa halb fünf.", "Es ist etwa halb fünf."],
+        "16:33": ["Es ist fast fünf nach halb fünf.", "Es ist gleich fünf nach halb fünf."],
+        "16:34": ["Es ist fast fünf nach halb fünf.", "Es ist gleich fünf nach halb fünf."],
+        "16:35": [
+            "Es ist exakt fünf nach halb fünf.",
+            "Es ist fünf nach halb fünf.",
+            "Es ist genau fünf nach halb fünf.",
+            "Es ist jetzt fünf nach halb fünf."
+        ],
+        "16:36": ["Es ist circa fünf nach halb fünf.", "Es ist etwa fünf nach halb fünf."],
+        "16:37": ["Es ist circa fünf nach halb fünf.", "Es ist etwa fünf nach halb fünf."],
+        "16:38": ["Es ist fast zehn nach halb fünf.", "Es ist gleich zehn nach halb fünf."],
+        "16:39": ["Es ist fast zehn nach halb fünf.", "Es ist gleich zehn nach halb fünf."],
+        "16:40": [
+            "Es ist exakt zehn nach halb fünf.",
+            "Es ist genau zehn nach halb fünf.",
+            "Es ist jetzt zehn nach halb fünf.",
+            "Es ist zehn nach halb fünf."
+        ],
+        "16:41": ["Es ist circa zehn nach halb fünf.", "Es ist etwa zehn nach halb fünf."],
+        "16:42": ["Es ist circa zehn nach halb fünf.", "Es ist etwa zehn nach halb fünf."],
+        "16:43": ["Es ist fast dreiviertel fünf.", "Es ist gleich dreiviertel fünf."],
+        "16:44": ["Es ist fast dreiviertel fünf.", "Es ist gleich dreiviertel fünf."],
+        "16:45": [
+            "Es ist dreiviertel fünf.",
+            "Es ist exakt dreiviertel fünf.",
+            "Es ist genau dreiviertel fünf.",
+            "Es ist jetzt dreiviertel fünf."
+        ],
+        "16:46": ["Es ist circa dreiviertel fünf.", "Es ist etwa dreiviertel fünf."],
+        "16:47": ["Es ist circa dreiviertel fünf.", "Es ist etwa dreiviertel fünf."],
+        "16:48": ["Es ist fast zehn vor fünf.", "Es ist gleich zehn vor fünf."],
+        "16:49": ["Es ist fast zehn vor fünf.", "Es ist gleich zehn vor fünf."],
+        "16:50": [
+            "Es ist exakt zehn vor fünf.",
+            "Es ist genau zehn vor fünf.",
+            "Es ist jetzt zehn vor fünf.",
+            "Es ist zehn vor fünf."
+        ],
+        "16:51": ["Es ist circa zehn vor fünf.", "Es ist etwa zehn vor fünf."],
+        "16:52": ["Es ist circa zehn vor fünf.", "Es ist etwa zehn vor fünf."],
+        "16:53": ["Es ist fast fünf vor fünf.", "Es ist gleich fünf vor fünf."],
+        "16:54": ["Es ist fast fünf vor fünf.", "Es ist gleich fünf vor fünf."],
+        "16:55": [
+            "Es ist exakt fünf vor fünf.",
+            "Es ist fünf vor fünf.",
+            "Es ist genau fünf vor fünf.",
+            "Es ist jetzt fünf vor fünf."
+        ],
+        "16:56": ["Es ist circa fünf vor fünf.", "Es ist etwa fünf vor fünf."],
+        "16:57": ["Es ist circa fünf vor fünf.", "Es ist etwa fünf vor fünf."],
+        "16:58": ["Es ist fast fünf Uhr.", "Es ist gleich fünf Uhr."],
+        "16:59": ["Es ist fast fünf Uhr.", "Es ist gleich fünf Uhr."],
+        "17:00": [
+            "Es ist exakt fünf Uhr.",
+            "Es ist fünf Uhr.",
+            "Es ist genau fünf Uhr.",
+            "Es ist jetzt fünf Uhr."
+        ],
+        "17:01": ["Es ist circa fünf Uhr.", "Es ist etwa fünf Uhr."],
+        "17:02": ["Es ist circa fünf Uhr.", "Es ist etwa fünf Uhr."],
+        "17:03": ["Es ist fast fünf nach fünf.", "Es ist gleich fünf nach fünf."],
+        "17:04": ["Es ist fast fünf nach fünf.", "Es ist gleich fünf nach fünf."],
+        "17:05": [
+            "Es ist exakt fünf nach fünf.",
+            "Es ist fünf nach fünf.",
+            "Es ist genau fünf nach fünf.",
+            "Es ist jetzt fünf nach fünf."
+        ],
+        "17:06": ["Es ist circa fünf nach fünf.", "Es ist etwa fünf nach fünf."],
+        "17:07": ["Es ist circa fünf nach fünf.", "Es ist etwa fünf nach fünf."],
+        "17:08": ["Es ist fast zehn nach fünf.", "Es ist gleich zehn nach fünf."],
+        "17:09": ["Es ist fast zehn nach fünf.", "Es ist gleich zehn nach fünf."],
+        "17:10": [
+            "Es ist exakt zehn nach fünf.",
+            "Es ist genau zehn nach fünf.",
+            "Es ist jetzt zehn nach fünf.",
+            "Es ist zehn nach fünf."
+        ],
+        "17:11": ["Es ist circa zehn nach fünf.", "Es ist etwa zehn nach fünf."],
+        "17:12": ["Es ist circa zehn nach fünf.", "Es ist etwa zehn nach fünf."],
+        "17:13": ["Es ist fast viertel sechs.", "Es ist gleich viertel sechs."],
+        "17:14": ["Es ist fast viertel sechs.", "Es ist gleich viertel sechs."],
+        "17:15": [
+            "Es ist exakt viertel sechs.",
+            "Es ist genau viertel sechs.",
+            "Es ist jetzt viertel sechs.",
+            "Es ist viertel sechs."
+        ],
+        "17:16": ["Es ist circa viertel sechs.", "Es ist etwa viertel sechs."],
+        "17:17": ["Es ist circa viertel sechs.", "Es ist etwa viertel sechs."],
+        "17:18": ["Es ist fast zehn vor halb sechs.", "Es ist gleich zehn vor halb sechs."],
+        "17:19": ["Es ist fast zehn vor halb sechs.", "Es ist gleich zehn vor halb sechs."],
+        "17:20": [
+            "Es ist exakt zehn vor halb sechs.",
+            "Es ist genau zehn vor halb sechs.",
+            "Es ist jetzt zehn vor halb sechs.",
+            "Es ist zehn vor halb sechs."
+        ],
+        "17:21": ["Es ist circa zehn vor halb sechs.", "Es ist etwa zehn vor halb sechs."],
+        "17:22": ["Es ist circa zehn vor halb sechs.", "Es ist etwa zehn vor halb sechs."],
+        "17:23": ["Es ist fast fünf vor halb sechs.", "Es ist gleich fünf vor halb sechs."],
+        "17:24": ["Es ist fast fünf vor halb sechs.", "Es ist gleich fünf vor halb sechs."],
+        "17:25": [
+            "Es ist exakt fünf vor halb sechs.",
+            "Es ist fünf vor halb sechs.",
+            "Es ist genau fünf vor halb sechs.",
+            "Es ist jetzt fünf vor halb sechs."
+        ],
+        "17:26": ["Es ist circa fünf vor halb sechs.", "Es ist etwa fünf vor halb sechs."],
+        "17:27": ["Es ist circa fünf vor halb sechs.", "Es ist etwa fünf vor halb sechs."],
+        "17:28": ["Es ist fast halb sechs.", "Es ist gleich halb sechs."],
+        "17:29": ["Es ist fast halb sechs.", "Es ist gleich halb sechs."],
+        "17:30": [
+            "Es ist exakt halb sechs.",
+            "Es ist genau halb sechs.",
+            "Es ist halb sechs.",
+            "Es ist jetzt halb sechs."
+        ],
+        "17:31": ["Es ist circa halb sechs.", "Es ist etwa halb sechs."],
+        "17:32": ["Es ist circa halb sechs.", "Es ist etwa halb sechs."],
+        "17:33": ["Es ist fast fünf nach halb sechs.", "Es ist gleich fünf nach halb sechs."],
+        "17:34": ["Es ist fast fünf nach halb sechs.", "Es ist gleich fünf nach halb sechs."],
+        "17:35": [
+            "Es ist exakt fünf nach halb sechs.",
+            "Es ist fünf nach halb sechs.",
+            "Es ist genau fünf nach halb sechs.",
+            "Es ist jetzt fünf nach halb sechs."
+        ],
+        "17:36": ["Es ist circa fünf nach halb sechs.", "Es ist etwa fünf nach halb sechs."],
+        "17:37": ["Es ist circa fünf nach halb sechs.", "Es ist etwa fünf nach halb sechs."],
+        "17:38": ["Es ist fast zehn nach halb sechs.", "Es ist gleich zehn nach halb sechs."],
+        "17:39": ["Es ist fast zehn nach halb sechs.", "Es ist gleich zehn nach halb sechs."],
+        "17:40": [
+            "Es ist exakt zehn nach halb sechs.",
+            "Es ist genau zehn nach halb sechs.",
+            "Es ist jetzt zehn nach halb sechs.",
+            "Es ist zehn nach halb sechs."
+        ],
+        "17:41": ["Es ist circa zehn nach halb sechs.", "Es ist etwa zehn nach halb sechs."],
+        "17:42": ["Es ist circa zehn nach halb sechs.", "Es ist etwa zehn nach halb sechs."],
+        "17:43": ["Es ist fast dreiviertel sechs.", "Es ist gleich dreiviertel sechs."],
+        "17:44": ["Es ist fast dreiviertel sechs.", "Es ist gleich dreiviertel sechs."],
+        "17:45": [
+            "Es ist dreiviertel sechs.",
+            "Es ist exakt dreiviertel sechs.",
+            "Es ist genau dreiviertel sechs.",
+            "Es ist jetzt dreiviertel sechs."
+        ],
+        "17:46": ["Es ist circa dreiviertel sechs.", "Es ist etwa dreiviertel sechs."],
+        "17:47": ["Es ist circa dreiviertel sechs.", "Es ist etwa dreiviertel sechs."],
+        "17:48": ["Es ist fast zehn vor sechs.", "Es ist gleich zehn vor sechs."],
+        "17:49": ["Es ist fast zehn vor sechs.", "Es ist gleich zehn vor sechs."],
+        "17:50": [
+            "Es ist exakt zehn vor sechs.",
+            "Es ist genau zehn vor sechs.",
+            "Es ist jetzt zehn vor sechs.",
+            "Es ist zehn vor sechs."
+        ],
+        "17:51": ["Es ist circa zehn vor sechs.", "Es ist etwa zehn vor sechs."],
+        "17:52": ["Es ist circa zehn vor sechs.", "Es ist etwa zehn vor sechs."],
+        "17:53": ["Es ist fast fünf vor sechs.", "Es ist gleich fünf vor sechs."],
+        "17:54": ["Es ist fast fünf vor sechs.", "Es ist gleich fünf vor sechs."],
+        "17:55": [
+            "Es ist exakt fünf vor sechs.",
+            "Es ist fünf vor sechs.",
+            "Es ist genau fünf vor sechs.",
+            "Es ist jetzt fünf vor sechs."
+        ],
+        "17:56": ["Es ist circa fünf vor sechs.", "Es ist etwa fünf vor sechs."],
+        "17:57": ["Es ist circa fünf vor sechs.", "Es ist etwa fünf vor sechs."],
+        "17:58": ["Es ist fast sechs Uhr.", "Es ist gleich sechs Uhr."],
+        "17:59": ["Es ist fast sechs Uhr.", "Es ist gleich sechs Uhr."],
+        "18:00": [
+            "Es ist exakt sechs Uhr.",
+            "Es ist genau sechs Uhr.",
+            "Es ist jetzt sechs Uhr.",
+            "Es ist sechs Uhr."
+        ],
+        "18:01": ["Es ist circa sechs Uhr.", "Es ist etwa sechs Uhr."],
+        "18:02": ["Es ist circa sechs Uhr.", "Es ist etwa sechs Uhr."],
+        "18:03": ["Es ist fast fünf nach sechs.", "Es ist gleich fünf nach sechs."],
+        "18:04": ["Es ist fast fünf nach sechs.", "Es ist gleich fünf nach sechs."],
+        "18:05": [
+            "Es ist exakt fünf nach sechs.",
+            "Es ist fünf nach sechs.",
+            "Es ist genau fünf nach sechs.",
+            "Es ist jetzt fünf nach sechs."
+        ],
+        "18:06": ["Es ist circa fünf nach sechs.", "Es ist etwa fünf nach sechs."],
+        "18:07": ["Es ist circa fünf nach sechs.", "Es ist etwa fünf nach sechs."],
+        "18:08": ["Es ist fast zehn nach sechs.", "Es ist gleich zehn nach sechs."],
+        "18:09": ["Es ist fast zehn nach sechs.", "Es ist gleich zehn nach sechs."],
+        "18:10": [
+            "Es ist exakt zehn nach sechs.",
+            "Es ist genau zehn nach sechs.",
+            "Es ist jetzt zehn nach sechs.",
+            "Es ist zehn nach sechs."
+        ],
+        "18:11": ["Es ist circa zehn nach sechs.", "Es ist etwa zehn nach sechs."],
+        "18:12": ["Es ist circa zehn nach sechs.", "Es ist etwa zehn nach sechs."],
+        "18:13": ["Es ist fast viertel sieben.", "Es ist gleich viertel sieben."],
+        "18:14": ["Es ist fast viertel sieben.", "Es ist gleich viertel sieben."],
+        "18:15": [
+            "Es ist exakt viertel sieben.",
+            "Es ist genau viertel sieben.",
+            "Es ist jetzt viertel sieben.",
+            "Es ist viertel sieben."
+        ],
+        "18:16": ["Es ist circa viertel sieben.", "Es ist etwa viertel sieben."],
+        "18:17": ["Es ist circa viertel sieben.", "Es ist etwa viertel sieben."],
+        "18:18": ["Es ist fast zehn vor halb sieben.", "Es ist gleich zehn vor halb sieben."],
+        "18:19": ["Es ist fast zehn vor halb sieben.", "Es ist gleich zehn vor halb sieben."],
+        "18:20": [
+            "Es ist exakt zehn vor halb sieben.",
+            "Es ist genau zehn vor halb sieben.",
+            "Es ist jetzt zehn vor halb sieben.",
+            "Es ist zehn vor halb sieben."
+        ],
+        "18:21": ["Es ist circa zehn vor halb sieben.", "Es ist etwa zehn vor halb sieben."],
+        "18:22": ["Es ist circa zehn vor halb sieben.", "Es ist etwa zehn vor halb sieben."],
+        "18:23": ["Es ist fast fünf vor halb sieben.", "Es ist gleich fünf vor halb sieben."],
+        "18:24": ["Es ist fast fünf vor halb sieben.", "Es ist gleich fünf vor halb sieben."],
+        "18:25": [
+            "Es ist exakt fünf vor halb sieben.",
+            "Es ist fünf vor halb sieben.",
+            "Es ist genau fünf vor halb sieben.",
+            "Es ist jetzt fünf vor halb sieben."
+        ],
+        "18:26": ["Es ist circa fünf vor halb sieben.", "Es ist etwa fünf vor halb sieben."],
+        "18:27": ["Es ist circa fünf vor halb sieben.", "Es ist etwa fünf vor halb sieben."],
+        "18:28": ["Es ist fast halb sieben.", "Es ist gleich halb sieben."],
+        "18:29": ["Es ist fast halb sieben.", "Es ist gleich halb sieben."],
+        "18:30": [
+            "Es ist exakt halb sieben.",
+            "Es ist genau halb sieben.",
+            "Es ist halb sieben.",
+            "Es ist jetzt halb sieben."
+        ],
+        "18:31": ["Es ist circa halb sieben.", "Es ist etwa halb sieben."],
+        "18:32": ["Es ist circa halb sieben.", "Es ist etwa halb sieben."],
+        "18:33": ["Es ist fast fünf nach halb sieben.", "Es ist gleich fünf nach halb sieben."],
+        "18:34": ["Es ist fast fünf nach halb sieben.", "Es ist gleich fünf nach halb sieben."],
+        "18:35": [
+            "Es ist exakt fünf nach halb sieben.",
+            "Es ist fünf nach halb sieben.",
+            "Es ist genau fünf nach halb sieben.",
+            "Es ist jetzt fünf nach halb sieben."
+        ],
+        "18:36": ["Es ist circa fünf nach halb sieben.", "Es ist etwa fünf nach halb sieben."],
+        "18:37": ["Es ist circa fünf nach halb sieben.", "Es ist etwa fünf nach halb sieben."],
+        "18:38": ["Es ist fast zehn nach halb sieben.", "Es ist gleich zehn nach halb sieben."],
+        "18:39": ["Es ist fast zehn nach halb sieben.", "Es ist gleich zehn nach halb sieben."],
+        "18:40": [
+            "Es ist exakt zehn nach halb sieben.",
+            "Es ist genau zehn nach halb sieben.",
+            "Es ist jetzt zehn nach halb sieben.",
+            "Es ist zehn nach halb sieben."
+        ],
+        "18:41": ["Es ist circa zehn nach halb sieben.", "Es ist etwa zehn nach halb sieben."],
+        "18:42": ["Es ist circa zehn nach halb sieben.", "Es ist etwa zehn nach halb sieben."],
+        "18:43": ["Es ist fast dreiviertel sieben.", "Es ist gleich dreiviertel sieben."],
+        "18:44": ["Es ist fast dreiviertel sieben.", "Es ist gleich dreiviertel sieben."],
+        "18:45": [
+            "Es ist dreiviertel sieben.",
+            "Es ist exakt dreiviertel sieben.",
+            "Es ist genau dreiviertel sieben.",
+            "Es ist jetzt dreiviertel sieben."
+        ],
+        "18:46": ["Es ist circa dreiviertel sieben.", "Es ist etwa dreiviertel sieben."],
+        "18:47": ["Es ist circa dreiviertel sieben.", "Es ist etwa dreiviertel sieben."],
+        "18:48": ["Es ist fast zehn vor sieben.", "Es ist gleich zehn vor sieben."],
+        "18:49": ["Es ist fast zehn vor sieben.", "Es ist gleich zehn vor sieben."],
+        "18:50": [
+            "Es ist exakt zehn vor sieben.",
+            "Es ist genau zehn vor sieben.",
+            "Es ist jetzt zehn vor sieben.",
+            "Es ist zehn vor sieben."
+        ],
+        "18:51": ["Es ist circa zehn vor sieben.", "Es ist etwa zehn vor sieben."],
+        "18:52": ["Es ist circa zehn vor sieben.", "Es ist etwa zehn vor sieben."],
+        "18:53": ["Es ist fast fünf vor sieben.", "Es ist gleich fünf vor sieben."],
+        "18:54": ["Es ist fast fünf vor sieben.", "Es ist gleich fünf vor sieben."],
+        "18:55": [
+            "Es ist exakt fünf vor sieben.",
+            "Es ist fünf vor sieben.",
+            "Es ist genau fünf vor sieben.",
+            "Es ist jetzt fünf vor sieben."
+        ],
+        "18:56": ["Es ist circa fünf vor sieben.", "Es ist etwa fünf vor sieben."],
+        "18:57": ["Es ist circa fünf vor sieben.", "Es ist etwa fünf vor sieben."],
+        "18:58": ["Es ist fast sieben Uhr.", "Es ist gleich sieben Uhr."],
+        "18:59": ["Es ist fast sieben Uhr.", "Es ist gleich sieben Uhr."],
+        "19:00": [
+            "Es ist exakt sieben Uhr.",
+            "Es ist genau sieben Uhr.",
+            "Es ist jetzt sieben Uhr.",
+            "Es ist sieben Uhr."
+        ],
+        "19:01": ["Es ist circa sieben Uhr.", "Es ist etwa sieben Uhr."],
+        "19:02": ["Es ist circa sieben Uhr.", "Es ist etwa sieben Uhr."],
+        "19:03": ["Es ist fast fünf nach sieben.", "Es ist gleich fünf nach sieben."],
+        "19:04": ["Es ist fast fünf nach sieben.", "Es ist gleich fünf nach sieben."],
+        "19:05": [
+            "Es ist exakt fünf nach sieben.",
+            "Es ist fünf nach sieben.",
+            "Es ist genau fünf nach sieben.",
+            "Es ist jetzt fünf nach sieben."
+        ],
+        "19:06": ["Es ist circa fünf nach sieben.", "Es ist etwa fünf nach sieben."],
+        "19:07": ["Es ist circa fünf nach sieben.", "Es ist etwa fünf nach sieben."],
+        "19:08": ["Es ist fast zehn nach sieben.", "Es ist gleich zehn nach sieben."],
+        "19:09": ["Es ist fast zehn nach sieben.", "Es ist gleich zehn nach sieben."],
+        "19:10": [
+            "Es ist exakt zehn nach sieben.",
+            "Es ist genau zehn nach sieben.",
+            "Es ist jetzt zehn nach sieben.",
+            "Es ist zehn nach sieben."
+        ],
+        "19:11": ["Es ist circa zehn nach sieben.", "Es ist etwa zehn nach sieben."],
+        "19:12": ["Es ist circa zehn nach sieben.", "Es ist etwa zehn nach sieben."],
+        "19:13": ["Es ist fast viertel acht.", "Es ist gleich viertel acht."],
+        "19:14": ["Es ist fast viertel acht.", "Es ist gleich viertel acht."],
+        "19:15": [
+            "Es ist exakt viertel acht.",
+            "Es ist genau viertel acht.",
+            "Es ist jetzt viertel acht.",
+            "Es ist viertel acht."
+        ],
+        "19:16": ["Es ist circa viertel acht.", "Es ist etwa viertel acht."],
+        "19:17": ["Es ist circa viertel acht.", "Es ist etwa viertel acht."],
+        "19:18": ["Es ist fast zehn vor halb acht.", "Es ist gleich zehn vor halb acht."],
+        "19:19": ["Es ist fast zehn vor halb acht.", "Es ist gleich zehn vor halb acht."],
+        "19:20": [
+            "Es ist exakt zehn vor halb acht.",
+            "Es ist genau zehn vor halb acht.",
+            "Es ist jetzt zehn vor halb acht.",
+            "Es ist zehn vor halb acht."
+        ],
+        "19:21": ["Es ist circa zehn vor halb acht.", "Es ist etwa zehn vor halb acht."],
+        "19:22": ["Es ist circa zehn vor halb acht.", "Es ist etwa zehn vor halb acht."],
+        "19:23": ["Es ist fast fünf vor halb acht.", "Es ist gleich fünf vor halb acht."],
+        "19:24": ["Es ist fast fünf vor halb acht.", "Es ist gleich fünf vor halb acht."],
+        "19:25": [
+            "Es ist exakt fünf vor halb acht.",
+            "Es ist fünf vor halb acht.",
+            "Es ist genau fünf vor halb acht.",
+            "Es ist jetzt fünf vor halb acht."
+        ],
+        "19:26": ["Es ist circa fünf vor halb acht.", "Es ist etwa fünf vor halb acht."],
+        "19:27": ["Es ist circa fünf vor halb acht.", "Es ist etwa fünf vor halb acht."],
+        "19:28": ["Es ist fast halb acht.", "Es ist gleich halb acht."],
+        "19:29": ["Es ist fast halb acht.", "Es ist gleich halb acht."],
+        "19:30": [
+            "Es ist exakt halb acht.",
+            "Es ist genau halb acht.",
+            "Es ist halb acht.",
+            "Es ist jetzt halb acht."
+        ],
+        "19:31": ["Es ist circa halb acht.", "Es ist etwa halb acht."],
+        "19:32": ["Es ist circa halb acht.", "Es ist etwa halb acht."],
+        "19:33": ["Es ist fast fünf nach halb acht.", "Es ist gleich fünf nach halb acht."],
+        "19:34": ["Es ist fast fünf nach halb acht.", "Es ist gleich fünf nach halb acht."],
+        "19:35": [
+            "Es ist exakt fünf nach halb acht.",
+            "Es ist fünf nach halb acht.",
+            "Es ist genau fünf nach halb acht.",
+            "Es ist jetzt fünf nach halb acht."
+        ],
+        "19:36": ["Es ist circa fünf nach halb acht.", "Es ist etwa fünf nach halb acht."],
+        "19:37": ["Es ist circa fünf nach halb acht.", "Es ist etwa fünf nach halb acht."],
+        "19:38": ["Es ist fast zehn nach halb acht.", "Es ist gleich zehn nach halb acht."],
+        "19:39": ["Es ist fast zehn nach halb acht.", "Es ist gleich zehn nach halb acht."],
+        "19:40": [
+            "Es ist exakt zehn nach halb acht.",
+            "Es ist genau zehn nach halb acht.",
+            "Es ist jetzt zehn nach halb acht.",
+            "Es ist zehn nach halb acht."
+        ],
+        "19:41": ["Es ist circa zehn nach halb acht.", "Es ist etwa zehn nach halb acht."],
+        "19:42": ["Es ist circa zehn nach halb acht.", "Es ist etwa zehn nach halb acht."],
+        "19:43": ["Es ist fast dreiviertel acht.", "Es ist gleich dreiviertel acht."],
+        "19:44": ["Es ist fast dreiviertel acht.", "Es ist gleich dreiviertel acht."],
+        "19:45": [
+            "Es ist dreiviertel acht.",
+            "Es ist exakt dreiviertel acht.",
+            "Es ist genau dreiviertel acht.",
+            "Es ist jetzt dreiviertel acht."
+        ],
+        "19:46": ["Es ist circa dreiviertel acht.", "Es ist etwa dreiviertel acht."],
+        "19:47": ["Es ist circa dreiviertel acht.", "Es ist etwa dreiviertel acht."],
+        "19:48": ["Es ist fast zehn vor acht.", "Es ist gleich zehn vor acht."],
+        "19:49": ["Es ist fast zehn vor acht.", "Es ist gleich zehn vor acht."],
+        "19:50": [
+            "Es ist exakt zehn vor acht.",
+            "Es ist genau zehn vor acht.",
+            "Es ist jetzt zehn vor acht.",
+            "Es ist zehn vor acht."
+        ],
+        "19:51": ["Es ist circa zehn vor acht.", "Es ist etwa zehn vor acht."],
+        "19:52": ["Es ist circa zehn vor acht.", "Es ist etwa zehn vor acht."],
+        "19:53": ["Es ist fast fünf vor acht.", "Es ist gleich fünf vor acht."],
+        "19:54": ["Es ist fast fünf vor acht.", "Es ist gleich fünf vor acht."],
+        "19:55": [
+            "Es ist exakt fünf vor acht.",
+            "Es ist fünf vor acht.",
+            "Es ist genau fünf vor acht.",
+            "Es ist jetzt fünf vor acht."
+        ],
+        "19:56": ["Es ist circa fünf vor acht.", "Es ist etwa fünf vor acht."],
+        "19:57": ["Es ist circa fünf vor acht.", "Es ist etwa fünf vor acht."],
+        "19:58": ["Es ist fast acht Uhr.", "Es ist gleich acht Uhr."],
+        "19:59": ["Es ist fast acht Uhr.", "Es ist gleich acht Uhr."],
+        "20:00": [
+            "Es ist acht Uhr.",
+            "Es ist exakt acht Uhr.",
+            "Es ist genau acht Uhr.",
+            "Es ist jetzt acht Uhr."
+        ],
+        "20:01": ["Es ist circa acht Uhr.", "Es ist etwa acht Uhr."],
+        "20:02": ["Es ist circa acht Uhr.", "Es ist etwa acht Uhr."],
+        "20:03": ["Es ist fast fünf nach acht.", "Es ist gleich fünf nach acht."],
+        "20:04": ["Es ist fast fünf nach acht.", "Es ist gleich fünf nach acht."],
+        "20:05": [
+            "Es ist exakt fünf nach acht.",
+            "Es ist fünf nach acht.",
+            "Es ist genau fünf nach acht.",
+            "Es ist jetzt fünf nach acht."
+        ],
+        "20:06": ["Es ist circa fünf nach acht.", "Es ist etwa fünf nach acht."],
+        "20:07": ["Es ist circa fünf nach acht.", "Es ist etwa fünf nach acht."],
+        "20:08": ["Es ist fast zehn nach acht.", "Es ist gleich zehn nach acht."],
+        "20:09": ["Es ist fast zehn nach acht.", "Es ist gleich zehn nach acht."],
+        "20:10": [
+            "Es ist exakt zehn nach acht.",
+            "Es ist genau zehn nach acht.",
+            "Es ist jetzt zehn nach acht.",
+            "Es ist zehn nach acht."
+        ],
+        "20:11": ["Es ist circa zehn nach acht.", "Es ist etwa zehn nach acht."],
+        "20:12": ["Es ist circa zehn nach acht.", "Es ist etwa zehn nach acht."],
+        "20:13": ["Es ist fast viertel neun.", "Es ist gleich viertel neun."],
+        "20:14": ["Es ist fast viertel neun.", "Es ist gleich viertel neun."],
+        "20:15": [
+            "Es ist exakt viertel neun.",
+            "Es ist genau viertel neun.",
+            "Es ist jetzt viertel neun.",
+            "Es ist viertel neun."
+        ],
+        "20:16": ["Es ist circa viertel neun.", "Es ist etwa viertel neun."],
+        "20:17": ["Es ist circa viertel neun.", "Es ist etwa viertel neun."],
+        "20:18": ["Es ist fast zehn vor halb neun.", "Es ist gleich zehn vor halb neun."],
+        "20:19": ["Es ist fast zehn vor halb neun.", "Es ist gleich zehn vor halb neun."],
+        "20:20": [
+            "Es ist exakt zehn vor halb neun.",
+            "Es ist genau zehn vor halb neun.",
+            "Es ist jetzt zehn vor halb neun.",
+            "Es ist zehn vor halb neun."
+        ],
+        "20:21": ["Es ist circa zehn vor halb neun.", "Es ist etwa zehn vor halb neun."],
+        "20:22": ["Es ist circa zehn vor halb neun.", "Es ist etwa zehn vor halb neun."],
+        "20:23": ["Es ist fast fünf vor halb neun.", "Es ist gleich fünf vor halb neun."],
+        "20:24": ["Es ist fast fünf vor halb neun.", "Es ist gleich fünf vor halb neun."],
+        "20:25": [
+            "Es ist exakt fünf vor halb neun.",
+            "Es ist fünf vor halb neun.",
+            "Es ist genau fünf vor halb neun.",
+            "Es ist jetzt fünf vor halb neun."
+        ],
+        "20:26": ["Es ist circa fünf vor halb neun.", "Es ist etwa fünf vor halb neun."],
+        "20:27": ["Es ist circa fünf vor halb neun.", "Es ist etwa fünf vor halb neun."],
+        "20:28": ["Es ist fast halb neun.", "Es ist gleich halb neun."],
+        "20:29": ["Es ist fast halb neun.", "Es ist gleich halb neun."],
+        "20:30": [
+            "Es ist exakt halb neun.",
+            "Es ist genau halb neun.",
+            "Es ist halb neun.",
+            "Es ist jetzt halb neun."
+        ],
+        "20:31": ["Es ist circa halb neun.", "Es ist etwa halb neun."],
+        "20:32": ["Es ist circa halb neun.", "Es ist etwa halb neun."],
+        "20:33": ["Es ist fast fünf nach halb neun.", "Es ist gleich fünf nach halb neun."],
+        "20:34": ["Es ist fast fünf nach halb neun.", "Es ist gleich fünf nach halb neun."],
+        "20:35": [
+            "Es ist exakt fünf nach halb neun.",
+            "Es ist fünf nach halb neun.",
+            "Es ist genau fünf nach halb neun.",
+            "Es ist jetzt fünf nach halb neun."
+        ],
+        "20:36": ["Es ist circa fünf nach halb neun.", "Es ist etwa fünf nach halb neun."],
+        "20:37": ["Es ist circa fünf nach halb neun.", "Es ist etwa fünf nach halb neun."],
+        "20:38": ["Es ist fast zehn nach halb neun.", "Es ist gleich zehn nach halb neun."],
+        "20:39": ["Es ist fast zehn nach halb neun.", "Es ist gleich zehn nach halb neun."],
+        "20:40": [
+            "Es ist exakt zehn nach halb neun.",
+            "Es ist genau zehn nach halb neun.",
+            "Es ist jetzt zehn nach halb neun.",
+            "Es ist zehn nach halb neun."
+        ],
+        "20:41": ["Es ist circa zehn nach halb neun.", "Es ist etwa zehn nach halb neun."],
+        "20:42": ["Es ist circa zehn nach halb neun.", "Es ist etwa zehn nach halb neun."],
+        "20:43": ["Es ist fast dreiviertel neun.", "Es ist gleich dreiviertel neun."],
+        "20:44": ["Es ist fast dreiviertel neun.", "Es ist gleich dreiviertel neun."],
+        "20:45": [
+            "Es ist dreiviertel neun.",
+            "Es ist exakt dreiviertel neun.",
+            "Es ist genau dreiviertel neun.",
+            "Es ist jetzt dreiviertel neun."
+        ],
+        "20:46": ["Es ist circa dreiviertel neun.", "Es ist etwa dreiviertel neun."],
+        "20:47": ["Es ist circa dreiviertel neun.", "Es ist etwa dreiviertel neun."],
+        "20:48": ["Es ist fast zehn vor neun.", "Es ist gleich zehn vor neun."],
+        "20:49": ["Es ist fast zehn vor neun.", "Es ist gleich zehn vor neun."],
+        "20:50": [
+            "Es ist exakt zehn vor neun.",
+            "Es ist genau zehn vor neun.",
+            "Es ist jetzt zehn vor neun.",
+            "Es ist zehn vor neun."
+        ],
+        "20:51": ["Es ist circa zehn vor neun.", "Es ist etwa zehn vor neun."],
+        "20:52": ["Es ist circa zehn vor neun.", "Es ist etwa zehn vor neun."],
+        "20:53": ["Es ist fast fünf vor neun.", "Es ist gleich fünf vor neun."],
+        "20:54": ["Es ist fast fünf vor neun.", "Es ist gleich fünf vor neun."],
+        "20:55": [
+            "Es ist exakt fünf vor neun.",
+            "Es ist fünf vor neun.",
+            "Es ist genau fünf vor neun.",
+            "Es ist jetzt fünf vor neun."
+        ],
+        "20:56": ["Es ist circa fünf vor neun.", "Es ist etwa fünf vor neun."],
+        "20:57": ["Es ist circa fünf vor neun.", "Es ist etwa fünf vor neun."],
+        "20:58": ["Es ist fast neun Uhr.", "Es ist gleich neun Uhr."],
+        "20:59": ["Es ist fast neun Uhr.", "Es ist gleich neun Uhr."],
+        "21:00": [
+            "Es ist exakt neun Uhr.",
+            "Es ist genau neun Uhr.",
+            "Es ist jetzt neun Uhr.",
+            "Es ist neun Uhr."
+        ],
+        "21:01": ["Es ist circa neun Uhr.", "Es ist etwa neun Uhr."],
+        "21:02": ["Es ist circa neun Uhr.", "Es ist etwa neun Uhr."],
+        "21:03": ["Es ist fast fünf nach neun.", "Es ist gleich fünf nach neun."],
+        "21:04": ["Es ist fast fünf nach neun.", "Es ist gleich fünf nach neun."],
+        "21:05": [
+            "Es ist exakt fünf nach neun.",
+            "Es ist fünf nach neun.",
+            "Es ist genau fünf nach neun.",
+            "Es ist jetzt fünf nach neun."
+        ],
+        "21:06": ["Es ist circa fünf nach neun.", "Es ist etwa fünf nach neun."],
+        "21:07": ["Es ist circa fünf nach neun.", "Es ist etwa fünf nach neun."],
+        "21:08": ["Es ist fast zehn nach neun.", "Es ist gleich zehn nach neun."],
+        "21:09": ["Es ist fast zehn nach neun.", "Es ist gleich zehn nach neun."],
+        "21:10": [
+            "Es ist exakt zehn nach neun.",
+            "Es ist genau zehn nach neun.",
+            "Es ist jetzt zehn nach neun.",
+            "Es ist zehn nach neun."
+        ],
+        "21:11": ["Es ist circa zehn nach neun.", "Es ist etwa zehn nach neun."],
+        "21:12": ["Es ist circa zehn nach neun.", "Es ist etwa zehn nach neun."],
+        "21:13": ["Es ist fast viertel zehn.", "Es ist gleich viertel zehn."],
+        "21:14": ["Es ist fast viertel zehn.", "Es ist gleich viertel zehn."],
+        "21:15": [
+            "Es ist exakt viertel zehn.",
+            "Es ist genau viertel zehn.",
+            "Es ist jetzt viertel zehn.",
+            "Es ist viertel zehn."
+        ],
+        "21:16": ["Es ist circa viertel zehn.", "Es ist etwa viertel zehn."],
+        "21:17": ["Es ist circa viertel zehn.", "Es ist etwa viertel zehn."],
+        "21:18": ["Es ist fast zehn vor halb zehn.", "Es ist gleich zehn vor halb zehn."],
+        "21:19": ["Es ist fast zehn vor halb zehn.", "Es ist gleich zehn vor halb zehn."],
+        "21:20": [
+            "Es ist exakt zehn vor halb zehn.",
+            "Es ist genau zehn vor halb zehn.",
+            "Es ist jetzt zehn vor halb zehn.",
+            "Es ist zehn vor halb zehn."
+        ],
+        "21:21": ["Es ist circa zehn vor halb zehn.", "Es ist etwa zehn vor halb zehn."],
+        "21:22": ["Es ist circa zehn vor halb zehn.", "Es ist etwa zehn vor halb zehn."],
+        "21:23": ["Es ist fast fünf vor halb zehn.", "Es ist gleich fünf vor halb zehn."],
+        "21:24": ["Es ist fast fünf vor halb zehn.", "Es ist gleich fünf vor halb zehn."],
+        "21:25": [
+            "Es ist exakt fünf vor halb zehn.",
+            "Es ist fünf vor halb zehn.",
+            "Es ist genau fünf vor halb zehn.",
+            "Es ist jetzt fünf vor halb zehn."
+        ],
+        "21:26": ["Es ist circa fünf vor halb zehn.", "Es ist etwa fünf vor halb zehn."],
+        "21:27": ["Es ist circa fünf vor halb zehn.", "Es ist etwa fünf vor halb zehn."],
+        "21:28": ["Es ist fast halb zehn.", "Es ist gleich halb zehn."],
+        "21:29": ["Es ist fast halb zehn.", "Es ist gleich halb zehn."],
+        "21:30": [
+            "Es ist exakt halb zehn.",
+            "Es ist genau halb zehn.",
+            "Es ist halb zehn.",
+            "Es ist jetzt halb zehn."
+        ],
+        "21:31": ["Es ist circa halb zehn.", "Es ist etwa halb zehn."],
+        "21:32": ["Es ist circa halb zehn.", "Es ist etwa halb zehn."],
+        "21:33": ["Es ist fast fünf nach halb zehn.", "Es ist gleich fünf nach halb zehn."],
+        "21:34": ["Es ist fast fünf nach halb zehn.", "Es ist gleich fünf nach halb zehn."],
+        "21:35": [
+            "Es ist exakt fünf nach halb zehn.",
+            "Es ist fünf nach halb zehn.",
+            "Es ist genau fünf nach halb zehn.",
+            "Es ist jetzt fünf nach halb zehn."
+        ],
+        "21:36": ["Es ist circa fünf nach halb zehn.", "Es ist etwa fünf nach halb zehn."],
+        "21:37": ["Es ist circa fünf nach halb zehn.", "Es ist etwa fünf nach halb zehn."],
+        "21:38": ["Es ist fast zehn nach halb zehn.", "Es ist gleich zehn nach halb zehn."],
+        "21:39": ["Es ist fast zehn nach halb zehn.", "Es ist gleich zehn nach halb zehn."],
+        "21:40": [
+            "Es ist exakt zehn nach halb zehn.",
+            "Es ist genau zehn nach halb zehn.",
+            "Es ist jetzt zehn nach halb zehn.",
+            "Es ist zehn nach halb zehn."
+        ],
+        "21:41": ["Es ist circa zehn nach halb zehn.", "Es ist etwa zehn nach halb zehn."],
+        "21:42": ["Es ist circa zehn nach halb zehn.", "Es ist etwa zehn nach halb zehn."],
+        "21:43": ["Es ist fast dreiviertel zehn.", "Es ist gleich dreiviertel zehn."],
+        "21:44": ["Es ist fast dreiviertel zehn.", "Es ist gleich dreiviertel zehn."],
+        "21:45": [
+            "Es ist dreiviertel zehn.",
+            "Es ist exakt dreiviertel zehn.",
+            "Es ist genau dreiviertel zehn.",
+            "Es ist jetzt dreiviertel zehn."
+        ],
+        "21:46": ["Es ist circa dreiviertel zehn.", "Es ist etwa dreiviertel zehn."],
+        "21:47": ["Es ist circa dreiviertel zehn.", "Es ist etwa dreiviertel zehn."],
+        "21:48": ["Es ist fast zehn vor zehn.", "Es ist gleich zehn vor zehn."],
+        "21:49": ["Es ist fast zehn vor zehn.", "Es ist gleich zehn vor zehn."],
+        "21:50": [
+            "Es ist exakt zehn vor zehn.",
+            "Es ist genau zehn vor zehn.",
+            "Es ist jetzt zehn vor zehn.",
+            "Es ist zehn vor zehn."
+        ],
+        "21:51": ["Es ist circa zehn vor zehn.", "Es ist etwa zehn vor zehn."],
+        "21:52": ["Es ist circa zehn vor zehn.", "Es ist etwa zehn vor zehn."],
+        "21:53": ["Es ist fast fünf vor zehn.", "Es ist gleich fünf vor zehn."],
+        "21:54": ["Es ist fast fünf vor zehn.", "Es ist gleich fünf vor zehn."],
+        "21:55": [
+            "Es ist exakt fünf vor zehn.",
+            "Es ist fünf vor zehn.",
+            "Es ist genau fünf vor zehn.",
+            "Es ist jetzt fünf vor zehn."
+        ],
+        "21:56": ["Es ist circa fünf vor zehn.", "Es ist etwa fünf vor zehn."],
+        "21:57": ["Es ist circa fünf vor zehn.", "Es ist etwa fünf vor zehn."],
+        "21:58": ["Es ist fast zehn Uhr.", "Es ist gleich zehn Uhr."],
+        "21:59": ["Es ist fast zehn Uhr.", "Es ist gleich zehn Uhr."],
+        "22:00": [
+            "Es ist exakt zehn Uhr.",
+            "Es ist genau zehn Uhr.",
+            "Es ist jetzt zehn Uhr.",
+            "Es ist zehn Uhr."
+        ],
+        "22:01": ["Es ist circa zehn Uhr.", "Es ist etwa zehn Uhr."],
+        "22:02": ["Es ist circa zehn Uhr.", "Es ist etwa zehn Uhr."],
+        "22:03": ["Es ist fast fünf nach zehn.", "Es ist gleich fünf nach zehn."],
+        "22:04": ["Es ist fast fünf nach zehn.", "Es ist gleich fünf nach zehn."],
+        "22:05": [
+            "Es ist exakt fünf nach zehn.",
+            "Es ist fünf nach zehn.",
+            "Es ist genau fünf nach zehn.",
+            "Es ist jetzt fünf nach zehn."
+        ],
+        "22:06": ["Es ist circa fünf nach zehn.", "Es ist etwa fünf nach zehn."],
+        "22:07": ["Es ist circa fünf nach zehn.", "Es ist etwa fünf nach zehn."],
+        "22:08": ["Es ist fast zehn nach zehn.", "Es ist gleich zehn nach zehn."],
+        "22:09": ["Es ist fast zehn nach zehn.", "Es ist gleich zehn nach zehn."],
+        "22:10": [
+            "Es ist exakt zehn nach zehn.",
+            "Es ist genau zehn nach zehn.",
+            "Es ist jetzt zehn nach zehn.",
+            "Es ist zehn nach zehn."
+        ],
+        "22:11": ["Es ist circa zehn nach zehn.", "Es ist etwa zehn nach zehn."],
+        "22:12": ["Es ist circa zehn nach zehn.", "Es ist etwa zehn nach zehn."],
+        "22:13": ["Es ist fast viertel elf.", "Es ist gleich viertel elf."],
+        "22:14": ["Es ist fast viertel elf.", "Es ist gleich viertel elf."],
+        "22:15": [
+            "Es ist exakt viertel elf.",
+            "Es ist genau viertel elf.",
+            "Es ist jetzt viertel elf.",
+            "Es ist viertel elf."
+        ],
+        "22:16": ["Es ist circa viertel elf.", "Es ist etwa viertel elf."],
+        "22:17": ["Es ist circa viertel elf.", "Es ist etwa viertel elf."],
+        "22:18": ["Es ist fast zehn vor halb elf.", "Es ist gleich zehn vor halb elf."],
+        "22:19": ["Es ist fast zehn vor halb elf.", "Es ist gleich zehn vor halb elf."],
+        "22:20": [
+            "Es ist exakt zehn vor halb elf.",
+            "Es ist genau zehn vor halb elf.",
+            "Es ist jetzt zehn vor halb elf.",
+            "Es ist zehn vor halb elf."
+        ],
+        "22:21": ["Es ist circa zehn vor halb elf.", "Es ist etwa zehn vor halb elf."],
+        "22:22": ["Es ist circa zehn vor halb elf.", "Es ist etwa zehn vor halb elf."],
+        "22:23": ["Es ist fast fünf vor halb elf.", "Es ist gleich fünf vor halb elf."],
+        "22:24": ["Es ist fast fünf vor halb elf.", "Es ist gleich fünf vor halb elf."],
+        "22:25": [
+            "Es ist exakt fünf vor halb elf.",
+            "Es ist fünf vor halb elf.",
+            "Es ist genau fünf vor halb elf.",
+            "Es ist jetzt fünf vor halb elf."
+        ],
+        "22:26": ["Es ist circa fünf vor halb elf.", "Es ist etwa fünf vor halb elf."],
+        "22:27": ["Es ist circa fünf vor halb elf.", "Es ist etwa fünf vor halb elf."],
+        "22:28": ["Es ist fast halb elf.", "Es ist gleich halb elf."],
+        "22:29": ["Es ist fast halb elf.", "Es ist gleich halb elf."],
+        "22:30": [
+            "Es ist exakt halb elf.",
+            "Es ist genau halb elf.",
+            "Es ist halb elf.",
+            "Es ist jetzt halb elf."
+        ],
+        "22:31": ["Es ist circa halb elf.", "Es ist etwa halb elf."],
+        "22:32": ["Es ist circa halb elf.", "Es ist etwa halb elf."],
+        "22:33": ["Es ist fast fünf nach halb elf.", "Es ist gleich fünf nach halb elf."],
+        "22:34": ["Es ist fast fünf nach halb elf.", "Es ist gleich fünf nach halb elf."],
+        "22:35": [
+            "Es ist exakt fünf nach halb elf.",
+            "Es ist fünf nach halb elf.",
+            "Es ist genau fünf nach halb elf.",
+            "Es ist jetzt fünf nach halb elf."
+        ],
+        "22:36": ["Es ist circa fünf nach halb elf.", "Es ist etwa fünf nach halb elf."],
+        "22:37": ["Es ist circa fünf nach halb elf.", "Es ist etwa fünf nach halb elf."],
+        "22:38": ["Es ist fast zehn nach halb elf.", "Es ist gleich zehn nach halb elf."],
+        "22:39": ["Es ist fast zehn nach halb elf.", "Es ist gleich zehn nach halb elf."],
+        "22:40": [
+            "Es ist exakt zehn nach halb elf.",
+            "Es ist genau zehn nach halb elf.",
+            "Es ist jetzt zehn nach halb elf.",
+            "Es ist zehn nach halb elf."
+        ],
+        "22:41": ["Es ist circa zehn nach halb elf.", "Es ist etwa zehn nach halb elf."],
+        "22:42": ["Es ist circa zehn nach halb elf.", "Es ist etwa zehn nach halb elf."],
+        "22:43": ["Es ist fast dreiviertel elf.", "Es ist gleich dreiviertel elf."],
+        "22:44": ["Es ist fast dreiviertel elf.", "Es ist gleich dreiviertel elf."],
+        "22:45": [
+            "Es ist dreiviertel elf.",
+            "Es ist exakt dreiviertel elf.",
+            "Es ist genau dreiviertel elf.",
+            "Es ist jetzt dreiviertel elf."
+        ],
+        "22:46": ["Es ist circa dreiviertel elf.", "Es ist etwa dreiviertel elf."],
+        "22:47": ["Es ist circa dreiviertel elf.", "Es ist etwa dreiviertel elf."],
+        "22:48": ["Es ist fast zehn vor elf.", "Es ist gleich zehn vor elf."],
+        "22:49": ["Es ist fast zehn vor elf.", "Es ist gleich zehn vor elf."],
+        "22:50": [
+            "Es ist exakt zehn vor elf.",
+            "Es ist genau zehn vor elf.",
+            "Es ist jetzt zehn vor elf.",
+            "Es ist zehn vor elf."
+        ],
+        "22:51": ["Es ist circa zehn vor elf.", "Es ist etwa zehn vor elf."],
+        "22:52": ["Es ist circa zehn vor elf.", "Es ist etwa zehn vor elf."],
+        "22:53": ["Es ist fast fünf vor elf.", "Es ist gleich fünf vor elf."],
+        "22:54": ["Es ist fast fünf vor elf.", "Es ist gleich fünf vor elf."],
+        "22:55": [
+            "Es ist exakt fünf vor elf.",
+            "Es ist fünf vor elf.",
+            "Es ist genau fünf vor elf.",
+            "Es ist jetzt fünf vor elf."
+        ],
+        "22:56": ["Es ist circa fünf vor elf.", "Es ist etwa fünf vor elf."],
+        "22:57": ["Es ist circa fünf vor elf.", "Es ist etwa fünf vor elf."],
+        "22:58": ["Es ist fast elf Uhr.", "Es ist gleich elf Uhr."],
+        "22:59": ["Es ist fast elf Uhr.", "Es ist gleich elf Uhr."],
+        "23:00": [
+            "Es ist elf Uhr.",
+            "Es ist exakt elf Uhr.",
+            "Es ist genau elf Uhr.",
+            "Es ist jetzt elf Uhr."
+        ],
+        "23:01": ["Es ist circa elf Uhr.", "Es ist etwa elf Uhr."],
+        "23:02": ["Es ist circa elf Uhr.", "Es ist etwa elf Uhr."],
+        "23:03": ["Es ist fast fünf nach elf.", "Es ist gleich fünf nach elf."],
+        "23:04": ["Es ist fast fünf nach elf.", "Es ist gleich fünf nach elf."],
+        "23:05": [
+            "Es ist exakt fünf nach elf.",
+            "Es ist fünf nach elf.",
+            "Es ist genau fünf nach elf.",
+            "Es ist jetzt fünf nach elf."
+        ],
+        "23:06": ["Es ist circa fünf nach elf.", "Es ist etwa fünf nach elf."],
+        "23:07": ["Es ist circa fünf nach elf.", "Es ist etwa fünf nach elf."],
+        "23:08": ["Es ist fast zehn nach elf.", "Es ist gleich zehn nach elf."],
+        "23:09": ["Es ist fast zehn nach elf.", "Es ist gleich zehn nach elf."],
+        "23:10": [
+            "Es ist exakt zehn nach elf.",
+            "Es ist genau zehn nach elf.",
+            "Es ist jetzt zehn nach elf.",
+            "Es ist zehn nach elf."
+        ],
+        "23:11": ["Es ist circa zehn nach elf.", "Es ist etwa zehn nach elf."],
+        "23:12": ["Es ist circa zehn nach elf.", "Es ist etwa zehn nach elf."],
+        "23:13": ["Es ist fast viertel zwölf.", "Es ist gleich viertel zwölf."],
+        "23:14": ["Es ist fast viertel zwölf.", "Es ist gleich viertel zwölf."],
+        "23:15": [
+            "Es ist exakt viertel zwölf.",
+            "Es ist genau viertel zwölf.",
+            "Es ist jetzt viertel zwölf.",
+            "Es ist viertel zwölf."
+        ],
+        "23:16": ["Es ist circa viertel zwölf.", "Es ist etwa viertel zwölf."],
+        "23:17": ["Es ist circa viertel zwölf.", "Es ist etwa viertel zwölf."],
+        "23:18": ["Es ist fast zehn vor halb zwölf.", "Es ist gleich zehn vor halb zwölf."],
+        "23:19": ["Es ist fast zehn vor halb zwölf.", "Es ist gleich zehn vor halb zwölf."],
+        "23:20": [
+            "Es ist exakt zehn vor halb zwölf.",
+            "Es ist genau zehn vor halb zwölf.",
+            "Es ist jetzt zehn vor halb zwölf.",
+            "Es ist zehn vor halb zwölf."
+        ],
+        "23:21": ["Es ist circa zehn vor halb zwölf.", "Es ist etwa zehn vor halb zwölf."],
+        "23:22": ["Es ist circa zehn vor halb zwölf.", "Es ist etwa zehn vor halb zwölf."],
+        "23:23": ["Es ist fast fünf vor halb zwölf.", "Es ist gleich fünf vor halb zwölf."],
+        "23:24": ["Es ist fast fünf vor halb zwölf.", "Es ist gleich fünf vor halb zwölf."],
+        "23:25": [
+            "Es ist exakt fünf vor halb zwölf.",
+            "Es ist fünf vor halb zwölf.",
+            "Es ist genau fünf vor halb zwölf.",
+            "Es ist jetzt fünf vor halb zwölf."
+        ],
+        "23:26": ["Es ist circa fünf vor halb zwölf.", "Es ist etwa fünf vor halb zwölf."],
+        "23:27": ["Es ist circa fünf vor halb zwölf.", "Es ist etwa fünf vor halb zwölf."],
+        "23:28": ["Es ist fast halb zwölf.", "Es ist gleich halb zwölf."],
+        "23:29": ["Es ist fast halb zwölf.", "Es ist gleich halb zwölf."],
+        "23:30": [
+            "Es ist exakt halb zwölf.",
+            "Es ist genau halb zwölf.",
+            "Es ist halb zwölf.",
+            "Es ist jetzt halb zwölf."
+        ],
+        "23:31": ["Es ist circa halb zwölf.", "Es ist etwa halb zwölf."],
+        "23:32": ["Es ist circa halb zwölf.", "Es ist etwa halb zwölf."],
+        "23:33": ["Es ist fast fünf nach halb zwölf.", "Es ist gleich fünf nach halb zwölf."],
+        "23:34": ["Es ist fast fünf nach halb zwölf.", "Es ist gleich fünf nach halb zwölf."],
+        "23:35": [
+            "Es ist exakt fünf nach halb zwölf.",
+            "Es ist fünf nach halb zwölf.",
+            "Es ist genau fünf nach halb zwölf.",
+            "Es ist jetzt fünf nach halb zwölf."
+        ],
+        "23:36": ["Es ist circa fünf nach halb zwölf.", "Es ist etwa fünf nach halb zwölf."],
+        "23:37": ["Es ist circa fünf nach halb zwölf.", "Es ist etwa fünf nach halb zwölf."],
+        "23:38": ["Es ist fast zehn nach halb zwölf.", "Es ist gleich zehn nach halb zwölf."],
+        "23:39": ["Es ist fast zehn nach halb zwölf.", "Es ist gleich zehn nach halb zwölf."],
+        "23:40": [
+            "Es ist exakt zehn nach halb zwölf.",
+            "Es ist genau zehn nach halb zwölf.",
+            "Es ist jetzt zehn nach halb zwölf.",
+            "Es ist zehn nach halb zwölf."
+        ],
+        "23:41": ["Es ist circa zehn nach halb zwölf.", "Es ist etwa zehn nach halb zwölf."],
+        "23:42": ["Es ist circa zehn nach halb zwölf.", "Es ist etwa zehn nach halb zwölf."],
+        "23:43": ["Es ist fast dreiviertel zwölf.", "Es ist gleich dreiviertel zwölf."],
+        "23:44": ["Es ist fast dreiviertel zwölf.", "Es ist gleich dreiviertel zwölf."],
+        "23:45": [
+            "Es ist dreiviertel zwölf.",
+            "Es ist exakt dreiviertel zwölf.",
+            "Es ist genau dreiviertel zwölf.",
+            "Es ist jetzt dreiviertel zwölf."
+        ],
+        "23:46": ["Es ist circa dreiviertel zwölf.", "Es ist etwa dreiviertel zwölf."],
+        "23:47": ["Es ist circa dreiviertel zwölf.", "Es ist etwa dreiviertel zwölf."],
+        "23:48": ["Es ist fast zehn vor zwölf.", "Es ist gleich zehn vor zwölf."],
+        "23:49": ["Es ist fast zehn vor zwölf.", "Es ist gleich zehn vor zwölf."],
+        "23:50": [
+            "Es ist exakt zehn vor zwölf.",
+            "Es ist genau zehn vor zwölf.",
+            "Es ist jetzt zehn vor zwölf.",
+            "Es ist zehn vor zwölf."
+        ],
+        "23:51": ["Es ist circa zehn vor zwölf.", "Es ist etwa zehn vor zwölf."],
+        "23:52": ["Es ist circa zehn vor zwölf.", "Es ist etwa zehn vor zwölf."],
+        "23:53": ["Es ist fast fünf vor zwölf.", "Es ist gleich fünf vor zwölf."],
+        "23:54": ["Es ist fast fünf vor zwölf.", "Es ist gleich fünf vor zwölf."],
+        "23:55": [
+            "Es ist exakt fünf vor zwölf.",
+            "Es ist fünf vor zwölf.",
+            "Es ist genau fünf vor zwölf.",
+            "Es ist jetzt fünf vor zwölf."
+        ],
+        "23:56": ["Es ist circa fünf vor zwölf.", "Es ist etwa fünf vor zwölf."],
+        "23:57": ["Es ist circa fünf vor zwölf.", "Es ist etwa fünf vor zwölf."],
+        "23:58": ["Es ist gleich Mitternacht."],
+        "23:59": ["Es ist gleich Mitternacht."]
+    }
+}

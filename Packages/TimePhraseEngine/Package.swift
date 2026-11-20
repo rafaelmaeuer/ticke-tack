@@ -12,7 +12,8 @@ let package = Package(
         .target(name: "TimePhraseEngine"),
         .testTarget(
             name: "TimePhraseEngineTests",
-            dependencies: ["TimePhraseEngine"]
+            dependencies: ["TimePhraseEngine"],
+            resources: [.copy("Fixtures")]
         ),
     ],
     swiftLanguageModes: [.v6]

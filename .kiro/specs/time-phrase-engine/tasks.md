@@ -9,7 +9,7 @@
     - Done when the engine test command runs green locally, strict swift-format lint reports no findings for the package, and the CI workflow contains the engine test step
     - _Requirements: 7.3_
 
-- [ ] 1.2 Capture the original's phrases as golden fixtures
+- [x] 1.2 Capture the original's phrases as golden fixtures
     - Write the dev-time capture script that evaluates one original variant file under the JavaScriptCore helper (full path from the design, it is not on the shell path) with stubbed document, timer, date and random source, as specified in the design
     - Enumerate the random draws on the grid from the design so every softening-word outcome is recorded; collapse whitespace and strip markup from each captured phrase
     - Requires the gitignored original app folder locally; it is read only by this script, and only the files `main_de1.js` to `main_de7.js` (never the `_V1` copies) are used
@@ -148,3 +148,4 @@
 ## Implementation Notes
 
 - 1.1: placeholder `EnginePackage` (EnginePackage.swift + PackageSmokeTests.swift) exists only for the smoke test; remove both once the real public API lands (5.2).
+- 1.2: fixtures are bundled with `.copy("Fixtures")` → load via `Bundle.module.url(forResource: id, withExtension: "json", subdirectory: "Fixtures")`; JSON is Prettier-formatted (pre-commit runs Prettier on JSON).

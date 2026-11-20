@@ -1,0 +1,4465 @@
+{
+    "variant": "de4",
+    "phrases": {
+        "00:00": ["Hippie gschpängschtli zyt."],
+        "00:01": ["S'isch Mitternacht gsi."],
+        "00:02": ["S'isch Mitternacht gsi."],
+        "00:03": [
+            "S'isch churz vor füüf ab zwölfi.",
+            "S'isch fascht füüf ab zwölfi.",
+            "S'isch grad füüf ab zwölfi."
+        ],
+        "00:04": [
+            "S'isch churz vor füüf ab zwölfi.",
+            "S'isch fascht füüf ab zwölfi.",
+            "S'isch grad füüf ab zwölfi."
+        ],
+        "00:05": [
+            "S'isch Punkt füüf ab zwölfi.",
+            "S'isch füüf ab zwölfi.",
+            "S'isch genau füüf ab zwölfi."
+        ],
+        "00:06": ["S'isch churz nach füüf ab zwölfi."],
+        "00:07": ["S'isch churz nach füüf ab zwölfi."],
+        "00:08": [
+            "S'isch churz vor zää ab zwölfi.",
+            "S'isch fascht zää ab zwölfi.",
+            "S'isch grad zää ab zwölfi."
+        ],
+        "00:09": [
+            "S'isch churz vor zää ab zwölfi.",
+            "S'isch fascht zää ab zwölfi.",
+            "S'isch grad zää ab zwölfi."
+        ],
+        "00:10": [
+            "S'isch Punkt zää ab zwölfi.",
+            "S'isch genau zää ab zwölfi.",
+            "S'isch zää ab zwölfi."
+        ],
+        "00:11": ["S'isch churz nach zää ab zwölfi."],
+        "00:12": ["S'isch churz nach zää ab zwölfi."],
+        "00:13": [
+            "S'isch churz vor viertel ab zwölfi.",
+            "S'isch fascht viertel ab zwölfi.",
+            "S'isch grad viertel ab zwölfi."
+        ],
+        "00:14": [
+            "S'isch churz vor viertel ab zwölfi.",
+            "S'isch fascht viertel ab zwölfi.",
+            "S'isch grad viertel ab zwölfi."
+        ],
+        "00:15": [
+            "S'isch Punkt viertel ab zwölfi.",
+            "S'isch genau viertel ab zwölfi.",
+            "S'isch viertel ab zwölfi."
+        ],
+        "00:16": ["S'isch churz nach viertel ab zwölfi."],
+        "00:17": ["S'isch churz nach viertel ab zwölfi."],
+        "00:18": [
+            "S'isch churz vor zwänzg ab zwölfi.",
+            "S'isch fascht zwänzg ab zwölfi.",
+            "S'isch grad zwänzg ab zwölfi."
+        ],
+        "00:19": [
+            "S'isch churz vor zwänzg ab zwölfi.",
+            "S'isch fascht zwänzg ab zwölfi.",
+            "S'isch grad zwänzg ab zwölfi."
+        ],
+        "00:20": [
+            "S'isch Punkt zwänzg ab zwölfi.",
+            "S'isch genau zwänzg ab zwölfi.",
+            "S'isch zwänzg ab zwölfi."
+        ],
+        "00:21": ["S'isch churz nach zwänzg ab zwölfi."],
+        "00:22": ["S'isch churz nach zwänzg ab zwölfi."],
+        "00:23": [
+            "S'isch churz vor füüf for halbi eis.",
+            "S'isch fascht füüf for halbi eis.",
+            "S'isch grad füüf for halbi eis."
+        ],
+        "00:24": [
+            "S'isch churz vor füüf for halbi eis.",
+            "S'isch fascht füüf for halbi eis.",
+            "S'isch grad füüf for halbi eis."
+        ],
+        "00:25": [
+            "S'isch Punkt füüf for halbi eis.",
+            "S'isch füüf for halbi eis.",
+            "S'isch genau füüf for halbi eis."
+        ],
+        "00:26": ["S'isch churz nach füüf for halbi eis."],
+        "00:27": ["S'isch churz nach füüf for halbi eis."],
+        "00:28": [
+            "S'isch churz vor halbi eis.",
+            "S'isch fascht halbi eis.",
+            "S'isch grad halbi eis."
+        ],
+        "00:29": [
+            "S'isch churz vor halbi eis.",
+            "S'isch fascht halbi eis.",
+            "S'isch grad halbi eis."
+        ],
+        "00:30": ["S'isch Punkt halbi eis.", "S'isch genau halbi eis.", "S'isch halbi eis."],
+        "00:31": ["S'isch churz nach halbi eis."],
+        "00:32": ["S'isch churz nach halbi eis."],
+        "00:33": [
+            "S'isch churz vor füüf ab halbi eis.",
+            "S'isch fascht füüf ab halbi eis.",
+            "S'isch grad füüf ab halbi eis."
+        ],
+        "00:34": [
+            "S'isch churz vor füüf ab halbi eis.",
+            "S'isch fascht füüf ab halbi eis.",
+            "S'isch grad füüf ab halbi eis."
+        ],
+        "00:35": [
+            "S'isch Punkt füüf ab halbi eis.",
+            "S'isch füüf ab halbi eis.",
+            "S'isch genau füüf ab halbi eis."
+        ],
+        "00:36": ["S'isch churz nach füüf ab halbi eis."],
+        "00:37": ["S'isch churz nach füüf ab halbi eis."],
+        "00:38": [
+            "S'isch churz vor zwänzg vor eis.",
+            "S'isch fascht zwänzg vor eis.",
+            "S'isch grad zwänzg vor eis."
+        ],
+        "00:39": [
+            "S'isch churz vor zwänzg vor eis.",
+            "S'isch fascht zwänzg vor eis.",
+            "S'isch grad zwänzg vor eis."
+        ],
+        "00:40": [
+            "S'isch Punkt zwänzg vor eis.",
+            "S'isch genau zwänzg vor eis.",
+            "S'isch zwänzg vor eis."
+        ],
+        "00:41": ["S'isch churz nach zwänzg vor eis."],
+        "00:42": ["S'isch churz nach zwänzg vor eis."],
+        "00:43": [
+            "S'isch churz vor viertel vor eis.",
+            "S'isch fascht viertel vor eis.",
+            "S'isch grad viertel vor eis."
+        ],
+        "00:44": [
+            "S'isch churz vor viertel vor eis.",
+            "S'isch fascht viertel vor eis.",
+            "S'isch grad viertel vor eis."
+        ],
+        "00:45": [
+            "S'isch Punkt viertel vor eis.",
+            "S'isch genau viertel vor eis.",
+            "S'isch viertel vor eis."
+        ],
+        "00:46": ["S'isch churz nach viertel vor eis."],
+        "00:47": ["S'isch churz nach viertel vor eis."],
+        "00:48": [
+            "S'isch churz vor zää vor eis.",
+            "S'isch fascht zää vor eis.",
+            "S'isch grad zää vor eis."
+        ],
+        "00:49": [
+            "S'isch churz vor zää vor eis.",
+            "S'isch fascht zää vor eis.",
+            "S'isch grad zää vor eis."
+        ],
+        "00:50": ["S'isch Punkt zää vor eis.", "S'isch genau zää vor eis.", "S'isch zää vor eis."],
+        "00:51": ["S'isch churz nach zää vor eis."],
+        "00:52": ["S'isch churz nach zää vor eis."],
+        "00:53": [
+            "S'isch churz vor füüf vor eis.",
+            "S'isch fascht füüf vor eis.",
+            "S'isch grad füüf vor eis."
+        ],
+        "00:54": [
+            "S'isch churz vor füüf vor eis.",
+            "S'isch fascht füüf vor eis.",
+            "S'isch grad füüf vor eis."
+        ],
+        "00:55": [
+            "S'isch Punkt füüf vor eis.",
+            "S'isch füüf vor eis.",
+            "S'isch genau füüf vor eis."
+        ],
+        "00:56": ["S'isch churz nach füüf vor eis."],
+        "00:57": ["S'isch churz nach füüf vor eis."],
+        "00:58": ["S'isch churz vor eis.", "S'isch fascht eis.", "S'isch grad eis."],
+        "00:59": ["S'isch churz vor eis.", "S'isch fascht eis.", "S'isch grad eis."],
+        "01:00": ["S'isch Punkt eis.", "S'isch eis.", "S'isch genau eis."],
+        "01:01": ["S'isch churz nach eis."],
+        "01:02": ["S'isch churz nach eis."],
+        "01:03": [
+            "S'isch churz vor füüf ab eis.",
+            "S'isch fascht füüf ab eis.",
+            "S'isch grad füüf ab eis."
+        ],
+        "01:04": [
+            "S'isch churz vor füüf ab eis.",
+            "S'isch fascht füüf ab eis.",
+            "S'isch grad füüf ab eis."
+        ],
+        "01:05": ["S'isch Punkt füüf ab eis.", "S'isch füüf ab eis.", "S'isch genau füüf ab eis."],
+        "01:06": ["S'isch churz nach füüf ab eis."],
+        "01:07": ["S'isch churz nach füüf ab eis."],
+        "01:08": [
+            "S'isch churz vor zää ab eis.",
+            "S'isch fascht zää ab eis.",
+            "S'isch grad zää ab eis."
+        ],
+        "01:09": [
+            "S'isch churz vor zää ab eis.",
+            "S'isch fascht zää ab eis.",
+            "S'isch grad zää ab eis."
+        ],
+        "01:10": ["S'isch Punkt zää ab eis.", "S'isch genau zää ab eis.", "S'isch zää ab eis."],
+        "01:11": ["S'isch churz nach zää ab eis."],
+        "01:12": ["S'isch churz nach zää ab eis."],
+        "01:13": [
+            "S'isch churz vor viertel ab eis.",
+            "S'isch fascht viertel ab eis.",
+            "S'isch grad viertel ab eis."
+        ],
+        "01:14": [
+            "S'isch churz vor viertel ab eis.",
+            "S'isch fascht viertel ab eis.",
+            "S'isch grad viertel ab eis."
+        ],
+        "01:15": [
+            "S'isch Punkt viertel ab eis.",
+            "S'isch genau viertel ab eis.",
+            "S'isch viertel ab eis."
+        ],
+        "01:16": ["S'isch churz nach viertel ab eis."],
+        "01:17": ["S'isch churz nach viertel ab eis."],
+        "01:18": [
+            "S'isch churz vor zwänzg ab eis.",
+            "S'isch fascht zwänzg ab eis.",
+            "S'isch grad zwänzg ab eis."
+        ],
+        "01:19": [
+            "S'isch churz vor zwänzg ab eis.",
+            "S'isch fascht zwänzg ab eis.",
+            "S'isch grad zwänzg ab eis."
+        ],
+        "01:20": [
+            "S'isch Punkt zwänzg ab eis.",
+            "S'isch genau zwänzg ab eis.",
+            "S'isch zwänzg ab eis."
+        ],
+        "01:21": ["S'isch churz nach zwänzg ab eis."],
+        "01:22": ["S'isch churz nach zwänzg ab eis."],
+        "01:23": [
+            "S'isch churz vor füüf for halbi zwei.",
+            "S'isch fascht füüf for halbi zwei.",
+            "S'isch grad füüf for halbi zwei."
+        ],
+        "01:24": [
+            "S'isch churz vor füüf for halbi zwei.",
+            "S'isch fascht füüf for halbi zwei.",
+            "S'isch grad füüf for halbi zwei."
+        ],
+        "01:25": [
+            "S'isch Punkt füüf for halbi zwei.",
+            "S'isch füüf for halbi zwei.",
+            "S'isch genau füüf for halbi zwei."
+        ],
+        "01:26": ["S'isch churz nach füüf for halbi zwei."],
+        "01:27": ["S'isch churz nach füüf for halbi zwei."],
+        "01:28": [
+            "S'isch churz vor halbi zwei.",
+            "S'isch fascht halbi zwei.",
+            "S'isch grad halbi zwei."
+        ],
+        "01:29": [
+            "S'isch churz vor halbi zwei.",
+            "S'isch fascht halbi zwei.",
+            "S'isch grad halbi zwei."
+        ],
+        "01:30": ["S'isch Punkt halbi zwei.", "S'isch genau halbi zwei.", "S'isch halbi zwei."],
+        "01:31": ["S'isch churz nach halbi zwei."],
+        "01:32": ["S'isch churz nach halbi zwei."],
+        "01:33": [
+            "S'isch churz vor füüf ab halbi zwei.",
+            "S'isch fascht füüf ab halbi zwei.",
+            "S'isch grad füüf ab halbi zwei."
+        ],
+        "01:34": [
+            "S'isch churz vor füüf ab halbi zwei.",
+            "S'isch fascht füüf ab halbi zwei.",
+            "S'isch grad füüf ab halbi zwei."
+        ],
+        "01:35": [
+            "S'isch Punkt füüf ab halbi zwei.",
+            "S'isch füüf ab halbi zwei.",
+            "S'isch genau füüf ab halbi zwei."
+        ],
+        "01:36": ["S'isch churz nach füüf ab halbi zwei."],
+        "01:37": ["S'isch churz nach füüf ab halbi zwei."],
+        "01:38": [
+            "S'isch churz vor zwänzg vor zwei.",
+            "S'isch fascht zwänzg vor zwei.",
+            "S'isch grad zwänzg vor zwei."
+        ],
+        "01:39": [
+            "S'isch churz vor zwänzg vor zwei.",
+            "S'isch fascht zwänzg vor zwei.",
+            "S'isch grad zwänzg vor zwei."
+        ],
+        "01:40": [
+            "S'isch Punkt zwänzg vor zwei.",
+            "S'isch genau zwänzg vor zwei.",
+            "S'isch zwänzg vor zwei."
+        ],
+        "01:41": ["S'isch churz nach zwänzg vor zwei."],
+        "01:42": ["S'isch churz nach zwänzg vor zwei."],
+        "01:43": [
+            "S'isch churz vor viertel vor zwei.",
+            "S'isch fascht viertel vor zwei.",
+            "S'isch grad viertel vor zwei."
+        ],
+        "01:44": [
+            "S'isch churz vor viertel vor zwei.",
+            "S'isch fascht viertel vor zwei.",
+            "S'isch grad viertel vor zwei."
+        ],
+        "01:45": [
+            "S'isch Punkt viertel vor zwei.",
+            "S'isch genau viertel vor zwei.",
+            "S'isch viertel vor zwei."
+        ],
+        "01:46": ["S'isch churz nach viertel vor zwei."],
+        "01:47": ["S'isch churz nach viertel vor zwei."],
+        "01:48": [
+            "S'isch churz vor zää vor zwei.",
+            "S'isch fascht zää vor zwei.",
+            "S'isch grad zää vor zwei."
+        ],
+        "01:49": [
+            "S'isch churz vor zää vor zwei.",
+            "S'isch fascht zää vor zwei.",
+            "S'isch grad zää vor zwei."
+        ],
+        "01:50": [
+            "S'isch Punkt zää vor zwei.",
+            "S'isch genau zää vor zwei.",
+            "S'isch zää vor zwei."
+        ],
+        "01:51": ["S'isch churz nach zää vor zwei."],
+        "01:52": ["S'isch churz nach zää vor zwei."],
+        "01:53": [
+            "S'isch churz vor füüf vor zwei.",
+            "S'isch fascht füüf vor zwei.",
+            "S'isch grad füüf vor zwei."
+        ],
+        "01:54": [
+            "S'isch churz vor füüf vor zwei.",
+            "S'isch fascht füüf vor zwei.",
+            "S'isch grad füüf vor zwei."
+        ],
+        "01:55": [
+            "S'isch Punkt füüf vor zwei.",
+            "S'isch füüf vor zwei.",
+            "S'isch genau füüf vor zwei."
+        ],
+        "01:56": ["S'isch churz nach füüf vor zwei."],
+        "01:57": ["S'isch churz nach füüf vor zwei."],
+        "01:58": ["S'isch churz vor zwei.", "S'isch fascht zwei.", "S'isch grad zwei."],
+        "01:59": ["S'isch churz vor zwei.", "S'isch fascht zwei.", "S'isch grad zwei."],
+        "02:00": ["S'isch Punkt zwei.", "S'isch genau zwei.", "S'isch zwei."],
+        "02:01": ["S'isch churz nach zwei."],
+        "02:02": ["S'isch churz nach zwei."],
+        "02:03": [
+            "S'isch churz vor füüf ab zwei.",
+            "S'isch fascht füüf ab zwei.",
+            "S'isch grad füüf ab zwei."
+        ],
+        "02:04": [
+            "S'isch churz vor füüf ab zwei.",
+            "S'isch fascht füüf ab zwei.",
+            "S'isch grad füüf ab zwei."
+        ],
+        "02:05": [
+            "S'isch Punkt füüf ab zwei.",
+            "S'isch füüf ab zwei.",
+            "S'isch genau füüf ab zwei."
+        ],
+        "02:06": ["S'isch churz nach füüf ab zwei."],
+        "02:07": ["S'isch churz nach füüf ab zwei."],
+        "02:08": [
+            "S'isch churz vor zää ab zwei.",
+            "S'isch fascht zää ab zwei.",
+            "S'isch grad zää ab zwei."
+        ],
+        "02:09": [
+            "S'isch churz vor zää ab zwei.",
+            "S'isch fascht zää ab zwei.",
+            "S'isch grad zää ab zwei."
+        ],
+        "02:10": ["S'isch Punkt zää ab zwei.", "S'isch genau zää ab zwei.", "S'isch zää ab zwei."],
+        "02:11": ["S'isch churz nach zää ab zwei."],
+        "02:12": ["S'isch churz nach zää ab zwei."],
+        "02:13": [
+            "S'isch churz vor viertel ab zwei.",
+            "S'isch fascht viertel ab zwei.",
+            "S'isch grad viertel ab zwei."
+        ],
+        "02:14": [
+            "S'isch churz vor viertel ab zwei.",
+            "S'isch fascht viertel ab zwei.",
+            "S'isch grad viertel ab zwei."
+        ],
+        "02:15": [
+            "S'isch Punkt viertel ab zwei.",
+            "S'isch genau viertel ab zwei.",
+            "S'isch viertel ab zwei."
+        ],
+        "02:16": ["S'isch churz nach viertel ab zwei."],
+        "02:17": ["S'isch churz nach viertel ab zwei."],
+        "02:18": [
+            "S'isch churz vor zwänzg ab zwei.",
+            "S'isch fascht zwänzg ab zwei.",
+            "S'isch grad zwänzg ab zwei."
+        ],
+        "02:19": [
+            "S'isch churz vor zwänzg ab zwei.",
+            "S'isch fascht zwänzg ab zwei.",
+            "S'isch grad zwänzg ab zwei."
+        ],
+        "02:20": [
+            "S'isch Punkt zwänzg ab zwei.",
+            "S'isch genau zwänzg ab zwei.",
+            "S'isch zwänzg ab zwei."
+        ],
+        "02:21": ["S'isch churz nach zwänzg ab zwei."],
+        "02:22": ["S'isch churz nach zwänzg ab zwei."],
+        "02:23": [
+            "S'isch churz vor füüf for halbi drüü.",
+            "S'isch fascht füüf for halbi drüü.",
+            "S'isch grad füüf for halbi drüü."
+        ],
+        "02:24": [
+            "S'isch churz vor füüf for halbi drüü.",
+            "S'isch fascht füüf for halbi drüü.",
+            "S'isch grad füüf for halbi drüü."
+        ],
+        "02:25": [
+            "S'isch Punkt füüf for halbi drüü.",
+            "S'isch füüf for halbi drüü.",
+            "S'isch genau füüf for halbi drüü."
+        ],
+        "02:26": ["S'isch churz nach füüf for halbi drüü."],
+        "02:27": ["S'isch churz nach füüf for halbi drüü."],
+        "02:28": [
+            "S'isch churz vor halbi drüü.",
+            "S'isch fascht halbi drüü.",
+            "S'isch grad halbi drüü."
+        ],
+        "02:29": [
+            "S'isch churz vor halbi drüü.",
+            "S'isch fascht halbi drüü.",
+            "S'isch grad halbi drüü."
+        ],
+        "02:30": ["S'isch Punkt halbi drüü.", "S'isch genau halbi drüü.", "S'isch halbi drüü."],
+        "02:31": ["S'isch churz nach halbi drüü."],
+        "02:32": ["S'isch churz nach halbi drüü."],
+        "02:33": [
+            "S'isch churz vor füüf ab halbi drüü.",
+            "S'isch fascht füüf ab halbi drüü.",
+            "S'isch grad füüf ab halbi drüü."
+        ],
+        "02:34": [
+            "S'isch churz vor füüf ab halbi drüü.",
+            "S'isch fascht füüf ab halbi drüü.",
+            "S'isch grad füüf ab halbi drüü."
+        ],
+        "02:35": [
+            "S'isch Punkt füüf ab halbi drüü.",
+            "S'isch füüf ab halbi drüü.",
+            "S'isch genau füüf ab halbi drüü."
+        ],
+        "02:36": ["S'isch churz nach füüf ab halbi drüü."],
+        "02:37": ["S'isch churz nach füüf ab halbi drüü."],
+        "02:38": [
+            "S'isch churz vor zwänzg vor drüü.",
+            "S'isch fascht zwänzg vor drüü.",
+            "S'isch grad zwänzg vor drüü."
+        ],
+        "02:39": [
+            "S'isch churz vor zwänzg vor drüü.",
+            "S'isch fascht zwänzg vor drüü.",
+            "S'isch grad zwänzg vor drüü."
+        ],
+        "02:40": [
+            "S'isch Punkt zwänzg vor drüü.",
+            "S'isch genau zwänzg vor drüü.",
+            "S'isch zwänzg vor drüü."
+        ],
+        "02:41": ["S'isch churz nach zwänzg vor drüü."],
+        "02:42": ["S'isch churz nach zwänzg vor drüü."],
+        "02:43": [
+            "S'isch churz vor viertel vor drüü.",
+            "S'isch fascht viertel vor drüü.",
+            "S'isch grad viertel vor drüü."
+        ],
+        "02:44": [
+            "S'isch churz vor viertel vor drüü.",
+            "S'isch fascht viertel vor drüü.",
+            "S'isch grad viertel vor drüü."
+        ],
+        "02:45": [
+            "S'isch Punkt viertel vor drüü.",
+            "S'isch genau viertel vor drüü.",
+            "S'isch viertel vor drüü."
+        ],
+        "02:46": ["S'isch churz nach viertel vor drüü."],
+        "02:47": ["S'isch churz nach viertel vor drüü."],
+        "02:48": [
+            "S'isch churz vor zää vor drüü.",
+            "S'isch fascht zää vor drüü.",
+            "S'isch grad zää vor drüü."
+        ],
+        "02:49": [
+            "S'isch churz vor zää vor drüü.",
+            "S'isch fascht zää vor drüü.",
+            "S'isch grad zää vor drüü."
+        ],
+        "02:50": [
+            "S'isch Punkt zää vor drüü.",
+            "S'isch genau zää vor drüü.",
+            "S'isch zää vor drüü."
+        ],
+        "02:51": ["S'isch churz nach zää vor drüü."],
+        "02:52": ["S'isch churz nach zää vor drüü."],
+        "02:53": [
+            "S'isch churz vor füüf vor drüü.",
+            "S'isch fascht füüf vor drüü.",
+            "S'isch grad füüf vor drüü."
+        ],
+        "02:54": [
+            "S'isch churz vor füüf vor drüü.",
+            "S'isch fascht füüf vor drüü.",
+            "S'isch grad füüf vor drüü."
+        ],
+        "02:55": [
+            "S'isch Punkt füüf vor drüü.",
+            "S'isch füüf vor drüü.",
+            "S'isch genau füüf vor drüü."
+        ],
+        "02:56": ["S'isch churz nach füüf vor drüü."],
+        "02:57": ["S'isch churz nach füüf vor drüü."],
+        "02:58": ["S'isch churz vor drüü.", "S'isch fascht drüü.", "S'isch grad drüü."],
+        "02:59": ["S'isch churz vor drüü.", "S'isch fascht drüü.", "S'isch grad drüü."],
+        "03:00": ["S'isch Punkt drüü.", "S'isch drüü.", "S'isch genau drüü."],
+        "03:01": ["S'isch churz nach drüü."],
+        "03:02": ["S'isch churz nach drüü."],
+        "03:03": [
+            "S'isch churz vor füüf ab drüü.",
+            "S'isch fascht füüf ab drüü.",
+            "S'isch grad füüf ab drüü."
+        ],
+        "03:04": [
+            "S'isch churz vor füüf ab drüü.",
+            "S'isch fascht füüf ab drüü.",
+            "S'isch grad füüf ab drüü."
+        ],
+        "03:05": [
+            "S'isch Punkt füüf ab drüü.",
+            "S'isch füüf ab drüü.",
+            "S'isch genau füüf ab drüü."
+        ],
+        "03:06": ["S'isch churz nach füüf ab drüü."],
+        "03:07": ["S'isch churz nach füüf ab drüü."],
+        "03:08": [
+            "S'isch churz vor zää ab drüü.",
+            "S'isch fascht zää ab drüü.",
+            "S'isch grad zää ab drüü."
+        ],
+        "03:09": [
+            "S'isch churz vor zää ab drüü.",
+            "S'isch fascht zää ab drüü.",
+            "S'isch grad zää ab drüü."
+        ],
+        "03:10": ["S'isch Punkt zää ab drüü.", "S'isch genau zää ab drüü.", "S'isch zää ab drüü."],
+        "03:11": ["S'isch churz nach zää ab drüü."],
+        "03:12": ["S'isch churz nach zää ab drüü."],
+        "03:13": [
+            "S'isch churz vor viertel ab drüü.",
+            "S'isch fascht viertel ab drüü.",
+            "S'isch grad viertel ab drüü."
+        ],
+        "03:14": [
+            "S'isch churz vor viertel ab drüü.",
+            "S'isch fascht viertel ab drüü.",
+            "S'isch grad viertel ab drüü."
+        ],
+        "03:15": [
+            "S'isch Punkt viertel ab drüü.",
+            "S'isch genau viertel ab drüü.",
+            "S'isch viertel ab drüü."
+        ],
+        "03:16": ["S'isch churz nach viertel ab drüü."],
+        "03:17": ["S'isch churz nach viertel ab drüü."],
+        "03:18": [
+            "S'isch churz vor zwänzg ab drüü.",
+            "S'isch fascht zwänzg ab drüü.",
+            "S'isch grad zwänzg ab drüü."
+        ],
+        "03:19": [
+            "S'isch churz vor zwänzg ab drüü.",
+            "S'isch fascht zwänzg ab drüü.",
+            "S'isch grad zwänzg ab drüü."
+        ],
+        "03:20": [
+            "S'isch Punkt zwänzg ab drüü.",
+            "S'isch genau zwänzg ab drüü.",
+            "S'isch zwänzg ab drüü."
+        ],
+        "03:21": ["S'isch churz nach zwänzg ab drüü."],
+        "03:22": ["S'isch churz nach zwänzg ab drüü."],
+        "03:23": [
+            "S'isch churz vor füüf for halbi vieri.",
+            "S'isch fascht füüf for halbi vieri.",
+            "S'isch grad füüf for halbi vieri."
+        ],
+        "03:24": [
+            "S'isch churz vor füüf for halbi vieri.",
+            "S'isch fascht füüf for halbi vieri.",
+            "S'isch grad füüf for halbi vieri."
+        ],
+        "03:25": [
+            "S'isch Punkt füüf for halbi vieri.",
+            "S'isch füüf for halbi vieri.",
+            "S'isch genau füüf for halbi vieri."
+        ],
+        "03:26": ["S'isch churz nach füüf for halbi vieri."],
+        "03:27": ["S'isch churz nach füüf for halbi vieri."],
+        "03:28": [
+            "S'isch churz vor halbi vieri.",
+            "S'isch fascht halbi vieri.",
+            "S'isch grad halbi vieri."
+        ],
+        "03:29": [
+            "S'isch churz vor halbi vieri.",
+            "S'isch fascht halbi vieri.",
+            "S'isch grad halbi vieri."
+        ],
+        "03:30": ["S'isch Punkt halbi vieri.", "S'isch genau halbi vieri.", "S'isch halbi vieri."],
+        "03:31": ["S'isch churz nach halbi vieri."],
+        "03:32": ["S'isch churz nach halbi vieri."],
+        "03:33": [
+            "S'isch churz vor füüf ab halbi vieri.",
+            "S'isch fascht füüf ab halbi vieri.",
+            "S'isch grad füüf ab halbi vieri."
+        ],
+        "03:34": [
+            "S'isch churz vor füüf ab halbi vieri.",
+            "S'isch fascht füüf ab halbi vieri.",
+            "S'isch grad füüf ab halbi vieri."
+        ],
+        "03:35": [
+            "S'isch Punkt füüf ab halbi vieri.",
+            "S'isch füüf ab halbi vieri.",
+            "S'isch genau füüf ab halbi vieri."
+        ],
+        "03:36": ["S'isch churz nach füüf ab halbi vieri."],
+        "03:37": ["S'isch churz nach füüf ab halbi vieri."],
+        "03:38": [
+            "S'isch churz vor zwänzg vor vieri.",
+            "S'isch fascht zwänzg vor vieri.",
+            "S'isch grad zwänzg vor vieri."
+        ],
+        "03:39": [
+            "S'isch churz vor zwänzg vor vieri.",
+            "S'isch fascht zwänzg vor vieri.",
+            "S'isch grad zwänzg vor vieri."
+        ],
+        "03:40": [
+            "S'isch Punkt zwänzg vor vieri.",
+            "S'isch genau zwänzg vor vieri.",
+            "S'isch zwänzg vor vieri."
+        ],
+        "03:41": ["S'isch churz nach zwänzg vor vieri."],
+        "03:42": ["S'isch churz nach zwänzg vor vieri."],
+        "03:43": [
+            "S'isch churz vor viertel vor vieri.",
+            "S'isch fascht viertel vor vieri.",
+            "S'isch grad viertel vor vieri."
+        ],
+        "03:44": [
+            "S'isch churz vor viertel vor vieri.",
+            "S'isch fascht viertel vor vieri.",
+            "S'isch grad viertel vor vieri."
+        ],
+        "03:45": [
+            "S'isch Punkt viertel vor vieri.",
+            "S'isch genau viertel vor vieri.",
+            "S'isch viertel vor vieri."
+        ],
+        "03:46": ["S'isch churz nach viertel vor vieri."],
+        "03:47": ["S'isch churz nach viertel vor vieri."],
+        "03:48": [
+            "S'isch churz vor zää vor vieri.",
+            "S'isch fascht zää vor vieri.",
+            "S'isch grad zää vor vieri."
+        ],
+        "03:49": [
+            "S'isch churz vor zää vor vieri.",
+            "S'isch fascht zää vor vieri.",
+            "S'isch grad zää vor vieri."
+        ],
+        "03:50": [
+            "S'isch Punkt zää vor vieri.",
+            "S'isch genau zää vor vieri.",
+            "S'isch zää vor vieri."
+        ],
+        "03:51": ["S'isch churz nach zää vor vieri."],
+        "03:52": ["S'isch churz nach zää vor vieri."],
+        "03:53": [
+            "S'isch churz vor füüf vor vieri.",
+            "S'isch fascht füüf vor vieri.",
+            "S'isch grad füüf vor vieri."
+        ],
+        "03:54": [
+            "S'isch churz vor füüf vor vieri.",
+            "S'isch fascht füüf vor vieri.",
+            "S'isch grad füüf vor vieri."
+        ],
+        "03:55": [
+            "S'isch Punkt füüf vor vieri.",
+            "S'isch füüf vor vieri.",
+            "S'isch genau füüf vor vieri."
+        ],
+        "03:56": ["S'isch churz nach füüf vor vieri."],
+        "03:57": ["S'isch churz nach füüf vor vieri."],
+        "03:58": ["S'isch churz vor vieri.", "S'isch fascht vieri.", "S'isch grad vieri."],
+        "03:59": ["S'isch churz vor vieri.", "S'isch fascht vieri.", "S'isch grad vieri."],
+        "04:00": ["S'isch Punkt vieri.", "S'isch genau vieri.", "S'isch vieri."],
+        "04:01": ["S'isch churz nach vieri."],
+        "04:02": ["S'isch churz nach vieri."],
+        "04:03": [
+            "S'isch churz vor füüf ab vieri.",
+            "S'isch fascht füüf ab vieri.",
+            "S'isch grad füüf ab vieri."
+        ],
+        "04:04": [
+            "S'isch churz vor füüf ab vieri.",
+            "S'isch fascht füüf ab vieri.",
+            "S'isch grad füüf ab vieri."
+        ],
+        "04:05": [
+            "S'isch Punkt füüf ab vieri.",
+            "S'isch füüf ab vieri.",
+            "S'isch genau füüf ab vieri."
+        ],
+        "04:06": ["S'isch churz nach füüf ab vieri."],
+        "04:07": ["S'isch churz nach füüf ab vieri."],
+        "04:08": [
+            "S'isch churz vor zää ab vieri.",
+            "S'isch fascht zää ab vieri.",
+            "S'isch grad zää ab vieri."
+        ],
+        "04:09": [
+            "S'isch churz vor zää ab vieri.",
+            "S'isch fascht zää ab vieri.",
+            "S'isch grad zää ab vieri."
+        ],
+        "04:10": [
+            "S'isch Punkt zää ab vieri.",
+            "S'isch genau zää ab vieri.",
+            "S'isch zää ab vieri."
+        ],
+        "04:11": ["S'isch churz nach zää ab vieri."],
+        "04:12": ["S'isch churz nach zää ab vieri."],
+        "04:13": [
+            "S'isch churz vor viertel ab vieri.",
+            "S'isch fascht viertel ab vieri.",
+            "S'isch grad viertel ab vieri."
+        ],
+        "04:14": [
+            "S'isch churz vor viertel ab vieri.",
+            "S'isch fascht viertel ab vieri.",
+            "S'isch grad viertel ab vieri."
+        ],
+        "04:15": [
+            "S'isch Punkt viertel ab vieri.",
+            "S'isch genau viertel ab vieri.",
+            "S'isch viertel ab vieri."
+        ],
+        "04:16": ["S'isch churz nach viertel ab vieri."],
+        "04:17": ["S'isch churz nach viertel ab vieri."],
+        "04:18": [
+            "S'isch churz vor zwänzg ab vieri.",
+            "S'isch fascht zwänzg ab vieri.",
+            "S'isch grad zwänzg ab vieri."
+        ],
+        "04:19": [
+            "S'isch churz vor zwänzg ab vieri.",
+            "S'isch fascht zwänzg ab vieri.",
+            "S'isch grad zwänzg ab vieri."
+        ],
+        "04:20": [
+            "S'isch Punkt zwänzg ab vieri.",
+            "S'isch genau zwänzg ab vieri.",
+            "S'isch zwänzg ab vieri."
+        ],
+        "04:21": ["S'isch churz nach zwänzg ab vieri."],
+        "04:22": ["S'isch churz nach zwänzg ab vieri."],
+        "04:23": [
+            "S'isch churz vor füüf for halbi foifi.",
+            "S'isch fascht füüf for halbi foifi.",
+            "S'isch grad füüf for halbi foifi."
+        ],
+        "04:24": [
+            "S'isch churz vor füüf for halbi foifi.",
+            "S'isch fascht füüf for halbi foifi.",
+            "S'isch grad füüf for halbi foifi."
+        ],
+        "04:25": [
+            "S'isch Punkt füüf for halbi foifi.",
+            "S'isch füüf for halbi foifi.",
+            "S'isch genau füüf for halbi foifi."
+        ],
+        "04:26": ["S'isch churz nach füüf for halbi foifi."],
+        "04:27": ["S'isch churz nach füüf for halbi foifi."],
+        "04:28": [
+            "S'isch churz vor halbi foifi.",
+            "S'isch fascht halbi foifi.",
+            "S'isch grad halbi foifi."
+        ],
+        "04:29": [
+            "S'isch churz vor halbi foifi.",
+            "S'isch fascht halbi foifi.",
+            "S'isch grad halbi foifi."
+        ],
+        "04:30": ["S'isch Punkt halbi foifi.", "S'isch genau halbi foifi.", "S'isch halbi foifi."],
+        "04:31": ["S'isch churz nach halbi foifi."],
+        "04:32": ["S'isch churz nach halbi foifi."],
+        "04:33": [
+            "S'isch churz vor füüf ab halbi foifi.",
+            "S'isch fascht füüf ab halbi foifi.",
+            "S'isch grad füüf ab halbi foifi."
+        ],
+        "04:34": [
+            "S'isch churz vor füüf ab halbi foifi.",
+            "S'isch fascht füüf ab halbi foifi.",
+            "S'isch grad füüf ab halbi foifi."
+        ],
+        "04:35": [
+            "S'isch Punkt füüf ab halbi foifi.",
+            "S'isch füüf ab halbi foifi.",
+            "S'isch genau füüf ab halbi foifi."
+        ],
+        "04:36": ["S'isch churz nach füüf ab halbi foifi."],
+        "04:37": ["S'isch churz nach füüf ab halbi foifi."],
+        "04:38": [
+            "S'isch churz vor zwänzg vor foifi.",
+            "S'isch fascht zwänzg vor foifi.",
+            "S'isch grad zwänzg vor foifi."
+        ],
+        "04:39": [
+            "S'isch churz vor zwänzg vor foifi.",
+            "S'isch fascht zwänzg vor foifi.",
+            "S'isch grad zwänzg vor foifi."
+        ],
+        "04:40": [
+            "S'isch Punkt zwänzg vor foifi.",
+            "S'isch genau zwänzg vor foifi.",
+            "S'isch zwänzg vor foifi."
+        ],
+        "04:41": ["S'isch churz nach zwänzg vor foifi."],
+        "04:42": ["S'isch churz nach zwänzg vor foifi."],
+        "04:43": [
+            "S'isch churz vor viertel vor foifi.",
+            "S'isch fascht viertel vor foifi.",
+            "S'isch grad viertel vor foifi."
+        ],
+        "04:44": [
+            "S'isch churz vor viertel vor foifi.",
+            "S'isch fascht viertel vor foifi.",
+            "S'isch grad viertel vor foifi."
+        ],
+        "04:45": [
+            "S'isch Punkt viertel vor foifi.",
+            "S'isch genau viertel vor foifi.",
+            "S'isch viertel vor foifi."
+        ],
+        "04:46": ["S'isch churz nach viertel vor foifi."],
+        "04:47": ["S'isch churz nach viertel vor foifi."],
+        "04:48": [
+            "S'isch churz vor zää vor foifi.",
+            "S'isch fascht zää vor foifi.",
+            "S'isch grad zää vor foifi."
+        ],
+        "04:49": [
+            "S'isch churz vor zää vor foifi.",
+            "S'isch fascht zää vor foifi.",
+            "S'isch grad zää vor foifi."
+        ],
+        "04:50": [
+            "S'isch Punkt zää vor foifi.",
+            "S'isch genau zää vor foifi.",
+            "S'isch zää vor foifi."
+        ],
+        "04:51": ["S'isch churz nach zää vor foifi."],
+        "04:52": ["S'isch churz nach zää vor foifi."],
+        "04:53": [
+            "S'isch churz vor füüf vor foifi.",
+            "S'isch fascht füüf vor foifi.",
+            "S'isch grad füüf vor foifi."
+        ],
+        "04:54": [
+            "S'isch churz vor füüf vor foifi.",
+            "S'isch fascht füüf vor foifi.",
+            "S'isch grad füüf vor foifi."
+        ],
+        "04:55": [
+            "S'isch Punkt füüf vor foifi.",
+            "S'isch füüf vor foifi.",
+            "S'isch genau füüf vor foifi."
+        ],
+        "04:56": ["S'isch churz nach füüf vor foifi."],
+        "04:57": ["S'isch churz nach füüf vor foifi."],
+        "04:58": ["S'isch churz vor foifi.", "S'isch fascht foifi.", "S'isch grad foifi."],
+        "04:59": ["S'isch churz vor foifi.", "S'isch fascht foifi.", "S'isch grad foifi."],
+        "05:00": ["S'isch Punkt foifi.", "S'isch foifi.", "S'isch genau foifi."],
+        "05:01": ["S'isch churz nach foifi."],
+        "05:02": ["S'isch churz nach foifi."],
+        "05:03": [
+            "S'isch churz vor füüf ab foifi.",
+            "S'isch fascht füüf ab foifi.",
+            "S'isch grad füüf ab foifi."
+        ],
+        "05:04": [
+            "S'isch churz vor füüf ab foifi.",
+            "S'isch fascht füüf ab foifi.",
+            "S'isch grad füüf ab foifi."
+        ],
+        "05:05": [
+            "S'isch Punkt füüf ab foifi.",
+            "S'isch füüf ab foifi.",
+            "S'isch genau füüf ab foifi."
+        ],
+        "05:06": ["S'isch churz nach füüf ab foifi."],
+        "05:07": ["S'isch churz nach füüf ab foifi."],
+        "05:08": [
+            "S'isch churz vor zää ab foifi.",
+            "S'isch fascht zää ab foifi.",
+            "S'isch grad zää ab foifi."
+        ],
+        "05:09": [
+            "S'isch churz vor zää ab foifi.",
+            "S'isch fascht zää ab foifi.",
+            "S'isch grad zää ab foifi."
+        ],
+        "05:10": [
+            "S'isch Punkt zää ab foifi.",
+            "S'isch genau zää ab foifi.",
+            "S'isch zää ab foifi."
+        ],
+        "05:11": ["S'isch churz nach zää ab foifi."],
+        "05:12": ["S'isch churz nach zää ab foifi."],
+        "05:13": [
+            "S'isch churz vor viertel ab foifi.",
+            "S'isch fascht viertel ab foifi.",
+            "S'isch grad viertel ab foifi."
+        ],
+        "05:14": [
+            "S'isch churz vor viertel ab foifi.",
+            "S'isch fascht viertel ab foifi.",
+            "S'isch grad viertel ab foifi."
+        ],
+        "05:15": [
+            "S'isch Punkt viertel ab foifi.",
+            "S'isch genau viertel ab foifi.",
+            "S'isch viertel ab foifi."
+        ],
+        "05:16": ["S'isch churz nach viertel ab foifi."],
+        "05:17": ["S'isch churz nach viertel ab foifi."],
+        "05:18": [
+            "S'isch churz vor zwänzg ab foifi.",
+            "S'isch fascht zwänzg ab foifi.",
+            "S'isch grad zwänzg ab foifi."
+        ],
+        "05:19": [
+            "S'isch churz vor zwänzg ab foifi.",
+            "S'isch fascht zwänzg ab foifi.",
+            "S'isch grad zwänzg ab foifi."
+        ],
+        "05:20": [
+            "S'isch Punkt zwänzg ab foifi.",
+            "S'isch genau zwänzg ab foifi.",
+            "S'isch zwänzg ab foifi."
+        ],
+        "05:21": ["S'isch churz nach zwänzg ab foifi."],
+        "05:22": ["S'isch churz nach zwänzg ab foifi."],
+        "05:23": [
+            "S'isch churz vor füüf for halbi sächsi.",
+            "S'isch fascht füüf for halbi sächsi.",
+            "S'isch grad füüf for halbi sächsi."
+        ],
+        "05:24": [
+            "S'isch churz vor füüf for halbi sächsi.",
+            "S'isch fascht füüf for halbi sächsi.",
+            "S'isch grad füüf for halbi sächsi."
+        ],
+        "05:25": [
+            "S'isch Punkt füüf for halbi sächsi.",
+            "S'isch füüf for halbi sächsi.",
+            "S'isch genau füüf for halbi sächsi."
+        ],
+        "05:26": ["S'isch churz nach füüf for halbi sächsi."],
+        "05:27": ["S'isch churz nach füüf for halbi sächsi."],
+        "05:28": [
+            "S'isch churz vor halbi sächsi.",
+            "S'isch fascht halbi sächsi.",
+            "S'isch grad halbi sächsi."
+        ],
+        "05:29": [
+            "S'isch churz vor halbi sächsi.",
+            "S'isch fascht halbi sächsi.",
+            "S'isch grad halbi sächsi."
+        ],
+        "05:30": [
+            "S'isch Punkt halbi sächsi.",
+            "S'isch genau halbi sächsi.",
+            "S'isch halbi sächsi."
+        ],
+        "05:31": ["S'isch churz nach halbi sächsi."],
+        "05:32": ["S'isch churz nach halbi sächsi."],
+        "05:33": [
+            "S'isch churz vor füüf ab halbi sächsi.",
+            "S'isch fascht füüf ab halbi sächsi.",
+            "S'isch grad füüf ab halbi sächsi."
+        ],
+        "05:34": [
+            "S'isch churz vor füüf ab halbi sächsi.",
+            "S'isch fascht füüf ab halbi sächsi.",
+            "S'isch grad füüf ab halbi sächsi."
+        ],
+        "05:35": [
+            "S'isch Punkt füüf ab halbi sächsi.",
+            "S'isch füüf ab halbi sächsi.",
+            "S'isch genau füüf ab halbi sächsi."
+        ],
+        "05:36": ["S'isch churz nach füüf ab halbi sächsi."],
+        "05:37": ["S'isch churz nach füüf ab halbi sächsi."],
+        "05:38": [
+            "S'isch churz vor zwänzg vor sächsi.",
+            "S'isch fascht zwänzg vor sächsi.",
+            "S'isch grad zwänzg vor sächsi."
+        ],
+        "05:39": [
+            "S'isch churz vor zwänzg vor sächsi.",
+            "S'isch fascht zwänzg vor sächsi.",
+            "S'isch grad zwänzg vor sächsi."
+        ],
+        "05:40": [
+            "S'isch Punkt zwänzg vor sächsi.",
+            "S'isch genau zwänzg vor sächsi.",
+            "S'isch zwänzg vor sächsi."
+        ],
+        "05:41": ["S'isch churz nach zwänzg vor sächsi."],
+        "05:42": ["S'isch churz nach zwänzg vor sächsi."],
+        "05:43": [
+            "S'isch churz vor viertel vor sächsi.",
+            "S'isch fascht viertel vor sächsi.",
+            "S'isch grad viertel vor sächsi."
+        ],
+        "05:44": [
+            "S'isch churz vor viertel vor sächsi.",
+            "S'isch fascht viertel vor sächsi.",
+            "S'isch grad viertel vor sächsi."
+        ],
+        "05:45": [
+            "S'isch Punkt viertel vor sächsi.",
+            "S'isch genau viertel vor sächsi.",
+            "S'isch viertel vor sächsi."
+        ],
+        "05:46": ["S'isch churz nach viertel vor sächsi."],
+        "05:47": ["S'isch churz nach viertel vor sächsi."],
+        "05:48": [
+            "S'isch churz vor zää vor sächsi.",
+            "S'isch fascht zää vor sächsi.",
+            "S'isch grad zää vor sächsi."
+        ],
+        "05:49": [
+            "S'isch churz vor zää vor sächsi.",
+            "S'isch fascht zää vor sächsi.",
+            "S'isch grad zää vor sächsi."
+        ],
+        "05:50": [
+            "S'isch Punkt zää vor sächsi.",
+            "S'isch genau zää vor sächsi.",
+            "S'isch zää vor sächsi."
+        ],
+        "05:51": ["S'isch churz nach zää vor sächsi."],
+        "05:52": ["S'isch churz nach zää vor sächsi."],
+        "05:53": [
+            "S'isch churz vor füüf vor sächsi.",
+            "S'isch fascht füüf vor sächsi.",
+            "S'isch grad füüf vor sächsi."
+        ],
+        "05:54": [
+            "S'isch churz vor füüf vor sächsi.",
+            "S'isch fascht füüf vor sächsi.",
+            "S'isch grad füüf vor sächsi."
+        ],
+        "05:55": [
+            "S'isch Punkt füüf vor sächsi.",
+            "S'isch füüf vor sächsi.",
+            "S'isch genau füüf vor sächsi."
+        ],
+        "05:56": ["S'isch churz nach füüf vor sächsi."],
+        "05:57": ["S'isch churz nach füüf vor sächsi."],
+        "05:58": ["S'isch churz vor sächsi.", "S'isch fascht sächsi.", "S'isch grad sächsi."],
+        "05:59": ["S'isch churz vor sächsi.", "S'isch fascht sächsi.", "S'isch grad sächsi."],
+        "06:00": ["S'isch Punkt sächsi.", "S'isch genau sächsi.", "S'isch sächsi."],
+        "06:01": ["S'isch churz nach sächsi."],
+        "06:02": ["S'isch churz nach sächsi."],
+        "06:03": [
+            "S'isch churz vor füüf ab sächsi.",
+            "S'isch fascht füüf ab sächsi.",
+            "S'isch grad füüf ab sächsi."
+        ],
+        "06:04": [
+            "S'isch churz vor füüf ab sächsi.",
+            "S'isch fascht füüf ab sächsi.",
+            "S'isch grad füüf ab sächsi."
+        ],
+        "06:05": [
+            "S'isch Punkt füüf ab sächsi.",
+            "S'isch füüf ab sächsi.",
+            "S'isch genau füüf ab sächsi."
+        ],
+        "06:06": ["S'isch churz nach füüf ab sächsi."],
+        "06:07": ["S'isch churz nach füüf ab sächsi."],
+        "06:08": [
+            "S'isch churz vor zää ab sächsi.",
+            "S'isch fascht zää ab sächsi.",
+            "S'isch grad zää ab sächsi."
+        ],
+        "06:09": [
+            "S'isch churz vor zää ab sächsi.",
+            "S'isch fascht zää ab sächsi.",
+            "S'isch grad zää ab sächsi."
+        ],
+        "06:10": [
+            "S'isch Punkt zää ab sächsi.",
+            "S'isch genau zää ab sächsi.",
+            "S'isch zää ab sächsi."
+        ],
+        "06:11": ["S'isch churz nach zää ab sächsi."],
+        "06:12": ["S'isch churz nach zää ab sächsi."],
+        "06:13": [
+            "S'isch churz vor viertel ab sächsi.",
+            "S'isch fascht viertel ab sächsi.",
+            "S'isch grad viertel ab sächsi."
+        ],
+        "06:14": [
+            "S'isch churz vor viertel ab sächsi.",
+            "S'isch fascht viertel ab sächsi.",
+            "S'isch grad viertel ab sächsi."
+        ],
+        "06:15": [
+            "S'isch Punkt viertel ab sächsi.",
+            "S'isch genau viertel ab sächsi.",
+            "S'isch viertel ab sächsi."
+        ],
+        "06:16": ["S'isch churz nach viertel ab sächsi."],
+        "06:17": ["S'isch churz nach viertel ab sächsi."],
+        "06:18": [
+            "S'isch churz vor zwänzg ab sächsi.",
+            "S'isch fascht zwänzg ab sächsi.",
+            "S'isch grad zwänzg ab sächsi."
+        ],
+        "06:19": [
+            "S'isch churz vor zwänzg ab sächsi.",
+            "S'isch fascht zwänzg ab sächsi.",
+            "S'isch grad zwänzg ab sächsi."
+        ],
+        "06:20": [
+            "S'isch Punkt zwänzg ab sächsi.",
+            "S'isch genau zwänzg ab sächsi.",
+            "S'isch zwänzg ab sächsi."
+        ],
+        "06:21": ["S'isch churz nach zwänzg ab sächsi."],
+        "06:22": ["S'isch churz nach zwänzg ab sächsi."],
+        "06:23": [
+            "S'isch churz vor füüf for halbi sibni.",
+            "S'isch fascht füüf for halbi sibni.",
+            "S'isch grad füüf for halbi sibni."
+        ],
+        "06:24": [
+            "S'isch churz vor füüf for halbi sibni.",
+            "S'isch fascht füüf for halbi sibni.",
+            "S'isch grad füüf for halbi sibni."
+        ],
+        "06:25": [
+            "S'isch Punkt füüf for halbi sibni.",
+            "S'isch füüf for halbi sibni.",
+            "S'isch genau füüf for halbi sibni."
+        ],
+        "06:26": ["S'isch churz nach füüf for halbi sibni."],
+        "06:27": ["S'isch churz nach füüf for halbi sibni."],
+        "06:28": [
+            "S'isch churz vor halbi sibni.",
+            "S'isch fascht halbi sibni.",
+            "S'isch grad halbi sibni."
+        ],
+        "06:29": [
+            "S'isch churz vor halbi sibni.",
+            "S'isch fascht halbi sibni.",
+            "S'isch grad halbi sibni."
+        ],
+        "06:30": ["S'isch Punkt halbi sibni.", "S'isch genau halbi sibni.", "S'isch halbi sibni."],
+        "06:31": ["S'isch churz nach halbi sibni."],
+        "06:32": ["S'isch churz nach halbi sibni."],
+        "06:33": [
+            "S'isch churz vor füüf ab halbi sibni.",
+            "S'isch fascht füüf ab halbi sibni.",
+            "S'isch grad füüf ab halbi sibni."
+        ],
+        "06:34": [
+            "S'isch churz vor füüf ab halbi sibni.",
+            "S'isch fascht füüf ab halbi sibni.",
+            "S'isch grad füüf ab halbi sibni."
+        ],
+        "06:35": [
+            "S'isch Punkt füüf ab halbi sibni.",
+            "S'isch füüf ab halbi sibni.",
+            "S'isch genau füüf ab halbi sibni."
+        ],
+        "06:36": ["S'isch churz nach füüf ab halbi sibni."],
+        "06:37": ["S'isch churz nach füüf ab halbi sibni."],
+        "06:38": [
+            "S'isch churz vor zwänzg vor sibni.",
+            "S'isch fascht zwänzg vor sibni.",
+            "S'isch grad zwänzg vor sibni."
+        ],
+        "06:39": [
+            "S'isch churz vor zwänzg vor sibni.",
+            "S'isch fascht zwänzg vor sibni.",
+            "S'isch grad zwänzg vor sibni."
+        ],
+        "06:40": [
+            "S'isch Punkt zwänzg vor sibni.",
+            "S'isch genau zwänzg vor sibni.",
+            "S'isch zwänzg vor sibni."
+        ],
+        "06:41": ["S'isch churz nach zwänzg vor sibni."],
+        "06:42": ["S'isch churz nach zwänzg vor sibni."],
+        "06:43": [
+            "S'isch churz vor viertel vor sibni.",
+            "S'isch fascht viertel vor sibni.",
+            "S'isch grad viertel vor sibni."
+        ],
+        "06:44": [
+            "S'isch churz vor viertel vor sibni.",
+            "S'isch fascht viertel vor sibni.",
+            "S'isch grad viertel vor sibni."
+        ],
+        "06:45": [
+            "S'isch Punkt viertel vor sibni.",
+            "S'isch genau viertel vor sibni.",
+            "S'isch viertel vor sibni."
+        ],
+        "06:46": ["S'isch churz nach viertel vor sibni."],
+        "06:47": ["S'isch churz nach viertel vor sibni."],
+        "06:48": [
+            "S'isch churz vor zää vor sibni.",
+            "S'isch fascht zää vor sibni.",
+            "S'isch grad zää vor sibni."
+        ],
+        "06:49": [
+            "S'isch churz vor zää vor sibni.",
+            "S'isch fascht zää vor sibni.",
+            "S'isch grad zää vor sibni."
+        ],
+        "06:50": [
+            "S'isch Punkt zää vor sibni.",
+            "S'isch genau zää vor sibni.",
+            "S'isch zää vor sibni."
+        ],
+        "06:51": ["S'isch churz nach zää vor sibni."],
+        "06:52": ["S'isch churz nach zää vor sibni."],
+        "06:53": [
+            "S'isch churz vor füüf vor sibni.",
+            "S'isch fascht füüf vor sibni.",
+            "S'isch grad füüf vor sibni."
+        ],
+        "06:54": [
+            "S'isch churz vor füüf vor sibni.",
+            "S'isch fascht füüf vor sibni.",
+            "S'isch grad füüf vor sibni."
+        ],
+        "06:55": [
+            "S'isch Punkt füüf vor sibni.",
+            "S'isch füüf vor sibni.",
+            "S'isch genau füüf vor sibni."
+        ],
+        "06:56": ["S'isch churz nach füüf vor sibni."],
+        "06:57": ["S'isch churz nach füüf vor sibni."],
+        "06:58": ["S'isch churz vor sibni.", "S'isch fascht sibni.", "S'isch grad sibni."],
+        "06:59": ["S'isch churz vor sibni.", "S'isch fascht sibni.", "S'isch grad sibni."],
+        "07:00": ["S'isch Punkt sibni.", "S'isch genau sibni.", "S'isch sibni."],
+        "07:01": ["S'isch churz nach sibni."],
+        "07:02": ["S'isch churz nach sibni."],
+        "07:03": [
+            "S'isch churz vor füüf ab sibni.",
+            "S'isch fascht füüf ab sibni.",
+            "S'isch grad füüf ab sibni."
+        ],
+        "07:04": [
+            "S'isch churz vor füüf ab sibni.",
+            "S'isch fascht füüf ab sibni.",
+            "S'isch grad füüf ab sibni."
+        ],
+        "07:05": [
+            "S'isch Punkt füüf ab sibni.",
+            "S'isch füüf ab sibni.",
+            "S'isch genau füüf ab sibni."
+        ],
+        "07:06": ["S'isch churz nach füüf ab sibni."],
+        "07:07": ["S'isch churz nach füüf ab sibni."],
+        "07:08": [
+            "S'isch churz vor zää ab sibni.",
+            "S'isch fascht zää ab sibni.",
+            "S'isch grad zää ab sibni."
+        ],
+        "07:09": [
+            "S'isch churz vor zää ab sibni.",
+            "S'isch fascht zää ab sibni.",
+            "S'isch grad zää ab sibni."
+        ],
+        "07:10": [
+            "S'isch Punkt zää ab sibni.",
+            "S'isch genau zää ab sibni.",
+            "S'isch zää ab sibni."
+        ],
+        "07:11": ["S'isch churz nach zää ab sibni."],
+        "07:12": ["S'isch churz nach zää ab sibni."],
+        "07:13": [
+            "S'isch churz vor viertel ab sibni.",
+            "S'isch fascht viertel ab sibni.",
+            "S'isch grad viertel ab sibni."
+        ],
+        "07:14": [
+            "S'isch churz vor viertel ab sibni.",
+            "S'isch fascht viertel ab sibni.",
+            "S'isch grad viertel ab sibni."
+        ],
+        "07:15": [
+            "S'isch Punkt viertel ab sibni.",
+            "S'isch genau viertel ab sibni.",
+            "S'isch viertel ab sibni."
+        ],
+        "07:16": ["S'isch churz nach viertel ab sibni."],
+        "07:17": ["S'isch churz nach viertel ab sibni."],
+        "07:18": [
+            "S'isch churz vor zwänzg ab sibni.",
+            "S'isch fascht zwänzg ab sibni.",
+            "S'isch grad zwänzg ab sibni."
+        ],
+        "07:19": [
+            "S'isch churz vor zwänzg ab sibni.",
+            "S'isch fascht zwänzg ab sibni.",
+            "S'isch grad zwänzg ab sibni."
+        ],
+        "07:20": [
+            "S'isch Punkt zwänzg ab sibni.",
+            "S'isch genau zwänzg ab sibni.",
+            "S'isch zwänzg ab sibni."
+        ],
+        "07:21": ["S'isch churz nach zwänzg ab sibni."],
+        "07:22": ["S'isch churz nach zwänzg ab sibni."],
+        "07:23": [
+            "S'isch churz vor füüf for halbi achti.",
+            "S'isch fascht füüf for halbi achti.",
+            "S'isch grad füüf for halbi achti."
+        ],
+        "07:24": [
+            "S'isch churz vor füüf for halbi achti.",
+            "S'isch fascht füüf for halbi achti.",
+            "S'isch grad füüf for halbi achti."
+        ],
+        "07:25": [
+            "S'isch Punkt füüf for halbi achti.",
+            "S'isch füüf for halbi achti.",
+            "S'isch genau füüf for halbi achti."
+        ],
+        "07:26": ["S'isch churz nach füüf for halbi achti."],
+        "07:27": ["S'isch churz nach füüf for halbi achti."],
+        "07:28": [
+            "S'isch churz vor halbi achti.",
+            "S'isch fascht halbi achti.",
+            "S'isch grad halbi achti."
+        ],
+        "07:29": [
+            "S'isch churz vor halbi achti.",
+            "S'isch fascht halbi achti.",
+            "S'isch grad halbi achti."
+        ],
+        "07:30": ["S'isch Punkt halbi achti.", "S'isch genau halbi achti.", "S'isch halbi achti."],
+        "07:31": ["S'isch churz nach halbi achti."],
+        "07:32": ["S'isch churz nach halbi achti."],
+        "07:33": [
+            "S'isch churz vor füüf ab halbi achti.",
+            "S'isch fascht füüf ab halbi achti.",
+            "S'isch grad füüf ab halbi achti."
+        ],
+        "07:34": [
+            "S'isch churz vor füüf ab halbi achti.",
+            "S'isch fascht füüf ab halbi achti.",
+            "S'isch grad füüf ab halbi achti."
+        ],
+        "07:35": [
+            "S'isch Punkt füüf ab halbi achti.",
+            "S'isch füüf ab halbi achti.",
+            "S'isch genau füüf ab halbi achti."
+        ],
+        "07:36": ["S'isch churz nach füüf ab halbi achti."],
+        "07:37": ["S'isch churz nach füüf ab halbi achti."],
+        "07:38": [
+            "S'isch churz vor zwänzg vor achti.",
+            "S'isch fascht zwänzg vor achti.",
+            "S'isch grad zwänzg vor achti."
+        ],
+        "07:39": [
+            "S'isch churz vor zwänzg vor achti.",
+            "S'isch fascht zwänzg vor achti.",
+            "S'isch grad zwänzg vor achti."
+        ],
+        "07:40": [
+            "S'isch Punkt zwänzg vor achti.",
+            "S'isch genau zwänzg vor achti.",
+            "S'isch zwänzg vor achti."
+        ],
+        "07:41": ["S'isch churz nach zwänzg vor achti."],
+        "07:42": ["S'isch churz nach zwänzg vor achti."],
+        "07:43": [
+            "S'isch churz vor viertel vor achti.",
+            "S'isch fascht viertel vor achti.",
+            "S'isch grad viertel vor achti."
+        ],
+        "07:44": [
+            "S'isch churz vor viertel vor achti.",
+            "S'isch fascht viertel vor achti.",
+            "S'isch grad viertel vor achti."
+        ],
+        "07:45": [
+            "S'isch Punkt viertel vor achti.",
+            "S'isch genau viertel vor achti.",
+            "S'isch viertel vor achti."
+        ],
+        "07:46": ["S'isch churz nach viertel vor achti."],
+        "07:47": ["S'isch churz nach viertel vor achti."],
+        "07:48": [
+            "S'isch churz vor zää vor achti.",
+            "S'isch fascht zää vor achti.",
+            "S'isch grad zää vor achti."
+        ],
+        "07:49": [
+            "S'isch churz vor zää vor achti.",
+            "S'isch fascht zää vor achti.",
+            "S'isch grad zää vor achti."
+        ],
+        "07:50": [
+            "S'isch Punkt zää vor achti.",
+            "S'isch genau zää vor achti.",
+            "S'isch zää vor achti."
+        ],
+        "07:51": ["S'isch churz nach zää vor achti."],
+        "07:52": ["S'isch churz nach zää vor achti."],
+        "07:53": [
+            "S'isch churz vor füüf vor achti.",
+            "S'isch fascht füüf vor achti.",
+            "S'isch grad füüf vor achti."
+        ],
+        "07:54": [
+            "S'isch churz vor füüf vor achti.",
+            "S'isch fascht füüf vor achti.",
+            "S'isch grad füüf vor achti."
+        ],
+        "07:55": [
+            "S'isch Punkt füüf vor achti.",
+            "S'isch füüf vor achti.",
+            "S'isch genau füüf vor achti."
+        ],
+        "07:56": ["S'isch churz nach füüf vor achti."],
+        "07:57": ["S'isch churz nach füüf vor achti."],
+        "07:58": ["S'isch churz vor achti.", "S'isch fascht achti.", "S'isch grad achti."],
+        "07:59": ["S'isch churz vor achti.", "S'isch fascht achti.", "S'isch grad achti."],
+        "08:00": ["S'isch Punkt achti.", "S'isch achti.", "S'isch genau achti."],
+        "08:01": ["S'isch churz nach achti."],
+        "08:02": ["S'isch churz nach achti."],
+        "08:03": [
+            "S'isch churz vor füüf ab achti.",
+            "S'isch fascht füüf ab achti.",
+            "S'isch grad füüf ab achti."
+        ],
+        "08:04": [
+            "S'isch churz vor füüf ab achti.",
+            "S'isch fascht füüf ab achti.",
+            "S'isch grad füüf ab achti."
+        ],
+        "08:05": [
+            "S'isch Punkt füüf ab achti.",
+            "S'isch füüf ab achti.",
+            "S'isch genau füüf ab achti."
+        ],
+        "08:06": ["S'isch churz nach füüf ab achti."],
+        "08:07": ["S'isch churz nach füüf ab achti."],
+        "08:08": [
+            "S'isch churz vor zää ab achti.",
+            "S'isch fascht zää ab achti.",
+            "S'isch grad zää ab achti."
+        ],
+        "08:09": [
+            "S'isch churz vor zää ab achti.",
+            "S'isch fascht zää ab achti.",
+            "S'isch grad zää ab achti."
+        ],
+        "08:10": [
+            "S'isch Punkt zää ab achti.",
+            "S'isch genau zää ab achti.",
+            "S'isch zää ab achti."
+        ],
+        "08:11": ["S'isch churz nach zää ab achti."],
+        "08:12": ["S'isch churz nach zää ab achti."],
+        "08:13": [
+            "S'isch churz vor viertel ab achti.",
+            "S'isch fascht viertel ab achti.",
+            "S'isch grad viertel ab achti."
+        ],
+        "08:14": [
+            "S'isch churz vor viertel ab achti.",
+            "S'isch fascht viertel ab achti.",
+            "S'isch grad viertel ab achti."
+        ],
+        "08:15": [
+            "S'isch Punkt viertel ab achti.",
+            "S'isch genau viertel ab achti.",
+            "S'isch viertel ab achti."
+        ],
+        "08:16": ["S'isch churz nach viertel ab achti."],
+        "08:17": ["S'isch churz nach viertel ab achti."],
+        "08:18": [
+            "S'isch churz vor zwänzg ab achti.",
+            "S'isch fascht zwänzg ab achti.",
+            "S'isch grad zwänzg ab achti."
+        ],
+        "08:19": [
+            "S'isch churz vor zwänzg ab achti.",
+            "S'isch fascht zwänzg ab achti.",
+            "S'isch grad zwänzg ab achti."
+        ],
+        "08:20": [
+            "S'isch Punkt zwänzg ab achti.",
+            "S'isch genau zwänzg ab achti.",
+            "S'isch zwänzg ab achti."
+        ],
+        "08:21": ["S'isch churz nach zwänzg ab achti."],
+        "08:22": ["S'isch churz nach zwänzg ab achti."],
+        "08:23": [
+            "S'isch churz vor füüf for halbi nüni.",
+            "S'isch fascht füüf for halbi nüni.",
+            "S'isch grad füüf for halbi nüni."
+        ],
+        "08:24": [
+            "S'isch churz vor füüf for halbi nüni.",
+            "S'isch fascht füüf for halbi nüni.",
+            "S'isch grad füüf for halbi nüni."
+        ],
+        "08:25": [
+            "S'isch Punkt füüf for halbi nüni.",
+            "S'isch füüf for halbi nüni.",
+            "S'isch genau füüf for halbi nüni."
+        ],
+        "08:26": ["S'isch churz nach füüf for halbi nüni."],
+        "08:27": ["S'isch churz nach füüf for halbi nüni."],
+        "08:28": [
+            "S'isch churz vor halbi nüni.",
+            "S'isch fascht halbi nüni.",
+            "S'isch grad halbi nüni."
+        ],
+        "08:29": [
+            "S'isch churz vor halbi nüni.",
+            "S'isch fascht halbi nüni.",
+            "S'isch grad halbi nüni."
+        ],
+        "08:30": ["S'isch Punkt halbi nüni.", "S'isch genau halbi nüni.", "S'isch halbi nüni."],
+        "08:31": ["S'isch churz nach halbi nüni."],
+        "08:32": ["S'isch churz nach halbi nüni."],
+        "08:33": [
+            "S'isch churz vor füüf ab halbi nüni.",
+            "S'isch fascht füüf ab halbi nüni.",
+            "S'isch grad füüf ab halbi nüni."
+        ],
+        "08:34": [
+            "S'isch churz vor füüf ab halbi nüni.",
+            "S'isch fascht füüf ab halbi nüni.",
+            "S'isch grad füüf ab halbi nüni."
+        ],
+        "08:35": [
+            "S'isch Punkt füüf ab halbi nüni.",
+            "S'isch füüf ab halbi nüni.",
+            "S'isch genau füüf ab halbi nüni."
+        ],
+        "08:36": ["S'isch churz nach füüf ab halbi nüni."],
+        "08:37": ["S'isch churz nach füüf ab halbi nüni."],
+        "08:38": [
+            "S'isch churz vor zwänzg vor nüni.",
+            "S'isch fascht zwänzg vor nüni.",
+            "S'isch grad zwänzg vor nüni."
+        ],
+        "08:39": [
+            "S'isch churz vor zwänzg vor nüni.",
+            "S'isch fascht zwänzg vor nüni.",
+            "S'isch grad zwänzg vor nüni."
+        ],
+        "08:40": [
+            "S'isch Punkt zwänzg vor nüni.",
+            "S'isch genau zwänzg vor nüni.",
+            "S'isch zwänzg vor nüni."
+        ],
+        "08:41": ["S'isch churz nach zwänzg vor nüni."],
+        "08:42": ["S'isch churz nach zwänzg vor nüni."],
+        "08:43": [
+            "S'isch churz vor viertel vor nüni.",
+            "S'isch fascht viertel vor nüni.",
+            "S'isch grad viertel vor nüni."
+        ],
+        "08:44": [
+            "S'isch churz vor viertel vor nüni.",
+            "S'isch fascht viertel vor nüni.",
+            "S'isch grad viertel vor nüni."
+        ],
+        "08:45": [
+            "S'isch Punkt viertel vor nüni.",
+            "S'isch genau viertel vor nüni.",
+            "S'isch viertel vor nüni."
+        ],
+        "08:46": ["S'isch churz nach viertel vor nüni."],
+        "08:47": ["S'isch churz nach viertel vor nüni."],
+        "08:48": [
+            "S'isch churz vor zää vor nüni.",
+            "S'isch fascht zää vor nüni.",
+            "S'isch grad zää vor nüni."
+        ],
+        "08:49": [
+            "S'isch churz vor zää vor nüni.",
+            "S'isch fascht zää vor nüni.",
+            "S'isch grad zää vor nüni."
+        ],
+        "08:50": [
+            "S'isch Punkt zää vor nüni.",
+            "S'isch genau zää vor nüni.",
+            "S'isch zää vor nüni."
+        ],
+        "08:51": ["S'isch churz nach zää vor nüni."],
+        "08:52": ["S'isch churz nach zää vor nüni."],
+        "08:53": [
+            "S'isch churz vor füüf vor nüni.",
+            "S'isch fascht füüf vor nüni.",
+            "S'isch grad füüf vor nüni."
+        ],
+        "08:54": [
+            "S'isch churz vor füüf vor nüni.",
+            "S'isch fascht füüf vor nüni.",
+            "S'isch grad füüf vor nüni."
+        ],
+        "08:55": [
+            "S'isch Punkt füüf vor nüni.",
+            "S'isch füüf vor nüni.",
+            "S'isch genau füüf vor nüni."
+        ],
+        "08:56": ["S'isch churz nach füüf vor nüni."],
+        "08:57": ["S'isch churz nach füüf vor nüni."],
+        "08:58": ["Z'Nüünizyt."],
+        "08:59": ["Z'Nüünizyt."],
+        "09:00": ["Z'Nüünizyt."],
+        "09:01": ["Z'Nüünizyt."],
+        "09:02": ["Z'Nüünizyt."],
+        "09:03": [
+            "S'isch churz vor füüf ab nüni.",
+            "S'isch fascht füüf ab nüni.",
+            "S'isch grad füüf ab nüni."
+        ],
+        "09:04": [
+            "S'isch churz vor füüf ab nüni.",
+            "S'isch fascht füüf ab nüni.",
+            "S'isch grad füüf ab nüni."
+        ],
+        "09:05": [
+            "S'isch Punkt füüf ab nüni.",
+            "S'isch füüf ab nüni.",
+            "S'isch genau füüf ab nüni."
+        ],
+        "09:06": ["S'isch churz nach füüf ab nüni."],
+        "09:07": ["S'isch churz nach füüf ab nüni."],
+        "09:08": [
+            "S'isch churz vor zää ab nüni.",
+            "S'isch fascht zää ab nüni.",
+            "S'isch grad zää ab nüni."
+        ],
+        "09:09": [
+            "S'isch churz vor zää ab nüni.",
+            "S'isch fascht zää ab nüni.",
+            "S'isch grad zää ab nüni."
+        ],
+        "09:10": ["S'isch Punkt zää ab nüni.", "S'isch genau zää ab nüni.", "S'isch zää ab nüni."],
+        "09:11": ["S'isch churz nach zää ab nüni."],
+        "09:12": ["S'isch churz nach zää ab nüni."],
+        "09:13": ["Viertel ab chueche."],
+        "09:14": ["Viertel ab chueche."],
+        "09:15": ["Viertel ab chueche."],
+        "09:16": ["Viertel ab chueche."],
+        "09:17": ["Viertel ab chueche."],
+        "09:18": [
+            "S'isch churz vor zwänzg ab nüni.",
+            "S'isch fascht zwänzg ab nüni.",
+            "S'isch grad zwänzg ab nüni."
+        ],
+        "09:19": [
+            "S'isch churz vor zwänzg ab nüni.",
+            "S'isch fascht zwänzg ab nüni.",
+            "S'isch grad zwänzg ab nüni."
+        ],
+        "09:20": [
+            "S'isch Punkt zwänzg ab nüni.",
+            "S'isch genau zwänzg ab nüni.",
+            "S'isch zwänzg ab nüni."
+        ],
+        "09:21": ["S'isch churz nach zwänzg ab nüni."],
+        "09:22": ["S'isch churz nach zwänzg ab nüni."],
+        "09:23": [
+            "S'isch churz vor füüf for halbi zääni.",
+            "S'isch fascht füüf for halbi zääni.",
+            "S'isch grad füüf for halbi zääni."
+        ],
+        "09:24": [
+            "S'isch churz vor füüf for halbi zääni.",
+            "S'isch fascht füüf for halbi zääni.",
+            "S'isch grad füüf for halbi zääni."
+        ],
+        "09:25": [
+            "S'isch Punkt füüf for halbi zääni.",
+            "S'isch füüf for halbi zääni.",
+            "S'isch genau füüf for halbi zääni."
+        ],
+        "09:26": ["S'isch churz nach füüf for halbi zääni."],
+        "09:27": ["S'isch churz nach füüf for halbi zääni."],
+        "09:28": [
+            "S'isch churz vor halbi zääni.",
+            "S'isch fascht halbi zääni.",
+            "S'isch grad halbi zääni."
+        ],
+        "09:29": [
+            "S'isch churz vor halbi zääni.",
+            "S'isch fascht halbi zääni.",
+            "S'isch grad halbi zääni."
+        ],
+        "09:30": ["S'isch Punkt halbi zääni.", "S'isch genau halbi zääni.", "S'isch halbi zääni."],
+        "09:31": ["S'isch churz nach halbi zääni."],
+        "09:32": ["S'isch churz nach halbi zääni."],
+        "09:33": [
+            "S'isch churz vor füüf ab halbi zääni.",
+            "S'isch fascht füüf ab halbi zääni.",
+            "S'isch grad füüf ab halbi zääni."
+        ],
+        "09:34": [
+            "S'isch churz vor füüf ab halbi zääni.",
+            "S'isch fascht füüf ab halbi zääni.",
+            "S'isch grad füüf ab halbi zääni."
+        ],
+        "09:35": [
+            "S'isch Punkt füüf ab halbi zääni.",
+            "S'isch füüf ab halbi zääni.",
+            "S'isch genau füüf ab halbi zääni."
+        ],
+        "09:36": ["S'isch churz nach füüf ab halbi zääni."],
+        "09:37": ["S'isch churz nach füüf ab halbi zääni."],
+        "09:38": [
+            "S'isch churz vor zwänzg vor zääni.",
+            "S'isch fascht zwänzg vor zääni.",
+            "S'isch grad zwänzg vor zääni."
+        ],
+        "09:39": [
+            "S'isch churz vor zwänzg vor zääni.",
+            "S'isch fascht zwänzg vor zääni.",
+            "S'isch grad zwänzg vor zääni."
+        ],
+        "09:40": [
+            "S'isch Punkt zwänzg vor zääni.",
+            "S'isch genau zwänzg vor zääni.",
+            "S'isch zwänzg vor zääni."
+        ],
+        "09:41": ["S'isch churz nach zwänzg vor zääni."],
+        "09:42": ["S'isch churz nach zwänzg vor zääni."],
+        "09:43": [
+            "S'isch churz vor viertel vor zääni.",
+            "S'isch fascht viertel vor zääni.",
+            "S'isch grad viertel vor zääni."
+        ],
+        "09:44": [
+            "S'isch churz vor viertel vor zääni.",
+            "S'isch fascht viertel vor zääni.",
+            "S'isch grad viertel vor zääni."
+        ],
+        "09:45": [
+            "S'isch Punkt viertel vor zääni.",
+            "S'isch genau viertel vor zääni.",
+            "S'isch viertel vor zääni."
+        ],
+        "09:46": ["S'isch churz nach viertel vor zääni."],
+        "09:47": ["S'isch churz nach viertel vor zääni."],
+        "09:48": [
+            "S'isch churz vor zää vor zääni.",
+            "S'isch fascht zää vor zääni.",
+            "S'isch grad zää vor zääni."
+        ],
+        "09:49": [
+            "S'isch churz vor zää vor zääni.",
+            "S'isch fascht zää vor zääni.",
+            "S'isch grad zää vor zääni."
+        ],
+        "09:50": [
+            "S'isch Punkt zää vor zääni.",
+            "S'isch genau zää vor zääni.",
+            "S'isch zää vor zääni."
+        ],
+        "09:51": ["S'isch churz nach zää vor zääni."],
+        "09:52": ["S'isch churz nach zää vor zääni."],
+        "09:53": [
+            "S'isch churz vor füüf vor zääni.",
+            "S'isch fascht füüf vor zääni.",
+            "S'isch grad füüf vor zääni."
+        ],
+        "09:54": [
+            "S'isch churz vor füüf vor zääni.",
+            "S'isch fascht füüf vor zääni.",
+            "S'isch grad füüf vor zääni."
+        ],
+        "09:55": [
+            "S'isch Punkt füüf vor zääni.",
+            "S'isch füüf vor zääni.",
+            "S'isch genau füüf vor zääni."
+        ],
+        "09:56": ["S'isch churz nach füüf vor zääni."],
+        "09:57": ["S'isch churz nach füüf vor zääni."],
+        "09:58": ["S'isch churz vor zääni.", "S'isch fascht zääni.", "S'isch grad zääni."],
+        "09:59": ["S'isch churz vor zääni.", "S'isch fascht zääni.", "S'isch grad zääni."],
+        "10:00": ["S'isch Punkt zääni.", "S'isch genau zääni.", "S'isch zääni."],
+        "10:01": ["S'isch churz nach zääni."],
+        "10:02": ["S'isch churz nach zääni."],
+        "10:03": [
+            "S'isch churz vor füüf ab zääni.",
+            "S'isch fascht füüf ab zääni.",
+            "S'isch grad füüf ab zääni."
+        ],
+        "10:04": [
+            "S'isch churz vor füüf ab zääni.",
+            "S'isch fascht füüf ab zääni.",
+            "S'isch grad füüf ab zääni."
+        ],
+        "10:05": [
+            "S'isch Punkt füüf ab zääni.",
+            "S'isch füüf ab zääni.",
+            "S'isch genau füüf ab zääni."
+        ],
+        "10:06": ["S'isch churz nach füüf ab zääni."],
+        "10:07": ["S'isch churz nach füüf ab zääni."],
+        "10:08": [
+            "S'isch churz vor zää ab zääni.",
+            "S'isch fascht zää ab zääni.",
+            "S'isch grad zää ab zääni."
+        ],
+        "10:09": [
+            "S'isch churz vor zää ab zääni.",
+            "S'isch fascht zää ab zääni.",
+            "S'isch grad zää ab zääni."
+        ],
+        "10:10": [
+            "S'isch Punkt zää ab zääni.",
+            "S'isch genau zää ab zääni.",
+            "S'isch zää ab zääni."
+        ],
+        "10:11": ["S'isch churz nach zää ab zääni."],
+        "10:12": ["S'isch churz nach zää ab zääni."],
+        "10:13": [
+            "S'isch churz vor viertel ab zääni.",
+            "S'isch fascht viertel ab zääni.",
+            "S'isch grad viertel ab zääni."
+        ],
+        "10:14": [
+            "S'isch churz vor viertel ab zääni.",
+            "S'isch fascht viertel ab zääni.",
+            "S'isch grad viertel ab zääni."
+        ],
+        "10:15": [
+            "S'isch Punkt viertel ab zääni.",
+            "S'isch genau viertel ab zääni.",
+            "S'isch viertel ab zääni."
+        ],
+        "10:16": ["S'isch churz nach viertel ab zääni."],
+        "10:17": ["S'isch churz nach viertel ab zääni."],
+        "10:18": [
+            "S'isch churz vor zwänzg ab zääni.",
+            "S'isch fascht zwänzg ab zääni.",
+            "S'isch grad zwänzg ab zääni."
+        ],
+        "10:19": [
+            "S'isch churz vor zwänzg ab zääni.",
+            "S'isch fascht zwänzg ab zääni.",
+            "S'isch grad zwänzg ab zääni."
+        ],
+        "10:20": [
+            "S'isch Punkt zwänzg ab zääni.",
+            "S'isch genau zwänzg ab zääni.",
+            "S'isch zwänzg ab zääni."
+        ],
+        "10:21": ["S'isch churz nach zwänzg ab zääni."],
+        "10:22": ["S'isch churz nach zwänzg ab zääni."],
+        "10:23": [
+            "S'isch churz vor füüf for halbi elfi.",
+            "S'isch fascht füüf for halbi elfi.",
+            "S'isch grad füüf for halbi elfi."
+        ],
+        "10:24": [
+            "S'isch churz vor füüf for halbi elfi.",
+            "S'isch fascht füüf for halbi elfi.",
+            "S'isch grad füüf for halbi elfi."
+        ],
+        "10:25": [
+            "S'isch Punkt füüf for halbi elfi.",
+            "S'isch füüf for halbi elfi.",
+            "S'isch genau füüf for halbi elfi."
+        ],
+        "10:26": ["S'isch churz nach füüf for halbi elfi."],
+        "10:27": ["S'isch churz nach füüf for halbi elfi."],
+        "10:28": [
+            "S'isch churz vor halbi elfi.",
+            "S'isch fascht halbi elfi.",
+            "S'isch grad halbi elfi."
+        ],
+        "10:29": [
+            "S'isch churz vor halbi elfi.",
+            "S'isch fascht halbi elfi.",
+            "S'isch grad halbi elfi."
+        ],
+        "10:30": ["S'isch Punkt halbi elfi.", "S'isch genau halbi elfi.", "S'isch halbi elfi."],
+        "10:31": ["S'isch churz nach halbi elfi."],
+        "10:32": ["S'isch churz nach halbi elfi."],
+        "10:33": [
+            "S'isch churz vor füüf ab halbi elfi.",
+            "S'isch fascht füüf ab halbi elfi.",
+            "S'isch grad füüf ab halbi elfi."
+        ],
+        "10:34": [
+            "S'isch churz vor füüf ab halbi elfi.",
+            "S'isch fascht füüf ab halbi elfi.",
+            "S'isch grad füüf ab halbi elfi."
+        ],
+        "10:35": [
+            "S'isch Punkt füüf ab halbi elfi.",
+            "S'isch füüf ab halbi elfi.",
+            "S'isch genau füüf ab halbi elfi."
+        ],
+        "10:36": ["S'isch churz nach füüf ab halbi elfi."],
+        "10:37": ["S'isch churz nach füüf ab halbi elfi."],
+        "10:38": [
+            "S'isch churz vor zwänzg vor elfi.",
+            "S'isch fascht zwänzg vor elfi.",
+            "S'isch grad zwänzg vor elfi."
+        ],
+        "10:39": [
+            "S'isch churz vor zwänzg vor elfi.",
+            "S'isch fascht zwänzg vor elfi.",
+            "S'isch grad zwänzg vor elfi."
+        ],
+        "10:40": [
+            "S'isch Punkt zwänzg vor elfi.",
+            "S'isch genau zwänzg vor elfi.",
+            "S'isch zwänzg vor elfi."
+        ],
+        "10:41": ["S'isch churz nach zwänzg vor elfi."],
+        "10:42": ["S'isch churz nach zwänzg vor elfi."],
+        "10:43": [
+            "S'isch churz vor viertel vor elfi.",
+            "S'isch fascht viertel vor elfi.",
+            "S'isch grad viertel vor elfi."
+        ],
+        "10:44": [
+            "S'isch churz vor viertel vor elfi.",
+            "S'isch fascht viertel vor elfi.",
+            "S'isch grad viertel vor elfi."
+        ],
+        "10:45": [
+            "S'isch Punkt viertel vor elfi.",
+            "S'isch genau viertel vor elfi.",
+            "S'isch viertel vor elfi."
+        ],
+        "10:46": ["S'isch churz nach viertel vor elfi."],
+        "10:47": ["S'isch churz nach viertel vor elfi."],
+        "10:48": [
+            "S'isch churz vor zää vor elfi.",
+            "S'isch fascht zää vor elfi.",
+            "S'isch grad zää vor elfi."
+        ],
+        "10:49": [
+            "S'isch churz vor zää vor elfi.",
+            "S'isch fascht zää vor elfi.",
+            "S'isch grad zää vor elfi."
+        ],
+        "10:50": [
+            "S'isch Punkt zää vor elfi.",
+            "S'isch genau zää vor elfi.",
+            "S'isch zää vor elfi."
+        ],
+        "10:51": ["S'isch churz nach zää vor elfi."],
+        "10:52": ["S'isch churz nach zää vor elfi."],
+        "10:53": [
+            "S'isch churz vor füüf vor elfi.",
+            "S'isch fascht füüf vor elfi.",
+            "S'isch grad füüf vor elfi."
+        ],
+        "10:54": [
+            "S'isch churz vor füüf vor elfi.",
+            "S'isch fascht füüf vor elfi.",
+            "S'isch grad füüf vor elfi."
+        ],
+        "10:55": [
+            "S'isch Punkt füüf vor elfi.",
+            "S'isch füüf vor elfi.",
+            "S'isch genau füüf vor elfi."
+        ],
+        "10:56": ["S'isch churz nach füüf vor elfi."],
+        "10:57": ["S'isch churz nach füüf vor elfi."],
+        "10:58": ["S'isch churz vor elfi.", "S'isch fascht elfi.", "S'isch grad elfi."],
+        "10:59": ["S'isch churz vor elfi.", "S'isch fascht elfi.", "S'isch grad elfi."],
+        "11:00": ["S'isch Punkt elfi.", "S'isch elfi.", "S'isch genau elfi."],
+        "11:01": ["S'isch churz nach elfi."],
+        "11:02": ["S'isch churz nach elfi."],
+        "11:03": [
+            "S'isch churz vor füüf ab elfi.",
+            "S'isch fascht füüf ab elfi.",
+            "S'isch grad füüf ab elfi."
+        ],
+        "11:04": [
+            "S'isch churz vor füüf ab elfi.",
+            "S'isch fascht füüf ab elfi.",
+            "S'isch grad füüf ab elfi."
+        ],
+        "11:05": [
+            "S'isch Punkt füüf ab elfi.",
+            "S'isch füüf ab elfi.",
+            "S'isch genau füüf ab elfi."
+        ],
+        "11:06": ["S'isch churz nach füüf ab elfi."],
+        "11:07": ["S'isch churz nach füüf ab elfi."],
+        "11:08": [
+            "S'isch churz vor zää ab elfi.",
+            "S'isch fascht zää ab elfi.",
+            "S'isch grad zää ab elfi."
+        ],
+        "11:09": [
+            "S'isch churz vor zää ab elfi.",
+            "S'isch fascht zää ab elfi.",
+            "S'isch grad zää ab elfi."
+        ],
+        "11:10": ["S'isch Punkt zää ab elfi.", "S'isch genau zää ab elfi.", "S'isch zää ab elfi."],
+        "11:11": ["S'isch churz nach zää ab elfi."],
+        "11:12": ["S'isch churz nach zää ab elfi."],
+        "11:13": [
+            "S'isch churz vor viertel ab elfi.",
+            "S'isch fascht viertel ab elfi.",
+            "S'isch grad viertel ab elfi."
+        ],
+        "11:14": [
+            "S'isch churz vor viertel ab elfi.",
+            "S'isch fascht viertel ab elfi.",
+            "S'isch grad viertel ab elfi."
+        ],
+        "11:15": [
+            "S'isch Punkt viertel ab elfi.",
+            "S'isch genau viertel ab elfi.",
+            "S'isch viertel ab elfi."
+        ],
+        "11:16": ["S'isch churz nach viertel ab elfi."],
+        "11:17": ["S'isch churz nach viertel ab elfi."],
+        "11:18": [
+            "S'isch churz vor zwänzg ab elfi.",
+            "S'isch fascht zwänzg ab elfi.",
+            "S'isch grad zwänzg ab elfi."
+        ],
+        "11:19": [
+            "S'isch churz vor zwänzg ab elfi.",
+            "S'isch fascht zwänzg ab elfi.",
+            "S'isch grad zwänzg ab elfi."
+        ],
+        "11:20": [
+            "S'isch Punkt zwänzg ab elfi.",
+            "S'isch genau zwänzg ab elfi.",
+            "S'isch zwänzg ab elfi."
+        ],
+        "11:21": ["S'isch churz nach zwänzg ab elfi."],
+        "11:22": ["S'isch churz nach zwänzg ab elfi."],
+        "11:23": [
+            "S'isch churz vor füüf for halbi zwölfi.",
+            "S'isch fascht füüf for halbi zwölfi.",
+            "S'isch grad füüf for halbi zwölfi."
+        ],
+        "11:24": [
+            "S'isch churz vor füüf for halbi zwölfi.",
+            "S'isch fascht füüf for halbi zwölfi.",
+            "S'isch grad füüf for halbi zwölfi."
+        ],
+        "11:25": [
+            "S'isch Punkt füüf for halbi zwölfi.",
+            "S'isch füüf for halbi zwölfi.",
+            "S'isch genau füüf for halbi zwölfi."
+        ],
+        "11:26": ["S'isch churz nach füüf for halbi zwölfi."],
+        "11:27": ["S'isch churz nach füüf for halbi zwölfi."],
+        "11:28": [
+            "S'isch churz vor halbi zwölfi.",
+            "S'isch fascht halbi zwölfi.",
+            "S'isch grad halbi zwölfi."
+        ],
+        "11:29": [
+            "S'isch churz vor halbi zwölfi.",
+            "S'isch fascht halbi zwölfi.",
+            "S'isch grad halbi zwölfi."
+        ],
+        "11:30": [
+            "S'isch Punkt halbi zwölfi.",
+            "S'isch genau halbi zwölfi.",
+            "S'isch halbi zwölfi."
+        ],
+        "11:31": ["S'isch churz nach halbi zwölfi."],
+        "11:32": ["S'isch churz nach halbi zwölfi."],
+        "11:33": [
+            "S'isch churz vor füüf ab halbi zwölfi.",
+            "S'isch fascht füüf ab halbi zwölfi.",
+            "S'isch grad füüf ab halbi zwölfi."
+        ],
+        "11:34": [
+            "S'isch churz vor füüf ab halbi zwölfi.",
+            "S'isch fascht füüf ab halbi zwölfi.",
+            "S'isch grad füüf ab halbi zwölfi."
+        ],
+        "11:35": [
+            "S'isch Punkt füüf ab halbi zwölfi.",
+            "S'isch füüf ab halbi zwölfi.",
+            "S'isch genau füüf ab halbi zwölfi."
+        ],
+        "11:36": ["S'isch churz nach füüf ab halbi zwölfi."],
+        "11:37": ["S'isch churz nach füüf ab halbi zwölfi."],
+        "11:38": [
+            "S'isch churz vor zwänzg vor zwölfi.",
+            "S'isch fascht zwänzg vor zwölfi.",
+            "S'isch grad zwänzg vor zwölfi."
+        ],
+        "11:39": [
+            "S'isch churz vor zwänzg vor zwölfi.",
+            "S'isch fascht zwänzg vor zwölfi.",
+            "S'isch grad zwänzg vor zwölfi."
+        ],
+        "11:40": [
+            "S'isch Punkt zwänzg vor zwölfi.",
+            "S'isch genau zwänzg vor zwölfi.",
+            "S'isch zwänzg vor zwölfi."
+        ],
+        "11:41": ["S'isch churz nach zwänzg vor zwölfi."],
+        "11:42": ["S'isch churz nach zwänzg vor zwölfi."],
+        "11:43": [
+            "S'isch churz vor viertel vor zwölfi.",
+            "S'isch fascht viertel vor zwölfi.",
+            "S'isch grad viertel vor zwölfi."
+        ],
+        "11:44": [
+            "S'isch churz vor viertel vor zwölfi.",
+            "S'isch fascht viertel vor zwölfi.",
+            "S'isch grad viertel vor zwölfi."
+        ],
+        "11:45": [
+            "S'isch Punkt viertel vor zwölfi.",
+            "S'isch genau viertel vor zwölfi.",
+            "S'isch viertel vor zwölfi."
+        ],
+        "11:46": ["S'isch churz nach viertel vor zwölfi."],
+        "11:47": ["S'isch churz nach viertel vor zwölfi."],
+        "11:48": [
+            "S'isch churz vor zää vor zwölfi.",
+            "S'isch fascht zää vor zwölfi.",
+            "S'isch grad zää vor zwölfi."
+        ],
+        "11:49": [
+            "S'isch churz vor zää vor zwölfi.",
+            "S'isch fascht zää vor zwölfi.",
+            "S'isch grad zää vor zwölfi."
+        ],
+        "11:50": [
+            "S'isch Punkt zää vor zwölfi.",
+            "S'isch genau zää vor zwölfi.",
+            "S'isch zää vor zwölfi."
+        ],
+        "11:51": ["S'isch churz nach zää vor zwölfi."],
+        "11:52": ["S'isch churz nach zää vor zwölfi."],
+        "11:53": [
+            "S'isch churz vor füüf vor zwölfi.",
+            "S'isch fascht füüf vor zwölfi.",
+            "S'isch grad füüf vor zwölfi."
+        ],
+        "11:54": [
+            "S'isch churz vor füüf vor zwölfi.",
+            "S'isch fascht füüf vor zwölfi.",
+            "S'isch grad füüf vor zwölfi."
+        ],
+        "11:55": [
+            "S'isch Punkt füüf vor zwölfi.",
+            "S'isch füüf vor zwölfi.",
+            "S'isch genau füüf vor zwölfi."
+        ],
+        "11:56": ["S'isch churz nach füüf vor zwölfi."],
+        "11:57": ["S'isch churz nach füüf vor zwölfi."],
+        "11:58": ["S'isch churz vor zwölfi.", "S'isch fascht zwölfi.", "S'isch grad zwölfi."],
+        "11:59": ["S'isch churz vor zwölfi.", "S'isch fascht zwölfi.", "S'isch grad zwölfi."],
+        "12:00": ["S'isch Punkt zwölfi.", "S'isch genau zwölfi.", "S'isch zwölfi."],
+        "12:01": ["S'isch churz nach zwölfi."],
+        "12:02": ["S'isch churz nach zwölfi."],
+        "12:03": [
+            "S'isch churz vor füüf ab zwölfi.",
+            "S'isch fascht füüf ab zwölfi.",
+            "S'isch grad füüf ab zwölfi."
+        ],
+        "12:04": [
+            "S'isch churz vor füüf ab zwölfi.",
+            "S'isch fascht füüf ab zwölfi.",
+            "S'isch grad füüf ab zwölfi."
+        ],
+        "12:05": [
+            "S'isch Punkt füüf ab zwölfi.",
+            "S'isch füüf ab zwölfi.",
+            "S'isch genau füüf ab zwölfi."
+        ],
+        "12:06": ["S'isch churz nach füüf ab zwölfi."],
+        "12:07": ["S'isch churz nach füüf ab zwölfi."],
+        "12:08": [
+            "S'isch churz vor zää ab zwölfi.",
+            "S'isch fascht zää ab zwölfi.",
+            "S'isch grad zää ab zwölfi."
+        ],
+        "12:09": [
+            "S'isch churz vor zää ab zwölfi.",
+            "S'isch fascht zää ab zwölfi.",
+            "S'isch grad zää ab zwölfi."
+        ],
+        "12:10": [
+            "S'isch Punkt zää ab zwölfi.",
+            "S'isch genau zää ab zwölfi.",
+            "S'isch zää ab zwölfi."
+        ],
+        "12:11": ["S'isch churz nach zää ab zwölfi."],
+        "12:12": ["S'isch churz nach zää ab zwölfi."],
+        "12:13": [
+            "S'isch churz vor viertel ab zwölfi.",
+            "S'isch fascht viertel ab zwölfi.",
+            "S'isch grad viertel ab zwölfi."
+        ],
+        "12:14": [
+            "S'isch churz vor viertel ab zwölfi.",
+            "S'isch fascht viertel ab zwölfi.",
+            "S'isch grad viertel ab zwölfi."
+        ],
+        "12:15": [
+            "S'isch Punkt viertel ab zwölfi.",
+            "S'isch genau viertel ab zwölfi.",
+            "S'isch viertel ab zwölfi."
+        ],
+        "12:16": ["S'isch churz nach viertel ab zwölfi."],
+        "12:17": ["S'isch churz nach viertel ab zwölfi."],
+        "12:18": [
+            "S'isch churz vor zwänzg ab zwölfi.",
+            "S'isch fascht zwänzg ab zwölfi.",
+            "S'isch grad zwänzg ab zwölfi."
+        ],
+        "12:19": [
+            "S'isch churz vor zwänzg ab zwölfi.",
+            "S'isch fascht zwänzg ab zwölfi.",
+            "S'isch grad zwänzg ab zwölfi."
+        ],
+        "12:20": [
+            "S'isch Punkt zwänzg ab zwölfi.",
+            "S'isch genau zwänzg ab zwölfi.",
+            "S'isch zwänzg ab zwölfi."
+        ],
+        "12:21": ["S'isch churz nach zwänzg ab zwölfi."],
+        "12:22": ["S'isch churz nach zwänzg ab zwölfi."],
+        "12:23": [
+            "S'isch churz vor füüf for halbi eis.",
+            "S'isch fascht füüf for halbi eis.",
+            "S'isch grad füüf for halbi eis."
+        ],
+        "12:24": [
+            "S'isch churz vor füüf for halbi eis.",
+            "S'isch fascht füüf for halbi eis.",
+            "S'isch grad füüf for halbi eis."
+        ],
+        "12:25": [
+            "S'isch Punkt füüf for halbi eis.",
+            "S'isch füüf for halbi eis.",
+            "S'isch genau füüf for halbi eis."
+        ],
+        "12:26": ["S'isch churz nach füüf for halbi eis."],
+        "12:27": ["S'isch churz nach füüf for halbi eis."],
+        "12:28": [
+            "S'isch churz vor halbi eis.",
+            "S'isch fascht halbi eis.",
+            "S'isch grad halbi eis."
+        ],
+        "12:29": [
+            "S'isch churz vor halbi eis.",
+            "S'isch fascht halbi eis.",
+            "S'isch grad halbi eis."
+        ],
+        "12:30": ["S'isch Punkt halbi eis.", "S'isch genau halbi eis.", "S'isch halbi eis."],
+        "12:31": ["S'isch churz nach halbi eis."],
+        "12:32": ["S'isch churz nach halbi eis."],
+        "12:33": [
+            "S'isch churz vor füüf ab halbi eis.",
+            "S'isch fascht füüf ab halbi eis.",
+            "S'isch grad füüf ab halbi eis."
+        ],
+        "12:34": [
+            "S'isch churz vor füüf ab halbi eis.",
+            "S'isch fascht füüf ab halbi eis.",
+            "S'isch grad füüf ab halbi eis."
+        ],
+        "12:35": [
+            "S'isch Punkt füüf ab halbi eis.",
+            "S'isch füüf ab halbi eis.",
+            "S'isch genau füüf ab halbi eis."
+        ],
+        "12:36": ["S'isch churz nach füüf ab halbi eis."],
+        "12:37": ["S'isch churz nach füüf ab halbi eis."],
+        "12:38": [
+            "S'isch churz vor zwänzg vor eis.",
+            "S'isch fascht zwänzg vor eis.",
+            "S'isch grad zwänzg vor eis."
+        ],
+        "12:39": [
+            "S'isch churz vor zwänzg vor eis.",
+            "S'isch fascht zwänzg vor eis.",
+            "S'isch grad zwänzg vor eis."
+        ],
+        "12:40": [
+            "S'isch Punkt zwänzg vor eis.",
+            "S'isch genau zwänzg vor eis.",
+            "S'isch zwänzg vor eis."
+        ],
+        "12:41": ["S'isch churz nach zwänzg vor eis."],
+        "12:42": ["S'isch churz nach zwänzg vor eis."],
+        "12:43": [
+            "S'isch churz vor viertel vor eis.",
+            "S'isch fascht viertel vor eis.",
+            "S'isch grad viertel vor eis."
+        ],
+        "12:44": [
+            "S'isch churz vor viertel vor eis.",
+            "S'isch fascht viertel vor eis.",
+            "S'isch grad viertel vor eis."
+        ],
+        "12:45": [
+            "S'isch Punkt viertel vor eis.",
+            "S'isch genau viertel vor eis.",
+            "S'isch viertel vor eis."
+        ],
+        "12:46": ["S'isch churz nach viertel vor eis."],
+        "12:47": ["S'isch churz nach viertel vor eis."],
+        "12:48": [
+            "S'isch churz vor zää vor eis.",
+            "S'isch fascht zää vor eis.",
+            "S'isch grad zää vor eis."
+        ],
+        "12:49": [
+            "S'isch churz vor zää vor eis.",
+            "S'isch fascht zää vor eis.",
+            "S'isch grad zää vor eis."
+        ],
+        "12:50": ["S'isch Punkt zää vor eis.", "S'isch genau zää vor eis.", "S'isch zää vor eis."],
+        "12:51": ["S'isch churz nach zää vor eis."],
+        "12:52": ["S'isch churz nach zää vor eis."],
+        "12:53": [
+            "S'isch churz vor füüf vor eis.",
+            "S'isch fascht füüf vor eis.",
+            "S'isch grad füüf vor eis."
+        ],
+        "12:54": [
+            "S'isch churz vor füüf vor eis.",
+            "S'isch fascht füüf vor eis.",
+            "S'isch grad füüf vor eis."
+        ],
+        "12:55": [
+            "S'isch Punkt füüf vor eis.",
+            "S'isch füüf vor eis.",
+            "S'isch genau füüf vor eis."
+        ],
+        "12:56": ["S'isch churz nach füüf vor eis."],
+        "12:57": ["S'isch churz nach füüf vor eis."],
+        "12:58": ["S'isch churz vor eis.", "S'isch fascht eis.", "S'isch grad eis."],
+        "12:59": ["S'isch churz vor eis.", "S'isch fascht eis.", "S'isch grad eis."],
+        "13:00": ["S'isch Punkt eis.", "S'isch eis.", "S'isch genau eis."],
+        "13:01": ["S'isch churz nach eis."],
+        "13:02": ["S'isch churz nach eis."],
+        "13:03": [
+            "S'isch churz vor füüf ab eis.",
+            "S'isch fascht füüf ab eis.",
+            "S'isch grad füüf ab eis."
+        ],
+        "13:04": [
+            "S'isch churz vor füüf ab eis.",
+            "S'isch fascht füüf ab eis.",
+            "S'isch grad füüf ab eis."
+        ],
+        "13:05": ["S'isch Punkt füüf ab eis.", "S'isch füüf ab eis.", "S'isch genau füüf ab eis."],
+        "13:06": ["S'isch churz nach füüf ab eis."],
+        "13:07": ["S'isch churz nach füüf ab eis."],
+        "13:08": [
+            "S'isch churz vor zää ab eis.",
+            "S'isch fascht zää ab eis.",
+            "S'isch grad zää ab eis."
+        ],
+        "13:09": [
+            "S'isch churz vor zää ab eis.",
+            "S'isch fascht zää ab eis.",
+            "S'isch grad zää ab eis."
+        ],
+        "13:10": ["S'isch Punkt zää ab eis.", "S'isch genau zää ab eis.", "S'isch zää ab eis."],
+        "13:11": ["S'isch churz nach zää ab eis."],
+        "13:12": ["S'isch churz nach zää ab eis."],
+        "13:13": [
+            "S'isch churz vor viertel ab eis.",
+            "S'isch fascht viertel ab eis.",
+            "S'isch grad viertel ab eis."
+        ],
+        "13:14": [
+            "S'isch churz vor viertel ab eis.",
+            "S'isch fascht viertel ab eis.",
+            "S'isch grad viertel ab eis."
+        ],
+        "13:15": [
+            "S'isch Punkt viertel ab eis.",
+            "S'isch genau viertel ab eis.",
+            "S'isch viertel ab eis."
+        ],
+        "13:16": ["S'isch churz nach viertel ab eis."],
+        "13:17": ["S'isch churz nach viertel ab eis."],
+        "13:18": [
+            "S'isch churz vor zwänzg ab eis.",
+            "S'isch fascht zwänzg ab eis.",
+            "S'isch grad zwänzg ab eis."
+        ],
+        "13:19": [
+            "S'isch churz vor zwänzg ab eis.",
+            "S'isch fascht zwänzg ab eis.",
+            "S'isch grad zwänzg ab eis."
+        ],
+        "13:20": [
+            "S'isch Punkt zwänzg ab eis.",
+            "S'isch genau zwänzg ab eis.",
+            "S'isch zwänzg ab eis."
+        ],
+        "13:21": ["S'isch churz nach zwänzg ab eis."],
+        "13:22": ["S'isch churz nach zwänzg ab eis."],
+        "13:23": [
+            "S'isch churz vor füüf for halbi zwei.",
+            "S'isch fascht füüf for halbi zwei.",
+            "S'isch grad füüf for halbi zwei."
+        ],
+        "13:24": [
+            "S'isch churz vor füüf for halbi zwei.",
+            "S'isch fascht füüf for halbi zwei.",
+            "S'isch grad füüf for halbi zwei."
+        ],
+        "13:25": [
+            "S'isch Punkt füüf for halbi zwei.",
+            "S'isch füüf for halbi zwei.",
+            "S'isch genau füüf for halbi zwei."
+        ],
+        "13:26": ["S'isch churz nach füüf for halbi zwei."],
+        "13:27": ["S'isch churz nach füüf for halbi zwei."],
+        "13:28": [
+            "S'isch churz vor halbi zwei.",
+            "S'isch fascht halbi zwei.",
+            "S'isch grad halbi zwei."
+        ],
+        "13:29": [
+            "S'isch churz vor halbi zwei.",
+            "S'isch fascht halbi zwei.",
+            "S'isch grad halbi zwei."
+        ],
+        "13:30": ["S'isch Punkt halbi zwei.", "S'isch genau halbi zwei.", "S'isch halbi zwei."],
+        "13:31": ["S'isch churz nach halbi zwei."],
+        "13:32": ["S'isch churz nach halbi zwei."],
+        "13:33": [
+            "S'isch churz vor füüf ab halbi zwei.",
+            "S'isch fascht füüf ab halbi zwei.",
+            "S'isch grad füüf ab halbi zwei."
+        ],
+        "13:34": [
+            "S'isch churz vor füüf ab halbi zwei.",
+            "S'isch fascht füüf ab halbi zwei.",
+            "S'isch grad füüf ab halbi zwei."
+        ],
+        "13:35": [
+            "S'isch Punkt füüf ab halbi zwei.",
+            "S'isch füüf ab halbi zwei.",
+            "S'isch genau füüf ab halbi zwei."
+        ],
+        "13:36": ["S'isch churz nach füüf ab halbi zwei."],
+        "13:37": ["S'isch churz nach füüf ab halbi zwei."],
+        "13:38": [
+            "S'isch churz vor zwänzg vor zwei.",
+            "S'isch fascht zwänzg vor zwei.",
+            "S'isch grad zwänzg vor zwei."
+        ],
+        "13:39": [
+            "S'isch churz vor zwänzg vor zwei.",
+            "S'isch fascht zwänzg vor zwei.",
+            "S'isch grad zwänzg vor zwei."
+        ],
+        "13:40": [
+            "S'isch Punkt zwänzg vor zwei.",
+            "S'isch genau zwänzg vor zwei.",
+            "S'isch zwänzg vor zwei."
+        ],
+        "13:41": ["S'isch churz nach zwänzg vor zwei."],
+        "13:42": ["S'isch churz nach zwänzg vor zwei."],
+        "13:43": [
+            "S'isch churz vor viertel vor zwei.",
+            "S'isch fascht viertel vor zwei.",
+            "S'isch grad viertel vor zwei."
+        ],
+        "13:44": [
+            "S'isch churz vor viertel vor zwei.",
+            "S'isch fascht viertel vor zwei.",
+            "S'isch grad viertel vor zwei."
+        ],
+        "13:45": [
+            "S'isch Punkt viertel vor zwei.",
+            "S'isch genau viertel vor zwei.",
+            "S'isch viertel vor zwei."
+        ],
+        "13:46": ["S'isch churz nach viertel vor zwei."],
+        "13:47": ["S'isch churz nach viertel vor zwei."],
+        "13:48": [
+            "S'isch churz vor zää vor zwei.",
+            "S'isch fascht zää vor zwei.",
+            "S'isch grad zää vor zwei."
+        ],
+        "13:49": [
+            "S'isch churz vor zää vor zwei.",
+            "S'isch fascht zää vor zwei.",
+            "S'isch grad zää vor zwei."
+        ],
+        "13:50": [
+            "S'isch Punkt zää vor zwei.",
+            "S'isch genau zää vor zwei.",
+            "S'isch zää vor zwei."
+        ],
+        "13:51": ["S'isch churz nach zää vor zwei."],
+        "13:52": ["S'isch churz nach zää vor zwei."],
+        "13:53": [
+            "S'isch churz vor füüf vor zwei.",
+            "S'isch fascht füüf vor zwei.",
+            "S'isch grad füüf vor zwei."
+        ],
+        "13:54": [
+            "S'isch churz vor füüf vor zwei.",
+            "S'isch fascht füüf vor zwei.",
+            "S'isch grad füüf vor zwei."
+        ],
+        "13:55": [
+            "S'isch Punkt füüf vor zwei.",
+            "S'isch füüf vor zwei.",
+            "S'isch genau füüf vor zwei."
+        ],
+        "13:56": ["S'isch churz nach füüf vor zwei."],
+        "13:57": ["S'isch churz nach füüf vor zwei."],
+        "13:58": ["S'isch churz vor zwei.", "S'isch fascht zwei.", "S'isch grad zwei."],
+        "13:59": ["S'isch churz vor zwei.", "S'isch fascht zwei.", "S'isch grad zwei."],
+        "14:00": ["S'isch Punkt zwei.", "S'isch genau zwei.", "S'isch zwei."],
+        "14:01": ["S'isch churz nach zwei."],
+        "14:02": ["S'isch churz nach zwei."],
+        "14:03": [
+            "S'isch churz vor füüf ab zwei.",
+            "S'isch fascht füüf ab zwei.",
+            "S'isch grad füüf ab zwei."
+        ],
+        "14:04": [
+            "S'isch churz vor füüf ab zwei.",
+            "S'isch fascht füüf ab zwei.",
+            "S'isch grad füüf ab zwei."
+        ],
+        "14:05": [
+            "S'isch Punkt füüf ab zwei.",
+            "S'isch füüf ab zwei.",
+            "S'isch genau füüf ab zwei."
+        ],
+        "14:06": ["S'isch churz nach füüf ab zwei."],
+        "14:07": ["S'isch churz nach füüf ab zwei."],
+        "14:08": [
+            "S'isch churz vor zää ab zwei.",
+            "S'isch fascht zää ab zwei.",
+            "S'isch grad zää ab zwei."
+        ],
+        "14:09": [
+            "S'isch churz vor zää ab zwei.",
+            "S'isch fascht zää ab zwei.",
+            "S'isch grad zää ab zwei."
+        ],
+        "14:10": ["S'isch Punkt zää ab zwei.", "S'isch genau zää ab zwei.", "S'isch zää ab zwei."],
+        "14:11": ["S'isch churz nach zää ab zwei."],
+        "14:12": ["S'isch churz nach zää ab zwei."],
+        "14:13": [
+            "S'isch churz vor viertel ab zwei.",
+            "S'isch fascht viertel ab zwei.",
+            "S'isch grad viertel ab zwei."
+        ],
+        "14:14": [
+            "S'isch churz vor viertel ab zwei.",
+            "S'isch fascht viertel ab zwei.",
+            "S'isch grad viertel ab zwei."
+        ],
+        "14:15": [
+            "S'isch Punkt viertel ab zwei.",
+            "S'isch genau viertel ab zwei.",
+            "S'isch viertel ab zwei."
+        ],
+        "14:16": ["S'isch churz nach viertel ab zwei."],
+        "14:17": ["S'isch churz nach viertel ab zwei."],
+        "14:18": [
+            "S'isch churz vor zwänzg ab zwei.",
+            "S'isch fascht zwänzg ab zwei.",
+            "S'isch grad zwänzg ab zwei."
+        ],
+        "14:19": [
+            "S'isch churz vor zwänzg ab zwei.",
+            "S'isch fascht zwänzg ab zwei.",
+            "S'isch grad zwänzg ab zwei."
+        ],
+        "14:20": [
+            "S'isch Punkt zwänzg ab zwei.",
+            "S'isch genau zwänzg ab zwei.",
+            "S'isch zwänzg ab zwei."
+        ],
+        "14:21": ["S'isch churz nach zwänzg ab zwei."],
+        "14:22": ["S'isch churz nach zwänzg ab zwei."],
+        "14:23": [
+            "S'isch churz vor füüf for halbi drüü.",
+            "S'isch fascht füüf for halbi drüü.",
+            "S'isch grad füüf for halbi drüü."
+        ],
+        "14:24": [
+            "S'isch churz vor füüf for halbi drüü.",
+            "S'isch fascht füüf for halbi drüü.",
+            "S'isch grad füüf for halbi drüü."
+        ],
+        "14:25": [
+            "S'isch Punkt füüf for halbi drüü.",
+            "S'isch füüf for halbi drüü.",
+            "S'isch genau füüf for halbi drüü."
+        ],
+        "14:26": ["S'isch churz nach füüf for halbi drüü."],
+        "14:27": ["S'isch churz nach füüf for halbi drüü."],
+        "14:28": [
+            "S'isch churz vor halbi drüü.",
+            "S'isch fascht halbi drüü.",
+            "S'isch grad halbi drüü."
+        ],
+        "14:29": [
+            "S'isch churz vor halbi drüü.",
+            "S'isch fascht halbi drüü.",
+            "S'isch grad halbi drüü."
+        ],
+        "14:30": ["S'isch Punkt halbi drüü.", "S'isch genau halbi drüü.", "S'isch halbi drüü."],
+        "14:31": ["S'isch churz nach halbi drüü."],
+        "14:32": ["S'isch churz nach halbi drüü."],
+        "14:33": [
+            "S'isch churz vor füüf ab halbi drüü.",
+            "S'isch fascht füüf ab halbi drüü.",
+            "S'isch grad füüf ab halbi drüü."
+        ],
+        "14:34": [
+            "S'isch churz vor füüf ab halbi drüü.",
+            "S'isch fascht füüf ab halbi drüü.",
+            "S'isch grad füüf ab halbi drüü."
+        ],
+        "14:35": [
+            "S'isch Punkt füüf ab halbi drüü.",
+            "S'isch füüf ab halbi drüü.",
+            "S'isch genau füüf ab halbi drüü."
+        ],
+        "14:36": ["S'isch churz nach füüf ab halbi drüü."],
+        "14:37": ["S'isch churz nach füüf ab halbi drüü."],
+        "14:38": [
+            "S'isch churz vor zwänzg vor drüü.",
+            "S'isch fascht zwänzg vor drüü.",
+            "S'isch grad zwänzg vor drüü."
+        ],
+        "14:39": [
+            "S'isch churz vor zwänzg vor drüü.",
+            "S'isch fascht zwänzg vor drüü.",
+            "S'isch grad zwänzg vor drüü."
+        ],
+        "14:40": [
+            "S'isch Punkt zwänzg vor drüü.",
+            "S'isch genau zwänzg vor drüü.",
+            "S'isch zwänzg vor drüü."
+        ],
+        "14:41": ["S'isch churz nach zwänzg vor drüü."],
+        "14:42": ["S'isch churz nach zwänzg vor drüü."],
+        "14:43": [
+            "S'isch churz vor viertel vor drüü.",
+            "S'isch fascht viertel vor drüü.",
+            "S'isch grad viertel vor drüü."
+        ],
+        "14:44": [
+            "S'isch churz vor viertel vor drüü.",
+            "S'isch fascht viertel vor drüü.",
+            "S'isch grad viertel vor drüü."
+        ],
+        "14:45": [
+            "S'isch Punkt viertel vor drüü.",
+            "S'isch genau viertel vor drüü.",
+            "S'isch viertel vor drüü."
+        ],
+        "14:46": ["S'isch churz nach viertel vor drüü."],
+        "14:47": ["S'isch churz nach viertel vor drüü."],
+        "14:48": [
+            "S'isch churz vor zää vor drüü.",
+            "S'isch fascht zää vor drüü.",
+            "S'isch grad zää vor drüü."
+        ],
+        "14:49": [
+            "S'isch churz vor zää vor drüü.",
+            "S'isch fascht zää vor drüü.",
+            "S'isch grad zää vor drüü."
+        ],
+        "14:50": [
+            "S'isch Punkt zää vor drüü.",
+            "S'isch genau zää vor drüü.",
+            "S'isch zää vor drüü."
+        ],
+        "14:51": ["S'isch churz nach zää vor drüü."],
+        "14:52": ["S'isch churz nach zää vor drüü."],
+        "14:53": [
+            "S'isch churz vor füüf vor drüü.",
+            "S'isch fascht füüf vor drüü.",
+            "S'isch grad füüf vor drüü."
+        ],
+        "14:54": [
+            "S'isch churz vor füüf vor drüü.",
+            "S'isch fascht füüf vor drüü.",
+            "S'isch grad füüf vor drüü."
+        ],
+        "14:55": [
+            "S'isch Punkt füüf vor drüü.",
+            "S'isch füüf vor drüü.",
+            "S'isch genau füüf vor drüü."
+        ],
+        "14:56": ["S'isch churz nach füüf vor drüü."],
+        "14:57": ["S'isch churz nach füüf vor drüü."],
+        "14:58": ["S'isch churz vor drüü.", "S'isch fascht drüü.", "S'isch grad drüü."],
+        "14:59": ["S'isch churz vor drüü.", "S'isch fascht drüü.", "S'isch grad drüü."],
+        "15:00": ["S'isch Punkt drüü.", "S'isch drüü.", "S'isch genau drüü."],
+        "15:01": ["S'isch churz nach drüü."],
+        "15:02": ["S'isch churz nach drüü."],
+        "15:03": [
+            "S'isch churz vor füüf ab drüü.",
+            "S'isch fascht füüf ab drüü.",
+            "S'isch grad füüf ab drüü."
+        ],
+        "15:04": [
+            "S'isch churz vor füüf ab drüü.",
+            "S'isch fascht füüf ab drüü.",
+            "S'isch grad füüf ab drüü."
+        ],
+        "15:05": [
+            "S'isch Punkt füüf ab drüü.",
+            "S'isch füüf ab drüü.",
+            "S'isch genau füüf ab drüü."
+        ],
+        "15:06": ["S'isch churz nach füüf ab drüü."],
+        "15:07": ["S'isch churz nach füüf ab drüü."],
+        "15:08": [
+            "S'isch churz vor zää ab drüü.",
+            "S'isch fascht zää ab drüü.",
+            "S'isch grad zää ab drüü."
+        ],
+        "15:09": [
+            "S'isch churz vor zää ab drüü.",
+            "S'isch fascht zää ab drüü.",
+            "S'isch grad zää ab drüü."
+        ],
+        "15:10": ["S'isch Punkt zää ab drüü.", "S'isch genau zää ab drüü.", "S'isch zää ab drüü."],
+        "15:11": ["S'isch churz nach zää ab drüü."],
+        "15:12": ["S'isch churz nach zää ab drüü."],
+        "15:13": [
+            "S'isch churz vor viertel ab drüü.",
+            "S'isch fascht viertel ab drüü.",
+            "S'isch grad viertel ab drüü."
+        ],
+        "15:14": [
+            "S'isch churz vor viertel ab drüü.",
+            "S'isch fascht viertel ab drüü.",
+            "S'isch grad viertel ab drüü."
+        ],
+        "15:15": [
+            "S'isch Punkt viertel ab drüü.",
+            "S'isch genau viertel ab drüü.",
+            "S'isch viertel ab drüü."
+        ],
+        "15:16": ["S'isch churz nach viertel ab drüü."],
+        "15:17": ["S'isch churz nach viertel ab drüü."],
+        "15:18": [
+            "S'isch churz vor zwänzg ab drüü.",
+            "S'isch fascht zwänzg ab drüü.",
+            "S'isch grad zwänzg ab drüü."
+        ],
+        "15:19": [
+            "S'isch churz vor zwänzg ab drüü.",
+            "S'isch fascht zwänzg ab drüü.",
+            "S'isch grad zwänzg ab drüü."
+        ],
+        "15:20": [
+            "S'isch Punkt zwänzg ab drüü.",
+            "S'isch genau zwänzg ab drüü.",
+            "S'isch zwänzg ab drüü."
+        ],
+        "15:21": ["S'isch churz nach zwänzg ab drüü."],
+        "15:22": ["S'isch churz nach zwänzg ab drüü."],
+        "15:23": [
+            "S'isch churz vor füüf for halbi vieri.",
+            "S'isch fascht füüf for halbi vieri.",
+            "S'isch grad füüf for halbi vieri."
+        ],
+        "15:24": [
+            "S'isch churz vor füüf for halbi vieri.",
+            "S'isch fascht füüf for halbi vieri.",
+            "S'isch grad füüf for halbi vieri."
+        ],
+        "15:25": [
+            "S'isch Punkt füüf for halbi vieri.",
+            "S'isch füüf for halbi vieri.",
+            "S'isch genau füüf for halbi vieri."
+        ],
+        "15:26": ["S'isch churz nach füüf for halbi vieri."],
+        "15:27": ["S'isch churz nach füüf for halbi vieri."],
+        "15:28": [
+            "S'isch churz vor halbi vieri.",
+            "S'isch fascht halbi vieri.",
+            "S'isch grad halbi vieri."
+        ],
+        "15:29": [
+            "S'isch churz vor halbi vieri.",
+            "S'isch fascht halbi vieri.",
+            "S'isch grad halbi vieri."
+        ],
+        "15:30": ["S'isch Punkt halbi vieri.", "S'isch genau halbi vieri.", "S'isch halbi vieri."],
+        "15:31": ["S'isch churz nach halbi vieri."],
+        "15:32": ["S'isch churz nach halbi vieri."],
+        "15:33": [
+            "S'isch churz vor füüf ab halbi vieri.",
+            "S'isch fascht füüf ab halbi vieri.",
+            "S'isch grad füüf ab halbi vieri."
+        ],
+        "15:34": [
+            "S'isch churz vor füüf ab halbi vieri.",
+            "S'isch fascht füüf ab halbi vieri.",
+            "S'isch grad füüf ab halbi vieri."
+        ],
+        "15:35": [
+            "S'isch Punkt füüf ab halbi vieri.",
+            "S'isch füüf ab halbi vieri.",
+            "S'isch genau füüf ab halbi vieri."
+        ],
+        "15:36": ["S'isch churz nach füüf ab halbi vieri."],
+        "15:37": ["S'isch churz nach füüf ab halbi vieri."],
+        "15:38": [
+            "S'isch churz vor zwänzg vor vieri.",
+            "S'isch fascht zwänzg vor vieri.",
+            "S'isch grad zwänzg vor vieri."
+        ],
+        "15:39": [
+            "S'isch churz vor zwänzg vor vieri.",
+            "S'isch fascht zwänzg vor vieri.",
+            "S'isch grad zwänzg vor vieri."
+        ],
+        "15:40": [
+            "S'isch Punkt zwänzg vor vieri.",
+            "S'isch genau zwänzg vor vieri.",
+            "S'isch zwänzg vor vieri."
+        ],
+        "15:41": ["S'isch churz nach zwänzg vor vieri."],
+        "15:42": ["S'isch churz nach zwänzg vor vieri."],
+        "15:43": [
+            "S'isch churz vor viertel vor vieri.",
+            "S'isch fascht viertel vor vieri.",
+            "S'isch grad viertel vor vieri."
+        ],
+        "15:44": [
+            "S'isch churz vor viertel vor vieri.",
+            "S'isch fascht viertel vor vieri.",
+            "S'isch grad viertel vor vieri."
+        ],
+        "15:45": [
+            "S'isch Punkt viertel vor vieri.",
+            "S'isch genau viertel vor vieri.",
+            "S'isch viertel vor vieri."
+        ],
+        "15:46": ["S'isch churz nach viertel vor vieri."],
+        "15:47": ["S'isch churz nach viertel vor vieri."],
+        "15:48": [
+            "S'isch churz vor zää vor vieri.",
+            "S'isch fascht zää vor vieri.",
+            "S'isch grad zää vor vieri."
+        ],
+        "15:49": [
+            "S'isch churz vor zää vor vieri.",
+            "S'isch fascht zää vor vieri.",
+            "S'isch grad zää vor vieri."
+        ],
+        "15:50": [
+            "S'isch Punkt zää vor vieri.",
+            "S'isch genau zää vor vieri.",
+            "S'isch zää vor vieri."
+        ],
+        "15:51": ["S'isch churz nach zää vor vieri."],
+        "15:52": ["S'isch churz nach zää vor vieri."],
+        "15:53": [
+            "S'isch churz vor füüf vor vieri.",
+            "S'isch fascht füüf vor vieri.",
+            "S'isch grad füüf vor vieri."
+        ],
+        "15:54": [
+            "S'isch churz vor füüf vor vieri.",
+            "S'isch fascht füüf vor vieri.",
+            "S'isch grad füüf vor vieri."
+        ],
+        "15:55": [
+            "S'isch Punkt füüf vor vieri.",
+            "S'isch füüf vor vieri.",
+            "S'isch genau füüf vor vieri."
+        ],
+        "15:56": ["S'isch churz nach füüf vor vieri."],
+        "15:57": ["S'isch churz nach füüf vor vieri."],
+        "15:58": ["Z'Vierizyt"],
+        "15:59": ["Z'Vierizyt"],
+        "16:00": ["Z'Vierizyt"],
+        "16:01": ["Z'Vierizyt"],
+        "16:02": ["Z'Vierizyt"],
+        "16:03": [
+            "S'isch churz vor füüf ab vieri.",
+            "S'isch fascht füüf ab vieri.",
+            "S'isch grad füüf ab vieri."
+        ],
+        "16:04": [
+            "S'isch churz vor füüf ab vieri.",
+            "S'isch fascht füüf ab vieri.",
+            "S'isch grad füüf ab vieri."
+        ],
+        "16:05": [
+            "S'isch Punkt füüf ab vieri.",
+            "S'isch füüf ab vieri.",
+            "S'isch genau füüf ab vieri."
+        ],
+        "16:06": ["S'isch churz nach füüf ab vieri."],
+        "16:07": ["S'isch churz nach füüf ab vieri."],
+        "16:08": [
+            "S'isch churz vor zää ab vieri.",
+            "S'isch fascht zää ab vieri.",
+            "S'isch grad zää ab vieri."
+        ],
+        "16:09": [
+            "S'isch churz vor zää ab vieri.",
+            "S'isch fascht zää ab vieri.",
+            "S'isch grad zää ab vieri."
+        ],
+        "16:10": [
+            "S'isch Punkt zää ab vieri.",
+            "S'isch genau zää ab vieri.",
+            "S'isch zää ab vieri."
+        ],
+        "16:11": ["S'isch churz nach zää ab vieri."],
+        "16:12": ["S'isch churz nach zää ab vieri."],
+        "16:13": [
+            "S'isch churz vor viertel ab vieri.",
+            "S'isch fascht viertel ab vieri.",
+            "S'isch grad viertel ab vieri."
+        ],
+        "16:14": [
+            "S'isch churz vor viertel ab vieri.",
+            "S'isch fascht viertel ab vieri.",
+            "S'isch grad viertel ab vieri."
+        ],
+        "16:15": [
+            "S'isch Punkt viertel ab vieri.",
+            "S'isch genau viertel ab vieri.",
+            "S'isch viertel ab vieri."
+        ],
+        "16:16": ["S'isch churz nach viertel ab vieri."],
+        "16:17": ["S'isch churz nach viertel ab vieri."],
+        "16:18": [
+            "S'isch churz vor zwänzg ab vieri.",
+            "S'isch fascht zwänzg ab vieri.",
+            "S'isch grad zwänzg ab vieri."
+        ],
+        "16:19": [
+            "S'isch churz vor zwänzg ab vieri.",
+            "S'isch fascht zwänzg ab vieri.",
+            "S'isch grad zwänzg ab vieri."
+        ],
+        "16:20": [
+            "S'isch Punkt zwänzg ab vieri.",
+            "S'isch genau zwänzg ab vieri.",
+            "S'isch zwänzg ab vieri."
+        ],
+        "16:21": ["S'isch churz nach zwänzg ab vieri."],
+        "16:22": ["S'isch churz nach zwänzg ab vieri."],
+        "16:23": [
+            "S'isch churz vor füüf for halbi foifi.",
+            "S'isch fascht füüf for halbi foifi.",
+            "S'isch grad füüf for halbi foifi."
+        ],
+        "16:24": [
+            "S'isch churz vor füüf for halbi foifi.",
+            "S'isch fascht füüf for halbi foifi.",
+            "S'isch grad füüf for halbi foifi."
+        ],
+        "16:25": [
+            "S'isch Punkt füüf for halbi foifi.",
+            "S'isch füüf for halbi foifi.",
+            "S'isch genau füüf for halbi foifi."
+        ],
+        "16:26": ["S'isch churz nach füüf for halbi foifi."],
+        "16:27": ["S'isch churz nach füüf for halbi foifi."],
+        "16:28": [
+            "S'isch churz vor halbi foifi.",
+            "S'isch fascht halbi foifi.",
+            "S'isch grad halbi foifi."
+        ],
+        "16:29": [
+            "S'isch churz vor halbi foifi.",
+            "S'isch fascht halbi foifi.",
+            "S'isch grad halbi foifi."
+        ],
+        "16:30": ["S'isch Punkt halbi foifi.", "S'isch genau halbi foifi.", "S'isch halbi foifi."],
+        "16:31": ["S'isch churz nach halbi foifi."],
+        "16:32": ["S'isch churz nach halbi foifi."],
+        "16:33": [
+            "S'isch churz vor füüf ab halbi foifi.",
+            "S'isch fascht füüf ab halbi foifi.",
+            "S'isch grad füüf ab halbi foifi."
+        ],
+        "16:34": [
+            "S'isch churz vor füüf ab halbi foifi.",
+            "S'isch fascht füüf ab halbi foifi.",
+            "S'isch grad füüf ab halbi foifi."
+        ],
+        "16:35": [
+            "S'isch Punkt füüf ab halbi foifi.",
+            "S'isch füüf ab halbi foifi.",
+            "S'isch genau füüf ab halbi foifi."
+        ],
+        "16:36": ["S'isch churz nach füüf ab halbi foifi."],
+        "16:37": ["S'isch churz nach füüf ab halbi foifi."],
+        "16:38": [
+            "S'isch churz vor zwänzg vor foifi.",
+            "S'isch fascht zwänzg vor foifi.",
+            "S'isch grad zwänzg vor foifi."
+        ],
+        "16:39": [
+            "S'isch churz vor zwänzg vor foifi.",
+            "S'isch fascht zwänzg vor foifi.",
+            "S'isch grad zwänzg vor foifi."
+        ],
+        "16:40": [
+            "S'isch Punkt zwänzg vor foifi.",
+            "S'isch genau zwänzg vor foifi.",
+            "S'isch zwänzg vor foifi."
+        ],
+        "16:41": ["S'isch churz nach zwänzg vor foifi."],
+        "16:42": ["S'isch churz nach zwänzg vor foifi."],
+        "16:43": [
+            "S'isch churz vor viertel vor foifi.",
+            "S'isch fascht viertel vor foifi.",
+            "S'isch grad viertel vor foifi."
+        ],
+        "16:44": [
+            "S'isch churz vor viertel vor foifi.",
+            "S'isch fascht viertel vor foifi.",
+            "S'isch grad viertel vor foifi."
+        ],
+        "16:45": [
+            "S'isch Punkt viertel vor foifi.",
+            "S'isch genau viertel vor foifi.",
+            "S'isch viertel vor foifi."
+        ],
+        "16:46": ["S'isch churz nach viertel vor foifi."],
+        "16:47": ["S'isch churz nach viertel vor foifi."],
+        "16:48": [
+            "S'isch churz vor zää vor foifi.",
+            "S'isch fascht zää vor foifi.",
+            "S'isch grad zää vor foifi."
+        ],
+        "16:49": [
+            "S'isch churz vor zää vor foifi.",
+            "S'isch fascht zää vor foifi.",
+            "S'isch grad zää vor foifi."
+        ],
+        "16:50": [
+            "S'isch Punkt zää vor foifi.",
+            "S'isch genau zää vor foifi.",
+            "S'isch zää vor foifi."
+        ],
+        "16:51": ["S'isch churz nach zää vor foifi."],
+        "16:52": ["S'isch churz nach zää vor foifi."],
+        "16:53": [
+            "S'isch churz vor füüf vor foifi.",
+            "S'isch fascht füüf vor foifi.",
+            "S'isch grad füüf vor foifi."
+        ],
+        "16:54": [
+            "S'isch churz vor füüf vor foifi.",
+            "S'isch fascht füüf vor foifi.",
+            "S'isch grad füüf vor foifi."
+        ],
+        "16:55": [
+            "S'isch Punkt füüf vor foifi.",
+            "S'isch füüf vor foifi.",
+            "S'isch genau füüf vor foifi."
+        ],
+        "16:56": ["S'isch churz nach füüf vor foifi."],
+        "16:57": ["S'isch churz nach füüf vor foifi."],
+        "16:58": ["S'isch churz vor foifi.", "S'isch fascht foifi.", "S'isch grad foifi."],
+        "16:59": ["S'isch churz vor foifi.", "S'isch fascht foifi.", "S'isch grad foifi."],
+        "17:00": ["S'isch Punkt foifi.", "S'isch foifi.", "S'isch genau foifi."],
+        "17:01": ["S'isch churz nach foifi."],
+        "17:02": ["S'isch churz nach foifi."],
+        "17:03": [
+            "S'isch churz vor füüf ab foifi.",
+            "S'isch fascht füüf ab foifi.",
+            "S'isch grad füüf ab foifi."
+        ],
+        "17:04": [
+            "S'isch churz vor füüf ab foifi.",
+            "S'isch fascht füüf ab foifi.",
+            "S'isch grad füüf ab foifi."
+        ],
+        "17:05": [
+            "S'isch Punkt füüf ab foifi.",
+            "S'isch füüf ab foifi.",
+            "S'isch genau füüf ab foifi."
+        ],
+        "17:06": ["S'isch churz nach füüf ab foifi."],
+        "17:07": ["S'isch churz nach füüf ab foifi."],
+        "17:08": [
+            "S'isch churz vor zää ab foifi.",
+            "S'isch fascht zää ab foifi.",
+            "S'isch grad zää ab foifi."
+        ],
+        "17:09": [
+            "S'isch churz vor zää ab foifi.",
+            "S'isch fascht zää ab foifi.",
+            "S'isch grad zää ab foifi."
+        ],
+        "17:10": [
+            "S'isch Punkt zää ab foifi.",
+            "S'isch genau zää ab foifi.",
+            "S'isch zää ab foifi."
+        ],
+        "17:11": ["S'isch churz nach zää ab foifi."],
+        "17:12": ["S'isch churz nach zää ab foifi."],
+        "17:13": [
+            "S'isch churz vor viertel ab foifi.",
+            "S'isch fascht viertel ab foifi.",
+            "S'isch grad viertel ab foifi."
+        ],
+        "17:14": [
+            "S'isch churz vor viertel ab foifi.",
+            "S'isch fascht viertel ab foifi.",
+            "S'isch grad viertel ab foifi."
+        ],
+        "17:15": [
+            "S'isch Punkt viertel ab foifi.",
+            "S'isch genau viertel ab foifi.",
+            "S'isch viertel ab foifi."
+        ],
+        "17:16": ["S'isch churz nach viertel ab foifi."],
+        "17:17": ["S'isch churz nach viertel ab foifi."],
+        "17:18": [
+            "S'isch churz vor zwänzg ab foifi.",
+            "S'isch fascht zwänzg ab foifi.",
+            "S'isch grad zwänzg ab foifi."
+        ],
+        "17:19": [
+            "S'isch churz vor zwänzg ab foifi.",
+            "S'isch fascht zwänzg ab foifi.",
+            "S'isch grad zwänzg ab foifi."
+        ],
+        "17:20": [
+            "S'isch Punkt zwänzg ab foifi.",
+            "S'isch genau zwänzg ab foifi.",
+            "S'isch zwänzg ab foifi."
+        ],
+        "17:21": ["S'isch churz nach zwänzg ab foifi."],
+        "17:22": ["S'isch churz nach zwänzg ab foifi."],
+        "17:23": [
+            "S'isch churz vor füüf for halbi sächsi.",
+            "S'isch fascht füüf for halbi sächsi.",
+            "S'isch grad füüf for halbi sächsi."
+        ],
+        "17:24": [
+            "S'isch churz vor füüf for halbi sächsi.",
+            "S'isch fascht füüf for halbi sächsi.",
+            "S'isch grad füüf for halbi sächsi."
+        ],
+        "17:25": [
+            "S'isch Punkt füüf for halbi sächsi.",
+            "S'isch füüf for halbi sächsi.",
+            "S'isch genau füüf for halbi sächsi."
+        ],
+        "17:26": ["S'isch churz nach füüf for halbi sächsi."],
+        "17:27": ["S'isch churz nach füüf for halbi sächsi."],
+        "17:28": [
+            "S'isch churz vor halbi sächsi.",
+            "S'isch fascht halbi sächsi.",
+            "S'isch grad halbi sächsi."
+        ],
+        "17:29": [
+            "S'isch churz vor halbi sächsi.",
+            "S'isch fascht halbi sächsi.",
+            "S'isch grad halbi sächsi."
+        ],
+        "17:30": [
+            "S'isch Punkt halbi sächsi.",
+            "S'isch genau halbi sächsi.",
+            "S'isch halbi sächsi."
+        ],
+        "17:31": ["S'isch churz nach halbi sächsi."],
+        "17:32": ["S'isch churz nach halbi sächsi."],
+        "17:33": [
+            "S'isch churz vor füüf ab halbi sächsi.",
+            "S'isch fascht füüf ab halbi sächsi.",
+            "S'isch grad füüf ab halbi sächsi."
+        ],
+        "17:34": [
+            "S'isch churz vor füüf ab halbi sächsi.",
+            "S'isch fascht füüf ab halbi sächsi.",
+            "S'isch grad füüf ab halbi sächsi."
+        ],
+        "17:35": [
+            "S'isch Punkt füüf ab halbi sächsi.",
+            "S'isch füüf ab halbi sächsi.",
+            "S'isch genau füüf ab halbi sächsi."
+        ],
+        "17:36": ["S'isch churz nach füüf ab halbi sächsi."],
+        "17:37": ["S'isch churz nach füüf ab halbi sächsi."],
+        "17:38": [
+            "S'isch churz vor zwänzg vor sächsi.",
+            "S'isch fascht zwänzg vor sächsi.",
+            "S'isch grad zwänzg vor sächsi."
+        ],
+        "17:39": [
+            "S'isch churz vor zwänzg vor sächsi.",
+            "S'isch fascht zwänzg vor sächsi.",
+            "S'isch grad zwänzg vor sächsi."
+        ],
+        "17:40": [
+            "S'isch Punkt zwänzg vor sächsi.",
+            "S'isch genau zwänzg vor sächsi.",
+            "S'isch zwänzg vor sächsi."
+        ],
+        "17:41": ["S'isch churz nach zwänzg vor sächsi."],
+        "17:42": ["S'isch churz nach zwänzg vor sächsi."],
+        "17:43": [
+            "S'isch churz vor viertel vor sächsi.",
+            "S'isch fascht viertel vor sächsi.",
+            "S'isch grad viertel vor sächsi."
+        ],
+        "17:44": [
+            "S'isch churz vor viertel vor sächsi.",
+            "S'isch fascht viertel vor sächsi.",
+            "S'isch grad viertel vor sächsi."
+        ],
+        "17:45": [
+            "S'isch Punkt viertel vor sächsi.",
+            "S'isch genau viertel vor sächsi.",
+            "S'isch viertel vor sächsi."
+        ],
+        "17:46": ["S'isch churz nach viertel vor sächsi."],
+        "17:47": ["S'isch churz nach viertel vor sächsi."],
+        "17:48": [
+            "S'isch churz vor zää vor sächsi.",
+            "S'isch fascht zää vor sächsi.",
+            "S'isch grad zää vor sächsi."
+        ],
+        "17:49": [
+            "S'isch churz vor zää vor sächsi.",
+            "S'isch fascht zää vor sächsi.",
+            "S'isch grad zää vor sächsi."
+        ],
+        "17:50": [
+            "S'isch Punkt zää vor sächsi.",
+            "S'isch genau zää vor sächsi.",
+            "S'isch zää vor sächsi."
+        ],
+        "17:51": ["S'isch churz nach zää vor sächsi."],
+        "17:52": ["S'isch churz nach zää vor sächsi."],
+        "17:53": [
+            "S'isch churz vor füüf vor sächsi.",
+            "S'isch fascht füüf vor sächsi.",
+            "S'isch grad füüf vor sächsi."
+        ],
+        "17:54": [
+            "S'isch churz vor füüf vor sächsi.",
+            "S'isch fascht füüf vor sächsi.",
+            "S'isch grad füüf vor sächsi."
+        ],
+        "17:55": [
+            "S'isch Punkt füüf vor sächsi.",
+            "S'isch füüf vor sächsi.",
+            "S'isch genau füüf vor sächsi."
+        ],
+        "17:56": ["S'isch churz nach füüf vor sächsi."],
+        "17:57": ["S'isch churz nach füüf vor sächsi."],
+        "17:58": ["S'isch churz vor sächsi.", "S'isch fascht sächsi.", "S'isch grad sächsi."],
+        "17:59": ["S'isch churz vor sächsi.", "S'isch fascht sächsi.", "S'isch grad sächsi."],
+        "18:00": ["S'isch Punkt sächsi.", "S'isch genau sächsi.", "S'isch sächsi."],
+        "18:01": ["S'isch churz nach sächsi."],
+        "18:02": ["S'isch churz nach sächsi."],
+        "18:03": [
+            "S'isch churz vor füüf ab sächsi.",
+            "S'isch fascht füüf ab sächsi.",
+            "S'isch grad füüf ab sächsi."
+        ],
+        "18:04": [
+            "S'isch churz vor füüf ab sächsi.",
+            "S'isch fascht füüf ab sächsi.",
+            "S'isch grad füüf ab sächsi."
+        ],
+        "18:05": [
+            "S'isch Punkt füüf ab sächsi.",
+            "S'isch füüf ab sächsi.",
+            "S'isch genau füüf ab sächsi."
+        ],
+        "18:06": ["S'isch churz nach füüf ab sächsi."],
+        "18:07": ["S'isch churz nach füüf ab sächsi."],
+        "18:08": [
+            "S'isch churz vor zää ab sächsi.",
+            "S'isch fascht zää ab sächsi.",
+            "S'isch grad zää ab sächsi."
+        ],
+        "18:09": [
+            "S'isch churz vor zää ab sächsi.",
+            "S'isch fascht zää ab sächsi.",
+            "S'isch grad zää ab sächsi."
+        ],
+        "18:10": [
+            "S'isch Punkt zää ab sächsi.",
+            "S'isch genau zää ab sächsi.",
+            "S'isch zää ab sächsi."
+        ],
+        "18:11": ["S'isch churz nach zää ab sächsi."],
+        "18:12": ["S'isch churz nach zää ab sächsi."],
+        "18:13": [
+            "S'isch churz vor viertel ab sächsi.",
+            "S'isch fascht viertel ab sächsi.",
+            "S'isch grad viertel ab sächsi."
+        ],
+        "18:14": [
+            "S'isch churz vor viertel ab sächsi.",
+            "S'isch fascht viertel ab sächsi.",
+            "S'isch grad viertel ab sächsi."
+        ],
+        "18:15": [
+            "S'isch Punkt viertel ab sächsi.",
+            "S'isch genau viertel ab sächsi.",
+            "S'isch viertel ab sächsi."
+        ],
+        "18:16": ["S'isch churz nach viertel ab sächsi."],
+        "18:17": ["S'isch churz nach viertel ab sächsi."],
+        "18:18": [
+            "S'isch churz vor zwänzg ab sächsi.",
+            "S'isch fascht zwänzg ab sächsi.",
+            "S'isch grad zwänzg ab sächsi."
+        ],
+        "18:19": [
+            "S'isch churz vor zwänzg ab sächsi.",
+            "S'isch fascht zwänzg ab sächsi.",
+            "S'isch grad zwänzg ab sächsi."
+        ],
+        "18:20": [
+            "S'isch Punkt zwänzg ab sächsi.",
+            "S'isch genau zwänzg ab sächsi.",
+            "S'isch zwänzg ab sächsi."
+        ],
+        "18:21": ["S'isch churz nach zwänzg ab sächsi."],
+        "18:22": ["S'isch churz nach zwänzg ab sächsi."],
+        "18:23": [
+            "S'isch churz vor füüf for halbi sibni.",
+            "S'isch fascht füüf for halbi sibni.",
+            "S'isch grad füüf for halbi sibni."
+        ],
+        "18:24": [
+            "S'isch churz vor füüf for halbi sibni.",
+            "S'isch fascht füüf for halbi sibni.",
+            "S'isch grad füüf for halbi sibni."
+        ],
+        "18:25": [
+            "S'isch Punkt füüf for halbi sibni.",
+            "S'isch füüf for halbi sibni.",
+            "S'isch genau füüf for halbi sibni."
+        ],
+        "18:26": ["S'isch churz nach füüf for halbi sibni."],
+        "18:27": ["S'isch churz nach füüf for halbi sibni."],
+        "18:28": [
+            "S'isch churz vor halbi sibni.",
+            "S'isch fascht halbi sibni.",
+            "S'isch grad halbi sibni."
+        ],
+        "18:29": [
+            "S'isch churz vor halbi sibni.",
+            "S'isch fascht halbi sibni.",
+            "S'isch grad halbi sibni."
+        ],
+        "18:30": ["S'isch Punkt halbi sibni.", "S'isch genau halbi sibni.", "S'isch halbi sibni."],
+        "18:31": ["S'isch churz nach halbi sibni."],
+        "18:32": ["S'isch churz nach halbi sibni."],
+        "18:33": [
+            "S'isch churz vor füüf ab halbi sibni.",
+            "S'isch fascht füüf ab halbi sibni.",
+            "S'isch grad füüf ab halbi sibni."
+        ],
+        "18:34": [
+            "S'isch churz vor füüf ab halbi sibni.",
+            "S'isch fascht füüf ab halbi sibni.",
+            "S'isch grad füüf ab halbi sibni."
+        ],
+        "18:35": [
+            "S'isch Punkt füüf ab halbi sibni.",
+            "S'isch füüf ab halbi sibni.",
+            "S'isch genau füüf ab halbi sibni."
+        ],
+        "18:36": ["S'isch churz nach füüf ab halbi sibni."],
+        "18:37": ["S'isch churz nach füüf ab halbi sibni."],
+        "18:38": [
+            "S'isch churz vor zwänzg vor sibni.",
+            "S'isch fascht zwänzg vor sibni.",
+            "S'isch grad zwänzg vor sibni."
+        ],
+        "18:39": [
+            "S'isch churz vor zwänzg vor sibni.",
+            "S'isch fascht zwänzg vor sibni.",
+            "S'isch grad zwänzg vor sibni."
+        ],
+        "18:40": [
+            "S'isch Punkt zwänzg vor sibni.",
+            "S'isch genau zwänzg vor sibni.",
+            "S'isch zwänzg vor sibni."
+        ],
+        "18:41": ["S'isch churz nach zwänzg vor sibni."],
+        "18:42": ["S'isch churz nach zwänzg vor sibni."],
+        "18:43": [
+            "S'isch churz vor viertel vor sibni.",
+            "S'isch fascht viertel vor sibni.",
+            "S'isch grad viertel vor sibni."
+        ],
+        "18:44": [
+            "S'isch churz vor viertel vor sibni.",
+            "S'isch fascht viertel vor sibni.",
+            "S'isch grad viertel vor sibni."
+        ],
+        "18:45": [
+            "S'isch Punkt viertel vor sibni.",
+            "S'isch genau viertel vor sibni.",
+            "S'isch viertel vor sibni."
+        ],
+        "18:46": ["S'isch churz nach viertel vor sibni."],
+        "18:47": ["S'isch churz nach viertel vor sibni."],
+        "18:48": [
+            "S'isch churz vor zää vor sibni.",
+            "S'isch fascht zää vor sibni.",
+            "S'isch grad zää vor sibni."
+        ],
+        "18:49": [
+            "S'isch churz vor zää vor sibni.",
+            "S'isch fascht zää vor sibni.",
+            "S'isch grad zää vor sibni."
+        ],
+        "18:50": [
+            "S'isch Punkt zää vor sibni.",
+            "S'isch genau zää vor sibni.",
+            "S'isch zää vor sibni."
+        ],
+        "18:51": ["S'isch churz nach zää vor sibni."],
+        "18:52": ["S'isch churz nach zää vor sibni."],
+        "18:53": [
+            "S'isch churz vor füüf vor sibni.",
+            "S'isch fascht füüf vor sibni.",
+            "S'isch grad füüf vor sibni."
+        ],
+        "18:54": [
+            "S'isch churz vor füüf vor sibni.",
+            "S'isch fascht füüf vor sibni.",
+            "S'isch grad füüf vor sibni."
+        ],
+        "18:55": [
+            "S'isch Punkt füüf vor sibni.",
+            "S'isch füüf vor sibni.",
+            "S'isch genau füüf vor sibni."
+        ],
+        "18:56": ["S'isch churz nach füüf vor sibni."],
+        "18:57": ["S'isch churz nach füüf vor sibni."],
+        "18:58": ["S'isch churz vor sibni.", "S'isch fascht sibni.", "S'isch grad sibni."],
+        "18:59": ["S'isch churz vor sibni.", "S'isch fascht sibni.", "S'isch grad sibni."],
+        "19:00": ["S'isch Punkt sibni.", "S'isch genau sibni.", "S'isch sibni."],
+        "19:01": ["S'isch churz nach sibni."],
+        "19:02": ["S'isch churz nach sibni."],
+        "19:03": [
+            "S'isch churz vor füüf ab sibni.",
+            "S'isch fascht füüf ab sibni.",
+            "S'isch grad füüf ab sibni."
+        ],
+        "19:04": [
+            "S'isch churz vor füüf ab sibni.",
+            "S'isch fascht füüf ab sibni.",
+            "S'isch grad füüf ab sibni."
+        ],
+        "19:05": [
+            "S'isch Punkt füüf ab sibni.",
+            "S'isch füüf ab sibni.",
+            "S'isch genau füüf ab sibni."
+        ],
+        "19:06": ["S'isch churz nach füüf ab sibni."],
+        "19:07": ["S'isch churz nach füüf ab sibni."],
+        "19:08": [
+            "S'isch churz vor zää ab sibni.",
+            "S'isch fascht zää ab sibni.",
+            "S'isch grad zää ab sibni."
+        ],
+        "19:09": [
+            "S'isch churz vor zää ab sibni.",
+            "S'isch fascht zää ab sibni.",
+            "S'isch grad zää ab sibni."
+        ],
+        "19:10": [
+            "S'isch Punkt zää ab sibni.",
+            "S'isch genau zää ab sibni.",
+            "S'isch zää ab sibni."
+        ],
+        "19:11": ["S'isch churz nach zää ab sibni."],
+        "19:12": ["S'isch churz nach zää ab sibni."],
+        "19:13": [
+            "S'isch churz vor viertel ab sibni.",
+            "S'isch fascht viertel ab sibni.",
+            "S'isch grad viertel ab sibni."
+        ],
+        "19:14": [
+            "S'isch churz vor viertel ab sibni.",
+            "S'isch fascht viertel ab sibni.",
+            "S'isch grad viertel ab sibni."
+        ],
+        "19:15": [
+            "S'isch Punkt viertel ab sibni.",
+            "S'isch genau viertel ab sibni.",
+            "S'isch viertel ab sibni."
+        ],
+        "19:16": ["S'isch churz nach viertel ab sibni."],
+        "19:17": ["S'isch churz nach viertel ab sibni."],
+        "19:18": [
+            "S'isch churz vor zwänzg ab sibni.",
+            "S'isch fascht zwänzg ab sibni.",
+            "S'isch grad zwänzg ab sibni."
+        ],
+        "19:19": [
+            "S'isch churz vor zwänzg ab sibni.",
+            "S'isch fascht zwänzg ab sibni.",
+            "S'isch grad zwänzg ab sibni."
+        ],
+        "19:20": [
+            "S'isch Punkt zwänzg ab sibni.",
+            "S'isch genau zwänzg ab sibni.",
+            "S'isch zwänzg ab sibni."
+        ],
+        "19:21": ["S'isch churz nach zwänzg ab sibni."],
+        "19:22": ["S'isch churz nach zwänzg ab sibni."],
+        "19:23": [
+            "S'isch churz vor füüf for halbi achti.",
+            "S'isch fascht füüf for halbi achti.",
+            "S'isch grad füüf for halbi achti."
+        ],
+        "19:24": [
+            "S'isch churz vor füüf for halbi achti.",
+            "S'isch fascht füüf for halbi achti.",
+            "S'isch grad füüf for halbi achti."
+        ],
+        "19:25": [
+            "S'isch Punkt füüf for halbi achti.",
+            "S'isch füüf for halbi achti.",
+            "S'isch genau füüf for halbi achti."
+        ],
+        "19:26": ["S'isch churz nach füüf for halbi achti."],
+        "19:27": ["S'isch churz nach füüf for halbi achti."],
+        "19:28": [
+            "S'isch churz vor halbi achti.",
+            "S'isch fascht halbi achti.",
+            "S'isch grad halbi achti."
+        ],
+        "19:29": [
+            "S'isch churz vor halbi achti.",
+            "S'isch fascht halbi achti.",
+            "S'isch grad halbi achti."
+        ],
+        "19:30": ["S'isch Punkt halbi achti.", "S'isch genau halbi achti.", "S'isch halbi achti."],
+        "19:31": ["S'isch churz nach halbi achti."],
+        "19:32": ["S'isch churz nach halbi achti."],
+        "19:33": [
+            "S'isch churz vor füüf ab halbi achti.",
+            "S'isch fascht füüf ab halbi achti.",
+            "S'isch grad füüf ab halbi achti."
+        ],
+        "19:34": [
+            "S'isch churz vor füüf ab halbi achti.",
+            "S'isch fascht füüf ab halbi achti.",
+            "S'isch grad füüf ab halbi achti."
+        ],
+        "19:35": [
+            "S'isch Punkt füüf ab halbi achti.",
+            "S'isch füüf ab halbi achti.",
+            "S'isch genau füüf ab halbi achti."
+        ],
+        "19:36": ["S'isch churz nach füüf ab halbi achti."],
+        "19:37": ["S'isch churz nach füüf ab halbi achti."],
+        "19:38": [
+            "S'isch churz vor zwänzg vor achti.",
+            "S'isch fascht zwänzg vor achti.",
+            "S'isch grad zwänzg vor achti."
+        ],
+        "19:39": [
+            "S'isch churz vor zwänzg vor achti.",
+            "S'isch fascht zwänzg vor achti.",
+            "S'isch grad zwänzg vor achti."
+        ],
+        "19:40": [
+            "S'isch Punkt zwänzg vor achti.",
+            "S'isch genau zwänzg vor achti.",
+            "S'isch zwänzg vor achti."
+        ],
+        "19:41": ["S'isch churz nach zwänzg vor achti."],
+        "19:42": ["S'isch churz nach zwänzg vor achti."],
+        "19:43": [
+            "S'isch churz vor viertel vor achti.",
+            "S'isch fascht viertel vor achti.",
+            "S'isch grad viertel vor achti."
+        ],
+        "19:44": [
+            "S'isch churz vor viertel vor achti.",
+            "S'isch fascht viertel vor achti.",
+            "S'isch grad viertel vor achti."
+        ],
+        "19:45": [
+            "S'isch Punkt viertel vor achti.",
+            "S'isch genau viertel vor achti.",
+            "S'isch viertel vor achti."
+        ],
+        "19:46": ["S'isch churz nach viertel vor achti."],
+        "19:47": ["S'isch churz nach viertel vor achti."],
+        "19:48": [
+            "S'isch churz vor zää vor achti.",
+            "S'isch fascht zää vor achti.",
+            "S'isch grad zää vor achti."
+        ],
+        "19:49": [
+            "S'isch churz vor zää vor achti.",
+            "S'isch fascht zää vor achti.",
+            "S'isch grad zää vor achti."
+        ],
+        "19:50": [
+            "S'isch Punkt zää vor achti.",
+            "S'isch genau zää vor achti.",
+            "S'isch zää vor achti."
+        ],
+        "19:51": ["S'isch churz nach zää vor achti."],
+        "19:52": ["S'isch churz nach zää vor achti."],
+        "19:53": [
+            "S'isch churz vor füüf vor achti.",
+            "S'isch fascht füüf vor achti.",
+            "S'isch grad füüf vor achti."
+        ],
+        "19:54": [
+            "S'isch churz vor füüf vor achti.",
+            "S'isch fascht füüf vor achti.",
+            "S'isch grad füüf vor achti."
+        ],
+        "19:55": [
+            "S'isch Punkt füüf vor achti.",
+            "S'isch füüf vor achti.",
+            "S'isch genau füüf vor achti."
+        ],
+        "19:56": ["S'isch churz nach füüf vor achti."],
+        "19:57": ["S'isch churz nach füüf vor achti."],
+        "19:58": ["S'isch churz vor achti.", "S'isch fascht achti.", "S'isch grad achti."],
+        "19:59": ["S'isch churz vor achti.", "S'isch fascht achti.", "S'isch grad achti."],
+        "20:00": ["S'isch Punkt achti.", "S'isch achti.", "S'isch genau achti."],
+        "20:01": ["S'isch churz nach achti."],
+        "20:02": ["S'isch churz nach achti."],
+        "20:03": [
+            "S'isch churz vor füüf ab achti.",
+            "S'isch fascht füüf ab achti.",
+            "S'isch grad füüf ab achti."
+        ],
+        "20:04": [
+            "S'isch churz vor füüf ab achti.",
+            "S'isch fascht füüf ab achti.",
+            "S'isch grad füüf ab achti."
+        ],
+        "20:05": [
+            "S'isch Punkt füüf ab achti.",
+            "S'isch füüf ab achti.",
+            "S'isch genau füüf ab achti."
+        ],
+        "20:06": ["S'isch churz nach füüf ab achti."],
+        "20:07": ["S'isch churz nach füüf ab achti."],
+        "20:08": [
+            "S'isch churz vor zää ab achti.",
+            "S'isch fascht zää ab achti.",
+            "S'isch grad zää ab achti."
+        ],
+        "20:09": [
+            "S'isch churz vor zää ab achti.",
+            "S'isch fascht zää ab achti.",
+            "S'isch grad zää ab achti."
+        ],
+        "20:10": [
+            "S'isch Punkt zää ab achti.",
+            "S'isch genau zää ab achti.",
+            "S'isch zää ab achti."
+        ],
+        "20:11": ["S'isch churz nach zää ab achti."],
+        "20:12": ["S'isch churz nach zää ab achti."],
+        "20:13": [
+            "S'isch churz vor viertel ab achti.",
+            "S'isch fascht viertel ab achti.",
+            "S'isch grad viertel ab achti."
+        ],
+        "20:14": [
+            "S'isch churz vor viertel ab achti.",
+            "S'isch fascht viertel ab achti.",
+            "S'isch grad viertel ab achti."
+        ],
+        "20:15": [
+            "S'isch Punkt viertel ab achti.",
+            "S'isch genau viertel ab achti.",
+            "S'isch viertel ab achti."
+        ],
+        "20:16": ["S'isch churz nach viertel ab achti."],
+        "20:17": ["S'isch churz nach viertel ab achti."],
+        "20:18": [
+            "S'isch churz vor zwänzg ab achti.",
+            "S'isch fascht zwänzg ab achti.",
+            "S'isch grad zwänzg ab achti."
+        ],
+        "20:19": [
+            "S'isch churz vor zwänzg ab achti.",
+            "S'isch fascht zwänzg ab achti.",
+            "S'isch grad zwänzg ab achti."
+        ],
+        "20:20": [
+            "S'isch Punkt zwänzg ab achti.",
+            "S'isch genau zwänzg ab achti.",
+            "S'isch zwänzg ab achti."
+        ],
+        "20:21": ["S'isch churz nach zwänzg ab achti."],
+        "20:22": ["S'isch churz nach zwänzg ab achti."],
+        "20:23": [
+            "S'isch churz vor füüf for halbi nüni.",
+            "S'isch fascht füüf for halbi nüni.",
+            "S'isch grad füüf for halbi nüni."
+        ],
+        "20:24": [
+            "S'isch churz vor füüf for halbi nüni.",
+            "S'isch fascht füüf for halbi nüni.",
+            "S'isch grad füüf for halbi nüni."
+        ],
+        "20:25": [
+            "S'isch Punkt füüf for halbi nüni.",
+            "S'isch füüf for halbi nüni.",
+            "S'isch genau füüf for halbi nüni."
+        ],
+        "20:26": ["S'isch churz nach füüf for halbi nüni."],
+        "20:27": ["S'isch churz nach füüf for halbi nüni."],
+        "20:28": [
+            "S'isch churz vor halbi nüni.",
+            "S'isch fascht halbi nüni.",
+            "S'isch grad halbi nüni."
+        ],
+        "20:29": [
+            "S'isch churz vor halbi nüni.",
+            "S'isch fascht halbi nüni.",
+            "S'isch grad halbi nüni."
+        ],
+        "20:30": ["S'isch Punkt halbi nüni.", "S'isch genau halbi nüni.", "S'isch halbi nüni."],
+        "20:31": ["S'isch churz nach halbi nüni."],
+        "20:32": ["S'isch churz nach halbi nüni."],
+        "20:33": [
+            "S'isch churz vor füüf ab halbi nüni.",
+            "S'isch fascht füüf ab halbi nüni.",
+            "S'isch grad füüf ab halbi nüni."
+        ],
+        "20:34": [
+            "S'isch churz vor füüf ab halbi nüni.",
+            "S'isch fascht füüf ab halbi nüni.",
+            "S'isch grad füüf ab halbi nüni."
+        ],
+        "20:35": [
+            "S'isch Punkt füüf ab halbi nüni.",
+            "S'isch füüf ab halbi nüni.",
+            "S'isch genau füüf ab halbi nüni."
+        ],
+        "20:36": ["S'isch churz nach füüf ab halbi nüni."],
+        "20:37": ["S'isch churz nach füüf ab halbi nüni."],
+        "20:38": [
+            "S'isch churz vor zwänzg vor nüni.",
+            "S'isch fascht zwänzg vor nüni.",
+            "S'isch grad zwänzg vor nüni."
+        ],
+        "20:39": [
+            "S'isch churz vor zwänzg vor nüni.",
+            "S'isch fascht zwänzg vor nüni.",
+            "S'isch grad zwänzg vor nüni."
+        ],
+        "20:40": [
+            "S'isch Punkt zwänzg vor nüni.",
+            "S'isch genau zwänzg vor nüni.",
+            "S'isch zwänzg vor nüni."
+        ],
+        "20:41": ["S'isch churz nach zwänzg vor nüni."],
+        "20:42": ["S'isch churz nach zwänzg vor nüni."],
+        "20:43": [
+            "S'isch churz vor viertel vor nüni.",
+            "S'isch fascht viertel vor nüni.",
+            "S'isch grad viertel vor nüni."
+        ],
+        "20:44": [
+            "S'isch churz vor viertel vor nüni.",
+            "S'isch fascht viertel vor nüni.",
+            "S'isch grad viertel vor nüni."
+        ],
+        "20:45": [
+            "S'isch Punkt viertel vor nüni.",
+            "S'isch genau viertel vor nüni.",
+            "S'isch viertel vor nüni."
+        ],
+        "20:46": ["S'isch churz nach viertel vor nüni."],
+        "20:47": ["S'isch churz nach viertel vor nüni."],
+        "20:48": [
+            "S'isch churz vor zää vor nüni.",
+            "S'isch fascht zää vor nüni.",
+            "S'isch grad zää vor nüni."
+        ],
+        "20:49": [
+            "S'isch churz vor zää vor nüni.",
+            "S'isch fascht zää vor nüni.",
+            "S'isch grad zää vor nüni."
+        ],
+        "20:50": [
+            "S'isch Punkt zää vor nüni.",
+            "S'isch genau zää vor nüni.",
+            "S'isch zää vor nüni."
+        ],
+        "20:51": ["S'isch churz nach zää vor nüni."],
+        "20:52": ["S'isch churz nach zää vor nüni."],
+        "20:53": [
+            "S'isch churz vor füüf vor nüni.",
+            "S'isch fascht füüf vor nüni.",
+            "S'isch grad füüf vor nüni."
+        ],
+        "20:54": [
+            "S'isch churz vor füüf vor nüni.",
+            "S'isch fascht füüf vor nüni.",
+            "S'isch grad füüf vor nüni."
+        ],
+        "20:55": [
+            "S'isch Punkt füüf vor nüni.",
+            "S'isch füüf vor nüni.",
+            "S'isch genau füüf vor nüni."
+        ],
+        "20:56": ["S'isch churz nach füüf vor nüni."],
+        "20:57": ["S'isch churz nach füüf vor nüni."],
+        "20:58": ["S'isch churz vor nüni.", "S'isch fascht nüni.", "S'isch grad nüni."],
+        "20:59": ["S'isch churz vor nüni.", "S'isch fascht nüni.", "S'isch grad nüni."],
+        "21:00": ["S'isch Punkt nüni.", "S'isch genau nüni.", "S'isch nüni."],
+        "21:01": ["S'isch churz nach nüni."],
+        "21:02": ["S'isch churz nach nüni."],
+        "21:03": [
+            "S'isch churz vor füüf ab nüni.",
+            "S'isch fascht füüf ab nüni.",
+            "S'isch grad füüf ab nüni."
+        ],
+        "21:04": [
+            "S'isch churz vor füüf ab nüni.",
+            "S'isch fascht füüf ab nüni.",
+            "S'isch grad füüf ab nüni."
+        ],
+        "21:05": [
+            "S'isch Punkt füüf ab nüni.",
+            "S'isch füüf ab nüni.",
+            "S'isch genau füüf ab nüni."
+        ],
+        "21:06": ["S'isch churz nach füüf ab nüni."],
+        "21:07": ["S'isch churz nach füüf ab nüni."],
+        "21:08": [
+            "S'isch churz vor zää ab nüni.",
+            "S'isch fascht zää ab nüni.",
+            "S'isch grad zää ab nüni."
+        ],
+        "21:09": [
+            "S'isch churz vor zää ab nüni.",
+            "S'isch fascht zää ab nüni.",
+            "S'isch grad zää ab nüni."
+        ],
+        "21:10": ["S'isch Punkt zää ab nüni.", "S'isch genau zää ab nüni.", "S'isch zää ab nüni."],
+        "21:11": ["S'isch churz nach zää ab nüni."],
+        "21:12": ["S'isch churz nach zää ab nüni."],
+        "21:13": [
+            "S'isch churz vor viertel ab nüni.",
+            "S'isch fascht viertel ab nüni.",
+            "S'isch grad viertel ab nüni."
+        ],
+        "21:14": [
+            "S'isch churz vor viertel ab nüni.",
+            "S'isch fascht viertel ab nüni.",
+            "S'isch grad viertel ab nüni."
+        ],
+        "21:15": [
+            "S'isch Punkt viertel ab nüni.",
+            "S'isch genau viertel ab nüni.",
+            "S'isch viertel ab nüni."
+        ],
+        "21:16": ["S'isch churz nach viertel ab nüni."],
+        "21:17": ["S'isch churz nach viertel ab nüni."],
+        "21:18": [
+            "S'isch churz vor zwänzg ab nüni.",
+            "S'isch fascht zwänzg ab nüni.",
+            "S'isch grad zwänzg ab nüni."
+        ],
+        "21:19": [
+            "S'isch churz vor zwänzg ab nüni.",
+            "S'isch fascht zwänzg ab nüni.",
+            "S'isch grad zwänzg ab nüni."
+        ],
+        "21:20": [
+            "S'isch Punkt zwänzg ab nüni.",
+            "S'isch genau zwänzg ab nüni.",
+            "S'isch zwänzg ab nüni."
+        ],
+        "21:21": ["S'isch churz nach zwänzg ab nüni."],
+        "21:22": ["S'isch churz nach zwänzg ab nüni."],
+        "21:23": [
+            "S'isch churz vor füüf for halbi zääni.",
+            "S'isch fascht füüf for halbi zääni.",
+            "S'isch grad füüf for halbi zääni."
+        ],
+        "21:24": [
+            "S'isch churz vor füüf for halbi zääni.",
+            "S'isch fascht füüf for halbi zääni.",
+            "S'isch grad füüf for halbi zääni."
+        ],
+        "21:25": [
+            "S'isch Punkt füüf for halbi zääni.",
+            "S'isch füüf for halbi zääni.",
+            "S'isch genau füüf for halbi zääni."
+        ],
+        "21:26": ["S'isch churz nach füüf for halbi zääni."],
+        "21:27": ["S'isch churz nach füüf for halbi zääni."],
+        "21:28": [
+            "S'isch churz vor halbi zääni.",
+            "S'isch fascht halbi zääni.",
+            "S'isch grad halbi zääni."
+        ],
+        "21:29": [
+            "S'isch churz vor halbi zääni.",
+            "S'isch fascht halbi zääni.",
+            "S'isch grad halbi zääni."
+        ],
+        "21:30": ["S'isch Punkt halbi zääni.", "S'isch genau halbi zääni.", "S'isch halbi zääni."],
+        "21:31": ["S'isch churz nach halbi zääni."],
+        "21:32": ["S'isch churz nach halbi zääni."],
+        "21:33": [
+            "S'isch churz vor füüf ab halbi zääni.",
+            "S'isch fascht füüf ab halbi zääni.",
+            "S'isch grad füüf ab halbi zääni."
+        ],
+        "21:34": [
+            "S'isch churz vor füüf ab halbi zääni.",
+            "S'isch fascht füüf ab halbi zääni.",
+            "S'isch grad füüf ab halbi zääni."
+        ],
+        "21:35": [
+            "S'isch Punkt füüf ab halbi zääni.",
+            "S'isch füüf ab halbi zääni.",
+            "S'isch genau füüf ab halbi zääni."
+        ],
+        "21:36": ["S'isch churz nach füüf ab halbi zääni."],
+        "21:37": ["S'isch churz nach füüf ab halbi zääni."],
+        "21:38": [
+            "S'isch churz vor zwänzg vor zääni.",
+            "S'isch fascht zwänzg vor zääni.",
+            "S'isch grad zwänzg vor zääni."
+        ],
+        "21:39": [
+            "S'isch churz vor zwänzg vor zääni.",
+            "S'isch fascht zwänzg vor zääni.",
+            "S'isch grad zwänzg vor zääni."
+        ],
+        "21:40": [
+            "S'isch Punkt zwänzg vor zääni.",
+            "S'isch genau zwänzg vor zääni.",
+            "S'isch zwänzg vor zääni."
+        ],
+        "21:41": ["S'isch churz nach zwänzg vor zääni."],
+        "21:42": ["S'isch churz nach zwänzg vor zääni."],
+        "21:43": [
+            "S'isch churz vor viertel vor zääni.",
+            "S'isch fascht viertel vor zääni.",
+            "S'isch grad viertel vor zääni."
+        ],
+        "21:44": [
+            "S'isch churz vor viertel vor zääni.",
+            "S'isch fascht viertel vor zääni.",
+            "S'isch grad viertel vor zääni."
+        ],
+        "21:45": [
+            "S'isch Punkt viertel vor zääni.",
+            "S'isch genau viertel vor zääni.",
+            "S'isch viertel vor zääni."
+        ],
+        "21:46": ["S'isch churz nach viertel vor zääni."],
+        "21:47": ["S'isch churz nach viertel vor zääni."],
+        "21:48": [
+            "S'isch churz vor zää vor zääni.",
+            "S'isch fascht zää vor zääni.",
+            "S'isch grad zää vor zääni."
+        ],
+        "21:49": [
+            "S'isch churz vor zää vor zääni.",
+            "S'isch fascht zää vor zääni.",
+            "S'isch grad zää vor zääni."
+        ],
+        "21:50": [
+            "S'isch Punkt zää vor zääni.",
+            "S'isch genau zää vor zääni.",
+            "S'isch zää vor zääni."
+        ],
+        "21:51": ["S'isch churz nach zää vor zääni."],
+        "21:52": ["S'isch churz nach zää vor zääni."],
+        "21:53": [
+            "S'isch churz vor füüf vor zääni.",
+            "S'isch fascht füüf vor zääni.",
+            "S'isch grad füüf vor zääni."
+        ],
+        "21:54": [
+            "S'isch churz vor füüf vor zääni.",
+            "S'isch fascht füüf vor zääni.",
+            "S'isch grad füüf vor zääni."
+        ],
+        "21:55": [
+            "S'isch Punkt füüf vor zääni.",
+            "S'isch füüf vor zääni.",
+            "S'isch genau füüf vor zääni."
+        ],
+        "21:56": ["S'isch churz nach füüf vor zääni."],
+        "21:57": ["S'isch churz nach füüf vor zääni."],
+        "21:58": ["S'isch churz vor zääni.", "S'isch fascht zääni.", "S'isch grad zääni."],
+        "21:59": ["S'isch churz vor zääni.", "S'isch fascht zääni.", "S'isch grad zääni."],
+        "22:00": ["S'isch Punkt zääni.", "S'isch genau zääni.", "S'isch zääni."],
+        "22:01": ["S'isch churz nach zääni."],
+        "22:02": ["S'isch churz nach zääni."],
+        "22:03": [
+            "S'isch churz vor füüf ab zääni.",
+            "S'isch fascht füüf ab zääni.",
+            "S'isch grad füüf ab zääni."
+        ],
+        "22:04": [
+            "S'isch churz vor füüf ab zääni.",
+            "S'isch fascht füüf ab zääni.",
+            "S'isch grad füüf ab zääni."
+        ],
+        "22:05": [
+            "S'isch Punkt füüf ab zääni.",
+            "S'isch füüf ab zääni.",
+            "S'isch genau füüf ab zääni."
+        ],
+        "22:06": ["S'isch churz nach füüf ab zääni."],
+        "22:07": ["S'isch churz nach füüf ab zääni."],
+        "22:08": [
+            "S'isch churz vor zää ab zääni.",
+            "S'isch fascht zää ab zääni.",
+            "S'isch grad zää ab zääni."
+        ],
+        "22:09": [
+            "S'isch churz vor zää ab zääni.",
+            "S'isch fascht zää ab zääni.",
+            "S'isch grad zää ab zääni."
+        ],
+        "22:10": [
+            "S'isch Punkt zää ab zääni.",
+            "S'isch genau zää ab zääni.",
+            "S'isch zää ab zääni."
+        ],
+        "22:11": ["S'isch churz nach zää ab zääni."],
+        "22:12": ["S'isch churz nach zää ab zääni."],
+        "22:13": [
+            "S'isch churz vor viertel ab zääni.",
+            "S'isch fascht viertel ab zääni.",
+            "S'isch grad viertel ab zääni."
+        ],
+        "22:14": [
+            "S'isch churz vor viertel ab zääni.",
+            "S'isch fascht viertel ab zääni.",
+            "S'isch grad viertel ab zääni."
+        ],
+        "22:15": [
+            "S'isch Punkt viertel ab zääni.",
+            "S'isch genau viertel ab zääni.",
+            "S'isch viertel ab zääni."
+        ],
+        "22:16": ["S'isch churz nach viertel ab zääni."],
+        "22:17": ["S'isch churz nach viertel ab zääni."],
+        "22:18": [
+            "S'isch churz vor zwänzg ab zääni.",
+            "S'isch fascht zwänzg ab zääni.",
+            "S'isch grad zwänzg ab zääni."
+        ],
+        "22:19": [
+            "S'isch churz vor zwänzg ab zääni.",
+            "S'isch fascht zwänzg ab zääni.",
+            "S'isch grad zwänzg ab zääni."
+        ],
+        "22:20": [
+            "S'isch Punkt zwänzg ab zääni.",
+            "S'isch genau zwänzg ab zääni.",
+            "S'isch zwänzg ab zääni."
+        ],
+        "22:21": ["S'isch churz nach zwänzg ab zääni."],
+        "22:22": ["S'isch churz nach zwänzg ab zääni."],
+        "22:23": [
+            "S'isch churz vor füüf for halbi elfi.",
+            "S'isch fascht füüf for halbi elfi.",
+            "S'isch grad füüf for halbi elfi."
+        ],
+        "22:24": [
+            "S'isch churz vor füüf for halbi elfi.",
+            "S'isch fascht füüf for halbi elfi.",
+            "S'isch grad füüf for halbi elfi."
+        ],
+        "22:25": [
+            "S'isch Punkt füüf for halbi elfi.",
+            "S'isch füüf for halbi elfi.",
+            "S'isch genau füüf for halbi elfi."
+        ],
+        "22:26": ["S'isch churz nach füüf for halbi elfi."],
+        "22:27": ["S'isch churz nach füüf for halbi elfi."],
+        "22:28": [
+            "S'isch churz vor halbi elfi.",
+            "S'isch fascht halbi elfi.",
+            "S'isch grad halbi elfi."
+        ],
+        "22:29": [
+            "S'isch churz vor halbi elfi.",
+            "S'isch fascht halbi elfi.",
+            "S'isch grad halbi elfi."
+        ],
+        "22:30": ["S'isch Punkt halbi elfi.", "S'isch genau halbi elfi.", "S'isch halbi elfi."],
+        "22:31": ["S'isch churz nach halbi elfi."],
+        "22:32": ["S'isch churz nach halbi elfi."],
+        "22:33": [
+            "S'isch churz vor füüf ab halbi elfi.",
+            "S'isch fascht füüf ab halbi elfi.",
+            "S'isch grad füüf ab halbi elfi."
+        ],
+        "22:34": [
+            "S'isch churz vor füüf ab halbi elfi.",
+            "S'isch fascht füüf ab halbi elfi.",
+            "S'isch grad füüf ab halbi elfi."
+        ],
+        "22:35": [
+            "S'isch Punkt füüf ab halbi elfi.",
+            "S'isch füüf ab halbi elfi.",
+            "S'isch genau füüf ab halbi elfi."
+        ],
+        "22:36": ["S'isch churz nach füüf ab halbi elfi."],
+        "22:37": ["S'isch churz nach füüf ab halbi elfi."],
+        "22:38": [
+            "S'isch churz vor zwänzg vor elfi.",
+            "S'isch fascht zwänzg vor elfi.",
+            "S'isch grad zwänzg vor elfi."
+        ],
+        "22:39": [
+            "S'isch churz vor zwänzg vor elfi.",
+            "S'isch fascht zwänzg vor elfi.",
+            "S'isch grad zwänzg vor elfi."
+        ],
+        "22:40": [
+            "S'isch Punkt zwänzg vor elfi.",
+            "S'isch genau zwänzg vor elfi.",
+            "S'isch zwänzg vor elfi."
+        ],
+        "22:41": ["S'isch churz nach zwänzg vor elfi."],
+        "22:42": ["S'isch churz nach zwänzg vor elfi."],
+        "22:43": [
+            "S'isch churz vor viertel vor elfi.",
+            "S'isch fascht viertel vor elfi.",
+            "S'isch grad viertel vor elfi."
+        ],
+        "22:44": [
+            "S'isch churz vor viertel vor elfi.",
+            "S'isch fascht viertel vor elfi.",
+            "S'isch grad viertel vor elfi."
+        ],
+        "22:45": [
+            "S'isch Punkt viertel vor elfi.",
+            "S'isch genau viertel vor elfi.",
+            "S'isch viertel vor elfi."
+        ],
+        "22:46": ["S'isch churz nach viertel vor elfi."],
+        "22:47": ["S'isch churz nach viertel vor elfi."],
+        "22:48": [
+            "S'isch churz vor zää vor elfi.",
+            "S'isch fascht zää vor elfi.",
+            "S'isch grad zää vor elfi."
+        ],
+        "22:49": [
+            "S'isch churz vor zää vor elfi.",
+            "S'isch fascht zää vor elfi.",
+            "S'isch grad zää vor elfi."
+        ],
+        "22:50": [
+            "S'isch Punkt zää vor elfi.",
+            "S'isch genau zää vor elfi.",
+            "S'isch zää vor elfi."
+        ],
+        "22:51": ["S'isch churz nach zää vor elfi."],
+        "22:52": ["S'isch churz nach zää vor elfi."],
+        "22:53": [
+            "S'isch churz vor füüf vor elfi.",
+            "S'isch fascht füüf vor elfi.",
+            "S'isch grad füüf vor elfi."
+        ],
+        "22:54": [
+            "S'isch churz vor füüf vor elfi.",
+            "S'isch fascht füüf vor elfi.",
+            "S'isch grad füüf vor elfi."
+        ],
+        "22:55": [
+            "S'isch Punkt füüf vor elfi.",
+            "S'isch füüf vor elfi.",
+            "S'isch genau füüf vor elfi."
+        ],
+        "22:56": ["S'isch churz nach füüf vor elfi."],
+        "22:57": ["S'isch churz nach füüf vor elfi."],
+        "22:58": ["S'isch churz vor elfi.", "S'isch fascht elfi.", "S'isch grad elfi."],
+        "22:59": ["S'isch churz vor elfi.", "S'isch fascht elfi.", "S'isch grad elfi."],
+        "23:00": ["S'isch Punkt elfi.", "S'isch elfi.", "S'isch genau elfi."],
+        "23:01": ["S'isch churz nach elfi."],
+        "23:02": ["S'isch churz nach elfi."],
+        "23:03": [
+            "S'isch churz vor füüf ab elfi.",
+            "S'isch fascht füüf ab elfi.",
+            "S'isch grad füüf ab elfi."
+        ],
+        "23:04": [
+            "S'isch churz vor füüf ab elfi.",
+            "S'isch fascht füüf ab elfi.",
+            "S'isch grad füüf ab elfi."
+        ],
+        "23:05": [
+            "S'isch Punkt füüf ab elfi.",
+            "S'isch füüf ab elfi.",
+            "S'isch genau füüf ab elfi."
+        ],
+        "23:06": ["S'isch churz nach füüf ab elfi."],
+        "23:07": ["S'isch churz nach füüf ab elfi."],
+        "23:08": [
+            "S'isch churz vor zää ab elfi.",
+            "S'isch fascht zää ab elfi.",
+            "S'isch grad zää ab elfi."
+        ],
+        "23:09": [
+            "S'isch churz vor zää ab elfi.",
+            "S'isch fascht zää ab elfi.",
+            "S'isch grad zää ab elfi."
+        ],
+        "23:10": ["S'isch Punkt zää ab elfi.", "S'isch genau zää ab elfi.", "S'isch zää ab elfi."],
+        "23:11": ["S'isch churz nach zää ab elfi."],
+        "23:12": ["S'isch churz nach zää ab elfi."],
+        "23:13": [
+            "S'isch churz vor viertel ab elfi.",
+            "S'isch fascht viertel ab elfi.",
+            "S'isch grad viertel ab elfi."
+        ],
+        "23:14": [
+            "S'isch churz vor viertel ab elfi.",
+            "S'isch fascht viertel ab elfi.",
+            "S'isch grad viertel ab elfi."
+        ],
+        "23:15": [
+            "S'isch Punkt viertel ab elfi.",
+            "S'isch genau viertel ab elfi.",
+            "S'isch viertel ab elfi."
+        ],
+        "23:16": ["S'isch churz nach viertel ab elfi."],
+        "23:17": ["S'isch churz nach viertel ab elfi."],
+        "23:18": [
+            "S'isch churz vor zwänzg ab elfi.",
+            "S'isch fascht zwänzg ab elfi.",
+            "S'isch grad zwänzg ab elfi."
+        ],
+        "23:19": [
+            "S'isch churz vor zwänzg ab elfi.",
+            "S'isch fascht zwänzg ab elfi.",
+            "S'isch grad zwänzg ab elfi."
+        ],
+        "23:20": [
+            "S'isch Punkt zwänzg ab elfi.",
+            "S'isch genau zwänzg ab elfi.",
+            "S'isch zwänzg ab elfi."
+        ],
+        "23:21": ["S'isch churz nach zwänzg ab elfi."],
+        "23:22": ["S'isch churz nach zwänzg ab elfi."],
+        "23:23": [
+            "S'isch churz vor füüf for halbi zwölfi.",
+            "S'isch fascht füüf for halbi zwölfi.",
+            "S'isch grad füüf for halbi zwölfi."
+        ],
+        "23:24": [
+            "S'isch churz vor füüf for halbi zwölfi.",
+            "S'isch fascht füüf for halbi zwölfi.",
+            "S'isch grad füüf for halbi zwölfi."
+        ],
+        "23:25": [
+            "S'isch Punkt füüf for halbi zwölfi.",
+            "S'isch füüf for halbi zwölfi.",
+            "S'isch genau füüf for halbi zwölfi."
+        ],
+        "23:26": ["S'isch churz nach füüf for halbi zwölfi."],
+        "23:27": ["S'isch churz nach füüf for halbi zwölfi."],
+        "23:28": [
+            "S'isch churz vor halbi zwölfi.",
+            "S'isch fascht halbi zwölfi.",
+            "S'isch grad halbi zwölfi."
+        ],
+        "23:29": [
+            "S'isch churz vor halbi zwölfi.",
+            "S'isch fascht halbi zwölfi.",
+            "S'isch grad halbi zwölfi."
+        ],
+        "23:30": [
+            "S'isch Punkt halbi zwölfi.",
+            "S'isch genau halbi zwölfi.",
+            "S'isch halbi zwölfi."
+        ],
+        "23:31": ["S'isch churz nach halbi zwölfi."],
+        "23:32": ["S'isch churz nach halbi zwölfi."],
+        "23:33": [
+            "S'isch churz vor füüf ab halbi zwölfi.",
+            "S'isch fascht füüf ab halbi zwölfi.",
+            "S'isch grad füüf ab halbi zwölfi."
+        ],
+        "23:34": [
+            "S'isch churz vor füüf ab halbi zwölfi.",
+            "S'isch fascht füüf ab halbi zwölfi.",
+            "S'isch grad füüf ab halbi zwölfi."
+        ],
+        "23:35": [
+            "S'isch Punkt füüf ab halbi zwölfi.",
+            "S'isch füüf ab halbi zwölfi.",
+            "S'isch genau füüf ab halbi zwölfi."
+        ],
+        "23:36": ["S'isch churz nach füüf ab halbi zwölfi."],
+        "23:37": ["S'isch churz nach füüf ab halbi zwölfi."],
+        "23:38": [
+            "S'isch churz vor zwänzg vor zwölfi.",
+            "S'isch fascht zwänzg vor zwölfi.",
+            "S'isch grad zwänzg vor zwölfi."
+        ],
+        "23:39": [
+            "S'isch churz vor zwänzg vor zwölfi.",
+            "S'isch fascht zwänzg vor zwölfi.",
+            "S'isch grad zwänzg vor zwölfi."
+        ],
+        "23:40": [
+            "S'isch Punkt zwänzg vor zwölfi.",
+            "S'isch genau zwänzg vor zwölfi.",
+            "S'isch zwänzg vor zwölfi."
+        ],
+        "23:41": ["S'isch churz nach zwänzg vor zwölfi."],
+        "23:42": ["S'isch churz nach zwänzg vor zwölfi."],
+        "23:43": [
+            "S'isch churz vor viertel vor zwölfi.",
+            "S'isch fascht viertel vor zwölfi.",
+            "S'isch grad viertel vor zwölfi."
+        ],
+        "23:44": [
+            "S'isch churz vor viertel vor zwölfi.",
+            "S'isch fascht viertel vor zwölfi.",
+            "S'isch grad viertel vor zwölfi."
+        ],
+        "23:45": [
+            "S'isch Punkt viertel vor zwölfi.",
+            "S'isch genau viertel vor zwölfi.",
+            "S'isch viertel vor zwölfi."
+        ],
+        "23:46": ["S'isch churz nach viertel vor zwölfi."],
+        "23:47": ["S'isch churz nach viertel vor zwölfi."],
+        "23:48": [
+            "S'isch churz vor zää vor zwölfi.",
+            "S'isch fascht zää vor zwölfi.",
+            "S'isch grad zää vor zwölfi."
+        ],
+        "23:49": [
+            "S'isch churz vor zää vor zwölfi.",
+            "S'isch fascht zää vor zwölfi.",
+            "S'isch grad zää vor zwölfi."
+        ],
+        "23:50": [
+            "S'isch Punkt zää vor zwölfi.",
+            "S'isch genau zää vor zwölfi.",
+            "S'isch zää vor zwölfi."
+        ],
+        "23:51": ["S'isch churz nach zää vor zwölfi."],
+        "23:52": ["S'isch churz nach zää vor zwölfi."],
+        "23:53": [
+            "S'isch churz vor füüf vor zwölfi.",
+            "S'isch fascht füüf vor zwölfi.",
+            "S'isch grad füüf vor zwölfi."
+        ],
+        "23:54": [
+            "S'isch churz vor füüf vor zwölfi.",
+            "S'isch fascht füüf vor zwölfi.",
+            "S'isch grad füüf vor zwölfi."
+        ],
+        "23:55": [
+            "S'isch Punkt füüf vor zwölfi.",
+            "S'isch füüf vor zwölfi.",
+            "S'isch genau füüf vor zwölfi."
+        ],
+        "23:56": ["S'isch churz nach füüf vor zwölfi."],
+        "23:57": ["S'isch churz nach füüf vor zwölfi."],
+        "23:58": ["Churz vor Mitternacht."],
+        "23:59": ["Churz vor Mitternacht."]
+    }
+}

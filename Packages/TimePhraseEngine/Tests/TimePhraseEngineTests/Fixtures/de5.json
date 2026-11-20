@@ -1,0 +1,3725 @@
+{
+    "variant": "de5",
+    "phrases": {
+        "00:00": ["Dat is genau Middernacht"],
+        "00:01": ["Dat is na Mitternacht."],
+        "00:02": ["Dat is na Mitternacht."],
+        "00:03": [
+            "Dat is all meist fief na twölf.",
+            "Dat is glieks fief na twölf.",
+            "Dat is ni ganz fief na twölf."
+        ],
+        "00:04": [
+            "Dat is all meist fief na twölf.",
+            "Dat is glieks fief na twölf.",
+            "Dat is ni ganz fief na twölf."
+        ],
+        "00:05": ["Dat is fief na twölf."],
+        "00:06": ["Dat is kört na fief na twölf."],
+        "00:07": ["Dat is kört na fief na twölf."],
+        "00:08": [
+            "Dat is all meist teihn na twölf.",
+            "Dat is glieks teihn na twölf.",
+            "Dat is ni ganz teihn na twölf."
+        ],
+        "00:09": [
+            "Dat is all meist teihn na twölf.",
+            "Dat is glieks teihn na twölf.",
+            "Dat is ni ganz teihn na twölf."
+        ],
+        "00:10": ["Dat is teihn na twölf."],
+        "00:11": ["Dat is kört na teihn na twölf."],
+        "00:12": ["Dat is kört na teihn na twölf."],
+        "00:13": [
+            "Dat is all meist viertel na twölf.",
+            "Dat is glieks viertel na twölf.",
+            "Dat is ni ganz viertel na twölf."
+        ],
+        "00:14": [
+            "Dat is all meist viertel na twölf.",
+            "Dat is glieks viertel na twölf.",
+            "Dat is ni ganz viertel na twölf."
+        ],
+        "00:15": ["Dat is viertel na twölf."],
+        "00:16": ["Dat is kört na viertel na twölf."],
+        "00:17": ["Dat is kört na viertel na twölf."],
+        "00:18": [
+            "Dat is all meist twintig na twölf.",
+            "Dat is glieks twintig na twölf.",
+            "Dat is ni ganz twintig na twölf."
+        ],
+        "00:19": [
+            "Dat is all meist twintig na twölf.",
+            "Dat is glieks twintig na twölf.",
+            "Dat is ni ganz twintig na twölf."
+        ],
+        "00:20": ["Dat is twintig na twölf."],
+        "00:21": ["Dat is kört na twintig na twölf."],
+        "00:22": ["Dat is kört na twintig na twölf."],
+        "00:23": [
+            "Dat is all meist fief vör half een.",
+            "Dat is glieks fief vör half een.",
+            "Dat is ni ganz fief vör half een."
+        ],
+        "00:24": [
+            "Dat is all meist fief vör half een.",
+            "Dat is glieks fief vör half een.",
+            "Dat is ni ganz fief vör half een."
+        ],
+        "00:25": ["Dat is fief vör half een."],
+        "00:26": ["Dat is kört na fief vör half een."],
+        "00:27": ["Dat is kört na fief vör half een."],
+        "00:28": [
+            "Dat is all meist half een.",
+            "Dat is glieks half een.",
+            "Dat is ni ganz half een."
+        ],
+        "00:29": [
+            "Dat is all meist half een.",
+            "Dat is glieks half een.",
+            "Dat is ni ganz half een."
+        ],
+        "00:30": ["Dat is half een."],
+        "00:31": ["Dat is kört na half een."],
+        "00:32": ["Dat is kört na half een."],
+        "00:33": [
+            "Dat is all meist fief na half een.",
+            "Dat is glieks fief na half een.",
+            "Dat is ni ganz fief na half een."
+        ],
+        "00:34": [
+            "Dat is all meist fief na half een.",
+            "Dat is glieks fief na half een.",
+            "Dat is ni ganz fief na half een."
+        ],
+        "00:35": ["Dat is fief na half een."],
+        "00:36": ["Dat is kört na fief na half een."],
+        "00:37": ["Dat is kört na fief na half een."],
+        "00:38": [
+            "Dat is all meist twintig vör een.",
+            "Dat is glieks twintig vör een.",
+            "Dat is ni ganz twintig vör een."
+        ],
+        "00:39": [
+            "Dat is all meist twintig vör een.",
+            "Dat is glieks twintig vör een.",
+            "Dat is ni ganz twintig vör een."
+        ],
+        "00:40": ["Dat is twintig vör een."],
+        "00:41": ["Dat is kört na twintig vör een."],
+        "00:42": ["Dat is kört na twintig vör een."],
+        "00:43": [
+            "Dat is all meist viertel vör een.",
+            "Dat is glieks viertel vör een.",
+            "Dat is ni ganz viertel vör een."
+        ],
+        "00:44": [
+            "Dat is all meist viertel vör een.",
+            "Dat is glieks viertel vör een.",
+            "Dat is ni ganz viertel vör een."
+        ],
+        "00:45": ["Dat is viertel vör een."],
+        "00:46": ["Dat is kört na viertel vör een."],
+        "00:47": ["Dat is kört na viertel vör een."],
+        "00:48": [
+            "Dat is all meist teihn vör een.",
+            "Dat is glieks teihn vör een.",
+            "Dat is ni ganz teihn vör een."
+        ],
+        "00:49": [
+            "Dat is all meist teihn vör een.",
+            "Dat is glieks teihn vör een.",
+            "Dat is ni ganz teihn vör een."
+        ],
+        "00:50": ["Dat is teihn vör een."],
+        "00:51": ["Dat is kört na teihn vör een."],
+        "00:52": ["Dat is kört na teihn vör een."],
+        "00:53": [
+            "Dat is all meist fief vör een.",
+            "Dat is glieks fief vör een.",
+            "Dat is ni ganz fief vör een."
+        ],
+        "00:54": [
+            "Dat is all meist fief vör een.",
+            "Dat is glieks fief vör een.",
+            "Dat is ni ganz fief vör een."
+        ],
+        "00:55": ["Dat is fief vör een."],
+        "00:56": ["Dat is kört na fief vör een."],
+        "00:57": ["Dat is kört na fief vör een."],
+        "00:58": ["Glieks ia dat Klock een."],
+        "00:59": ["Glieks ia dat Klock een."],
+        "01:00": ["Jetzt is Klock een."],
+        "01:01": ["Dat ist kört na een."],
+        "01:02": ["Dat ist kört na een."],
+        "01:03": [
+            "Dat is all meist fief na een.",
+            "Dat is glieks fief na een.",
+            "Dat is ni ganz fief na een."
+        ],
+        "01:04": [
+            "Dat is all meist fief na een.",
+            "Dat is glieks fief na een.",
+            "Dat is ni ganz fief na een."
+        ],
+        "01:05": ["Dat is fief na een."],
+        "01:06": ["Dat is kört na fief na een."],
+        "01:07": ["Dat is kört na fief na een."],
+        "01:08": [
+            "Dat is all meist teihn na een.",
+            "Dat is glieks teihn na een.",
+            "Dat is ni ganz teihn na een."
+        ],
+        "01:09": [
+            "Dat is all meist teihn na een.",
+            "Dat is glieks teihn na een.",
+            "Dat is ni ganz teihn na een."
+        ],
+        "01:10": ["Dat is teihn na een."],
+        "01:11": ["Dat is kört na teihn na een."],
+        "01:12": ["Dat is kört na teihn na een."],
+        "01:13": [
+            "Dat is all meist viertel na een.",
+            "Dat is glieks viertel na een.",
+            "Dat is ni ganz viertel na een."
+        ],
+        "01:14": [
+            "Dat is all meist viertel na een.",
+            "Dat is glieks viertel na een.",
+            "Dat is ni ganz viertel na een."
+        ],
+        "01:15": ["Dat is viertel na een."],
+        "01:16": ["Dat is kört na viertel na een."],
+        "01:17": ["Dat is kört na viertel na een."],
+        "01:18": [
+            "Dat is all meist twintig na een.",
+            "Dat is glieks twintig na een.",
+            "Dat is ni ganz twintig na een."
+        ],
+        "01:19": [
+            "Dat is all meist twintig na een.",
+            "Dat is glieks twintig na een.",
+            "Dat is ni ganz twintig na een."
+        ],
+        "01:20": ["Dat is twintig na een."],
+        "01:21": ["Dat is kört na twintig na een."],
+        "01:22": ["Dat is kört na twintig na een."],
+        "01:23": [
+            "Dat is all meist fief vör halwi twee.",
+            "Dat is glieks fief vör halwi twee.",
+            "Dat is ni ganz fief vör halwi twee."
+        ],
+        "01:24": [
+            "Dat is all meist fief vör halwi twee.",
+            "Dat is glieks fief vör halwi twee.",
+            "Dat is ni ganz fief vör halwi twee."
+        ],
+        "01:25": ["Dat is fief vör halwi twee."],
+        "01:26": ["Dat is kört na fief vör halwi twee."],
+        "01:27": ["Dat is kört na fief vör halwi twee."],
+        "01:28": [
+            "Dat is all meist halwi twee.",
+            "Dat is glieks halwi twee.",
+            "Dat is ni ganz halwi twee."
+        ],
+        "01:29": [
+            "Dat is all meist halwi twee.",
+            "Dat is glieks halwi twee.",
+            "Dat is ni ganz halwi twee."
+        ],
+        "01:30": ["Dat is halwi twee."],
+        "01:31": ["Dat is kört na halwi twee."],
+        "01:32": ["Dat is kört na halwi twee."],
+        "01:33": [
+            "Dat is all meist fief na halwi twee.",
+            "Dat is glieks fief na halwi twee.",
+            "Dat is ni ganz fief na halwi twee."
+        ],
+        "01:34": [
+            "Dat is all meist fief na halwi twee.",
+            "Dat is glieks fief na halwi twee.",
+            "Dat is ni ganz fief na halwi twee."
+        ],
+        "01:35": ["Dat is fief na halwi twee."],
+        "01:36": ["Dat is kört na fief na halwi twee."],
+        "01:37": ["Dat is kört na fief na halwi twee."],
+        "01:38": [
+            "Dat is all meist twintig vör twee.",
+            "Dat is glieks twintig vör twee.",
+            "Dat is ni ganz twintig vör twee."
+        ],
+        "01:39": [
+            "Dat is all meist twintig vör twee.",
+            "Dat is glieks twintig vör twee.",
+            "Dat is ni ganz twintig vör twee."
+        ],
+        "01:40": ["Dat is twintig vör twee."],
+        "01:41": ["Dat is kört na twintig vör twee."],
+        "01:42": ["Dat is kört na twintig vör twee."],
+        "01:43": [
+            "Dat is all meist viertel vör twee.",
+            "Dat is glieks viertel vör twee.",
+            "Dat is ni ganz viertel vör twee."
+        ],
+        "01:44": [
+            "Dat is all meist viertel vör twee.",
+            "Dat is glieks viertel vör twee.",
+            "Dat is ni ganz viertel vör twee."
+        ],
+        "01:45": ["Dat is viertel vör twee."],
+        "01:46": ["Dat is kört na viertel vör twee."],
+        "01:47": ["Dat is kört na viertel vör twee."],
+        "01:48": [
+            "Dat is all meist teihn vör twee.",
+            "Dat is glieks teihn vör twee.",
+            "Dat is ni ganz teihn vör twee."
+        ],
+        "01:49": [
+            "Dat is all meist teihn vör twee.",
+            "Dat is glieks teihn vör twee.",
+            "Dat is ni ganz teihn vör twee."
+        ],
+        "01:50": ["Dat is teihn vör twee."],
+        "01:51": ["Dat is kört na teihn vör twee."],
+        "01:52": ["Dat is kört na teihn vör twee."],
+        "01:53": [
+            "Dat is all meist fief vör twee.",
+            "Dat is glieks fief vör twee.",
+            "Dat is ni ganz fief vör twee."
+        ],
+        "01:54": [
+            "Dat is all meist fief vör twee.",
+            "Dat is glieks fief vör twee.",
+            "Dat is ni ganz fief vör twee."
+        ],
+        "01:55": ["Dat is fief vör twee."],
+        "01:56": ["Dat is kört na fief vör twee."],
+        "01:57": ["Dat is kört na fief vör twee."],
+        "01:58": [
+            "Dat is all meist Klock twee.",
+            "Dat is glieks Klock twee.",
+            "Dat is ni ganz Klock twee."
+        ],
+        "01:59": [
+            "Dat is all meist Klock twee.",
+            "Dat is glieks Klock twee.",
+            "Dat is ni ganz Klock twee."
+        ],
+        "02:00": ["Dat is Klock twee."],
+        "02:01": ["Dat is kört na Klock twee."],
+        "02:02": ["Dat is kört na Klock twee."],
+        "02:03": [
+            "Dat is all meist fief na twee.",
+            "Dat is glieks fief na twee.",
+            "Dat is ni ganz fief na twee."
+        ],
+        "02:04": [
+            "Dat is all meist fief na twee.",
+            "Dat is glieks fief na twee.",
+            "Dat is ni ganz fief na twee."
+        ],
+        "02:05": ["Dat is fief na twee."],
+        "02:06": ["Dat is kört na fief na twee."],
+        "02:07": ["Dat is kört na fief na twee."],
+        "02:08": [
+            "Dat is all meist teihn na twee.",
+            "Dat is glieks teihn na twee.",
+            "Dat is ni ganz teihn na twee."
+        ],
+        "02:09": [
+            "Dat is all meist teihn na twee.",
+            "Dat is glieks teihn na twee.",
+            "Dat is ni ganz teihn na twee."
+        ],
+        "02:10": ["Dat is teihn na twee."],
+        "02:11": ["Dat is kört na teihn na twee."],
+        "02:12": ["Dat is kört na teihn na twee."],
+        "02:13": [
+            "Dat is all meist viertel na twee.",
+            "Dat is glieks viertel na twee.",
+            "Dat is ni ganz viertel na twee."
+        ],
+        "02:14": [
+            "Dat is all meist viertel na twee.",
+            "Dat is glieks viertel na twee.",
+            "Dat is ni ganz viertel na twee."
+        ],
+        "02:15": ["Dat is viertel na twee."],
+        "02:16": ["Dat is kört na viertel na twee."],
+        "02:17": ["Dat is kört na viertel na twee."],
+        "02:18": [
+            "Dat is all meist twintig na twee.",
+            "Dat is glieks twintig na twee.",
+            "Dat is ni ganz twintig na twee."
+        ],
+        "02:19": [
+            "Dat is all meist twintig na twee.",
+            "Dat is glieks twintig na twee.",
+            "Dat is ni ganz twintig na twee."
+        ],
+        "02:20": ["Dat is twintig na twee."],
+        "02:21": ["Dat is kört na twintig na twee."],
+        "02:22": ["Dat is kört na twintig na twee."],
+        "02:23": [
+            "Dat is all meist fief vör halwi dree.",
+            "Dat is glieks fief vör halwi dree.",
+            "Dat is ni ganz fief vör halwi dree."
+        ],
+        "02:24": [
+            "Dat is all meist fief vör halwi dree.",
+            "Dat is glieks fief vör halwi dree.",
+            "Dat is ni ganz fief vör halwi dree."
+        ],
+        "02:25": ["Dat is fief vör halwi dree."],
+        "02:26": ["Dat is kört na fief vör halwi dree."],
+        "02:27": ["Dat is kört na fief vör halwi dree."],
+        "02:28": [
+            "Dat is all meist halwi dree.",
+            "Dat is glieks halwi dree.",
+            "Dat is ni ganz halwi dree."
+        ],
+        "02:29": [
+            "Dat is all meist halwi dree.",
+            "Dat is glieks halwi dree.",
+            "Dat is ni ganz halwi dree."
+        ],
+        "02:30": ["Dat is halwi dree."],
+        "02:31": ["Dat is kört na halwi dree."],
+        "02:32": ["Dat is kört na halwi dree."],
+        "02:33": [
+            "Dat is all meist fief na halwi dree.",
+            "Dat is glieks fief na halwi dree.",
+            "Dat is ni ganz fief na halwi dree."
+        ],
+        "02:34": [
+            "Dat is all meist fief na halwi dree.",
+            "Dat is glieks fief na halwi dree.",
+            "Dat is ni ganz fief na halwi dree."
+        ],
+        "02:35": ["Dat is fief na halwi dree."],
+        "02:36": ["Dat is kört na fief na halwi dree."],
+        "02:37": ["Dat is kört na fief na halwi dree."],
+        "02:38": [
+            "Dat is all meist twintig vör dree.",
+            "Dat is glieks twintig vör dree.",
+            "Dat is ni ganz twintig vör dree."
+        ],
+        "02:39": [
+            "Dat is all meist twintig vör dree.",
+            "Dat is glieks twintig vör dree.",
+            "Dat is ni ganz twintig vör dree."
+        ],
+        "02:40": ["Dat is twintig vör dree."],
+        "02:41": ["Dat is kört na twintig vör dree."],
+        "02:42": ["Dat is kört na twintig vör dree."],
+        "02:43": [
+            "Dat is all meist viertel vör dree.",
+            "Dat is glieks viertel vör dree.",
+            "Dat is ni ganz viertel vör dree."
+        ],
+        "02:44": [
+            "Dat is all meist viertel vör dree.",
+            "Dat is glieks viertel vör dree.",
+            "Dat is ni ganz viertel vör dree."
+        ],
+        "02:45": ["Dat is viertel vör dree."],
+        "02:46": ["Dat is kört na viertel vör dree."],
+        "02:47": ["Dat is kört na viertel vör dree."],
+        "02:48": [
+            "Dat is all meist teihn vör dree.",
+            "Dat is glieks teihn vör dree.",
+            "Dat is ni ganz teihn vör dree."
+        ],
+        "02:49": [
+            "Dat is all meist teihn vör dree.",
+            "Dat is glieks teihn vör dree.",
+            "Dat is ni ganz teihn vör dree."
+        ],
+        "02:50": ["Dat is teihn vör dree."],
+        "02:51": ["Dat is kört na teihn vör dree."],
+        "02:52": ["Dat is kört na teihn vör dree."],
+        "02:53": [
+            "Dat is all meist fief vör dree.",
+            "Dat is glieks fief vör dree.",
+            "Dat is ni ganz fief vör dree."
+        ],
+        "02:54": [
+            "Dat is all meist fief vör dree.",
+            "Dat is glieks fief vör dree.",
+            "Dat is ni ganz fief vör dree."
+        ],
+        "02:55": ["Dat is fief vör dree."],
+        "02:56": ["Dat is kört na fief vör dree."],
+        "02:57": ["Dat is kört na fief vör dree."],
+        "02:58": [
+            "Dat is all meist Klock dree.",
+            "Dat is glieks Klock dree.",
+            "Dat is ni ganz Klock dree."
+        ],
+        "02:59": [
+            "Dat is all meist Klock dree.",
+            "Dat is glieks Klock dree.",
+            "Dat is ni ganz Klock dree."
+        ],
+        "03:00": ["Dat is Klock dree."],
+        "03:01": ["Dat is kört na Klock dree."],
+        "03:02": ["Dat is kört na Klock dree."],
+        "03:03": [
+            "Dat is all meist fief na dree.",
+            "Dat is glieks fief na dree.",
+            "Dat is ni ganz fief na dree."
+        ],
+        "03:04": [
+            "Dat is all meist fief na dree.",
+            "Dat is glieks fief na dree.",
+            "Dat is ni ganz fief na dree."
+        ],
+        "03:05": ["Dat is fief na dree."],
+        "03:06": ["Dat is kört na fief na dree."],
+        "03:07": ["Dat is kört na fief na dree."],
+        "03:08": [
+            "Dat is all meist teihn na dree.",
+            "Dat is glieks teihn na dree.",
+            "Dat is ni ganz teihn na dree."
+        ],
+        "03:09": [
+            "Dat is all meist teihn na dree.",
+            "Dat is glieks teihn na dree.",
+            "Dat is ni ganz teihn na dree."
+        ],
+        "03:10": ["Dat is teihn na dree."],
+        "03:11": ["Dat is kört na teihn na dree."],
+        "03:12": ["Dat is kört na teihn na dree."],
+        "03:13": [
+            "Dat is all meist viertel na dree.",
+            "Dat is glieks viertel na dree.",
+            "Dat is ni ganz viertel na dree."
+        ],
+        "03:14": [
+            "Dat is all meist viertel na dree.",
+            "Dat is glieks viertel na dree.",
+            "Dat is ni ganz viertel na dree."
+        ],
+        "03:15": ["Dat is viertel na dree."],
+        "03:16": ["Dat is kört na viertel na dree."],
+        "03:17": ["Dat is kört na viertel na dree."],
+        "03:18": [
+            "Dat is all meist twintig na dree.",
+            "Dat is glieks twintig na dree.",
+            "Dat is ni ganz twintig na dree."
+        ],
+        "03:19": [
+            "Dat is all meist twintig na dree.",
+            "Dat is glieks twintig na dree.",
+            "Dat is ni ganz twintig na dree."
+        ],
+        "03:20": ["Dat is twintig na dree."],
+        "03:21": ["Dat is kört na twintig na dree."],
+        "03:22": ["Dat is kört na twintig na dree."],
+        "03:23": [
+            "Dat is all meist fief vör halwi veer.",
+            "Dat is glieks fief vör halwi veer.",
+            "Dat is ni ganz fief vör halwi veer."
+        ],
+        "03:24": [
+            "Dat is all meist fief vör halwi veer.",
+            "Dat is glieks fief vör halwi veer.",
+            "Dat is ni ganz fief vör halwi veer."
+        ],
+        "03:25": ["Dat is fief vör halwi veer."],
+        "03:26": ["Dat is kört na fief vör halwi veer."],
+        "03:27": ["Dat is kört na fief vör halwi veer."],
+        "03:28": [
+            "Dat is all meist halwi veer.",
+            "Dat is glieks halwi veer.",
+            "Dat is ni ganz halwi veer."
+        ],
+        "03:29": [
+            "Dat is all meist halwi veer.",
+            "Dat is glieks halwi veer.",
+            "Dat is ni ganz halwi veer."
+        ],
+        "03:30": ["Dat is halwi veer."],
+        "03:31": ["Dat is kört na halwi veer."],
+        "03:32": ["Dat is kört na halwi veer."],
+        "03:33": [
+            "Dat is all meist fief na halwi veer.",
+            "Dat is glieks fief na halwi veer.",
+            "Dat is ni ganz fief na halwi veer."
+        ],
+        "03:34": [
+            "Dat is all meist fief na halwi veer.",
+            "Dat is glieks fief na halwi veer.",
+            "Dat is ni ganz fief na halwi veer."
+        ],
+        "03:35": ["Dat is fief na halwi veer."],
+        "03:36": ["Dat is kört na fief na halwi veer."],
+        "03:37": ["Dat is kört na fief na halwi veer."],
+        "03:38": [
+            "Dat is all meist twintig vör veer.",
+            "Dat is glieks twintig vör veer.",
+            "Dat is ni ganz twintig vör veer."
+        ],
+        "03:39": [
+            "Dat is all meist twintig vör veer.",
+            "Dat is glieks twintig vör veer.",
+            "Dat is ni ganz twintig vör veer."
+        ],
+        "03:40": ["Dat is twintig vör veer."],
+        "03:41": ["Dat is kört na twintig vör veer."],
+        "03:42": ["Dat is kört na twintig vör veer."],
+        "03:43": [
+            "Dat is all meist viertel vör veer.",
+            "Dat is glieks viertel vör veer.",
+            "Dat is ni ganz viertel vör veer."
+        ],
+        "03:44": [
+            "Dat is all meist viertel vör veer.",
+            "Dat is glieks viertel vör veer.",
+            "Dat is ni ganz viertel vör veer."
+        ],
+        "03:45": ["Dat is viertel vör veer."],
+        "03:46": ["Dat is kört na viertel vör veer."],
+        "03:47": ["Dat is kört na viertel vör veer."],
+        "03:48": [
+            "Dat is all meist teihn vör veer.",
+            "Dat is glieks teihn vör veer.",
+            "Dat is ni ganz teihn vör veer."
+        ],
+        "03:49": [
+            "Dat is all meist teihn vör veer.",
+            "Dat is glieks teihn vör veer.",
+            "Dat is ni ganz teihn vör veer."
+        ],
+        "03:50": ["Dat is teihn vör veer."],
+        "03:51": ["Dat is kört na teihn vör veer."],
+        "03:52": ["Dat is kört na teihn vör veer."],
+        "03:53": [
+            "Dat is all meist fief vör veer.",
+            "Dat is glieks fief vör veer.",
+            "Dat is ni ganz fief vör veer."
+        ],
+        "03:54": [
+            "Dat is all meist fief vör veer.",
+            "Dat is glieks fief vör veer.",
+            "Dat is ni ganz fief vör veer."
+        ],
+        "03:55": ["Dat is fief vör veer."],
+        "03:56": ["Dat is kört na fief vör veer."],
+        "03:57": ["Dat is kört na fief vör veer."],
+        "03:58": [
+            "Dat is all meist Klock veer.",
+            "Dat is glieks Klock veer.",
+            "Dat is ni ganz Klock veer."
+        ],
+        "03:59": [
+            "Dat is all meist Klock veer.",
+            "Dat is glieks Klock veer.",
+            "Dat is ni ganz Klock veer."
+        ],
+        "04:00": ["Dat is Klock veer."],
+        "04:01": ["Dat is kört na Klock veer."],
+        "04:02": ["Dat is kört na Klock veer."],
+        "04:03": [
+            "Dat is all meist fief na veer.",
+            "Dat is glieks fief na veer.",
+            "Dat is ni ganz fief na veer."
+        ],
+        "04:04": [
+            "Dat is all meist fief na veer.",
+            "Dat is glieks fief na veer.",
+            "Dat is ni ganz fief na veer."
+        ],
+        "04:05": ["Dat is fief na veer."],
+        "04:06": ["Dat is kört na fief na veer."],
+        "04:07": ["Dat is kört na fief na veer."],
+        "04:08": [
+            "Dat is all meist teihn na veer.",
+            "Dat is glieks teihn na veer.",
+            "Dat is ni ganz teihn na veer."
+        ],
+        "04:09": [
+            "Dat is all meist teihn na veer.",
+            "Dat is glieks teihn na veer.",
+            "Dat is ni ganz teihn na veer."
+        ],
+        "04:10": ["Dat is teihn na veer."],
+        "04:11": ["Dat is kört na teihn na veer."],
+        "04:12": ["Dat is kört na teihn na veer."],
+        "04:13": [
+            "Dat is all meist viertel na veer.",
+            "Dat is glieks viertel na veer.",
+            "Dat is ni ganz viertel na veer."
+        ],
+        "04:14": [
+            "Dat is all meist viertel na veer.",
+            "Dat is glieks viertel na veer.",
+            "Dat is ni ganz viertel na veer."
+        ],
+        "04:15": ["Dat is viertel na veer."],
+        "04:16": ["Dat is kört na viertel na veer."],
+        "04:17": ["Dat is kört na viertel na veer."],
+        "04:18": [
+            "Dat is all meist twintig na veer.",
+            "Dat is glieks twintig na veer.",
+            "Dat is ni ganz twintig na veer."
+        ],
+        "04:19": [
+            "Dat is all meist twintig na veer.",
+            "Dat is glieks twintig na veer.",
+            "Dat is ni ganz twintig na veer."
+        ],
+        "04:20": ["Dat is twintig na veer."],
+        "04:21": ["Dat is kört na twintig na veer."],
+        "04:22": ["Dat is kört na twintig na veer."],
+        "04:23": [
+            "Dat is all meist fief vör halwi fief.",
+            "Dat is glieks fief vör halwi fief.",
+            "Dat is ni ganz fief vör halwi fief."
+        ],
+        "04:24": [
+            "Dat is all meist fief vör halwi fief.",
+            "Dat is glieks fief vör halwi fief.",
+            "Dat is ni ganz fief vör halwi fief."
+        ],
+        "04:25": ["Dat is fief vör halwi fief."],
+        "04:26": ["Dat is kört na fief vör halwi fief."],
+        "04:27": ["Dat is kört na fief vör halwi fief."],
+        "04:28": [
+            "Dat is all meist halwi fief.",
+            "Dat is glieks halwi fief.",
+            "Dat is ni ganz halwi fief."
+        ],
+        "04:29": [
+            "Dat is all meist halwi fief.",
+            "Dat is glieks halwi fief.",
+            "Dat is ni ganz halwi fief."
+        ],
+        "04:30": ["Dat is halwi fief."],
+        "04:31": ["Dat is kört na halwi fief."],
+        "04:32": ["Dat is kört na halwi fief."],
+        "04:33": [
+            "Dat is all meist fief na halwi fief.",
+            "Dat is glieks fief na halwi fief.",
+            "Dat is ni ganz fief na halwi fief."
+        ],
+        "04:34": [
+            "Dat is all meist fief na halwi fief.",
+            "Dat is glieks fief na halwi fief.",
+            "Dat is ni ganz fief na halwi fief."
+        ],
+        "04:35": ["Dat is fief na halwi fief."],
+        "04:36": ["Dat is kört na fief na halwi fief."],
+        "04:37": ["Dat is kört na fief na halwi fief."],
+        "04:38": [
+            "Dat is all meist twintig vör fief.",
+            "Dat is glieks twintig vör fief.",
+            "Dat is ni ganz twintig vör fief."
+        ],
+        "04:39": [
+            "Dat is all meist twintig vör fief.",
+            "Dat is glieks twintig vör fief.",
+            "Dat is ni ganz twintig vör fief."
+        ],
+        "04:40": ["Dat is twintig vör fief."],
+        "04:41": ["Dat is kört na twintig vör fief."],
+        "04:42": ["Dat is kört na twintig vör fief."],
+        "04:43": [
+            "Dat is all meist viertel vör fief.",
+            "Dat is glieks viertel vör fief.",
+            "Dat is ni ganz viertel vör fief."
+        ],
+        "04:44": [
+            "Dat is all meist viertel vör fief.",
+            "Dat is glieks viertel vör fief.",
+            "Dat is ni ganz viertel vör fief."
+        ],
+        "04:45": ["Dat is viertel vör fief."],
+        "04:46": ["Dat is kört na viertel vör fief."],
+        "04:47": ["Dat is kört na viertel vör fief."],
+        "04:48": [
+            "Dat is all meist teihn vör fief.",
+            "Dat is glieks teihn vör fief.",
+            "Dat is ni ganz teihn vör fief."
+        ],
+        "04:49": [
+            "Dat is all meist teihn vör fief.",
+            "Dat is glieks teihn vör fief.",
+            "Dat is ni ganz teihn vör fief."
+        ],
+        "04:50": ["Dat is teihn vör fief."],
+        "04:51": ["Dat is kört na teihn vör fief."],
+        "04:52": ["Dat is kört na teihn vör fief."],
+        "04:53": [
+            "Dat is all meist fief vör fief.",
+            "Dat is glieks fief vör fief.",
+            "Dat is ni ganz fief vör fief."
+        ],
+        "04:54": [
+            "Dat is all meist fief vör fief.",
+            "Dat is glieks fief vör fief.",
+            "Dat is ni ganz fief vör fief."
+        ],
+        "04:55": ["Dat is fief vör fief."],
+        "04:56": ["Dat is kört na fief vör fief."],
+        "04:57": ["Dat is kört na fief vör fief."],
+        "04:58": [
+            "Dat is all meist Klock fief.",
+            "Dat is glieks Klock fief.",
+            "Dat is ni ganz Klock fief."
+        ],
+        "04:59": [
+            "Dat is all meist Klock fief.",
+            "Dat is glieks Klock fief.",
+            "Dat is ni ganz Klock fief."
+        ],
+        "05:00": ["Dat is Klock fief."],
+        "05:01": ["Dat is kört na Klock fief."],
+        "05:02": ["Dat is kört na Klock fief."],
+        "05:03": [
+            "Dat is all meist fief na fief.",
+            "Dat is glieks fief na fief.",
+            "Dat is ni ganz fief na fief."
+        ],
+        "05:04": [
+            "Dat is all meist fief na fief.",
+            "Dat is glieks fief na fief.",
+            "Dat is ni ganz fief na fief."
+        ],
+        "05:05": ["Dat is fief na fief."],
+        "05:06": ["Dat is kört na fief na fief."],
+        "05:07": ["Dat is kört na fief na fief."],
+        "05:08": [
+            "Dat is all meist teihn na fief.",
+            "Dat is glieks teihn na fief.",
+            "Dat is ni ganz teihn na fief."
+        ],
+        "05:09": [
+            "Dat is all meist teihn na fief.",
+            "Dat is glieks teihn na fief.",
+            "Dat is ni ganz teihn na fief."
+        ],
+        "05:10": ["Dat is teihn na fief."],
+        "05:11": ["Dat is kört na teihn na fief."],
+        "05:12": ["Dat is kört na teihn na fief."],
+        "05:13": [
+            "Dat is all meist viertel na fief.",
+            "Dat is glieks viertel na fief.",
+            "Dat is ni ganz viertel na fief."
+        ],
+        "05:14": [
+            "Dat is all meist viertel na fief.",
+            "Dat is glieks viertel na fief.",
+            "Dat is ni ganz viertel na fief."
+        ],
+        "05:15": ["Dat is viertel na fief."],
+        "05:16": ["Dat is kört na viertel na fief."],
+        "05:17": ["Dat is kört na viertel na fief."],
+        "05:18": [
+            "Dat is all meist twintig na fief.",
+            "Dat is glieks twintig na fief.",
+            "Dat is ni ganz twintig na fief."
+        ],
+        "05:19": [
+            "Dat is all meist twintig na fief.",
+            "Dat is glieks twintig na fief.",
+            "Dat is ni ganz twintig na fief."
+        ],
+        "05:20": ["Dat is twintig na fief."],
+        "05:21": ["Dat is kört na twintig na fief."],
+        "05:22": ["Dat is kört na twintig na fief."],
+        "05:23": [
+            "Dat is all meist fief vör halwi süss.",
+            "Dat is glieks fief vör halwi süss.",
+            "Dat is ni ganz fief vör halwi süss."
+        ],
+        "05:24": [
+            "Dat is all meist fief vör halwi süss.",
+            "Dat is glieks fief vör halwi süss.",
+            "Dat is ni ganz fief vör halwi süss."
+        ],
+        "05:25": ["Dat is fief vör halwi süss."],
+        "05:26": ["Dat is kört na fief vör halwi süss."],
+        "05:27": ["Dat is kört na fief vör halwi süss."],
+        "05:28": [
+            "Dat is all meist halwi süss.",
+            "Dat is glieks halwi süss.",
+            "Dat is ni ganz halwi süss."
+        ],
+        "05:29": [
+            "Dat is all meist halwi süss.",
+            "Dat is glieks halwi süss.",
+            "Dat is ni ganz halwi süss."
+        ],
+        "05:30": ["Dat is halwi süss."],
+        "05:31": ["Dat is kört na halwi süss."],
+        "05:32": ["Dat is kört na halwi süss."],
+        "05:33": [
+            "Dat is all meist fief na halwi süss.",
+            "Dat is glieks fief na halwi süss.",
+            "Dat is ni ganz fief na halwi süss."
+        ],
+        "05:34": [
+            "Dat is all meist fief na halwi süss.",
+            "Dat is glieks fief na halwi süss.",
+            "Dat is ni ganz fief na halwi süss."
+        ],
+        "05:35": ["Dat is fief na halwi süss."],
+        "05:36": ["Dat is kört na fief na halwi süss."],
+        "05:37": ["Dat is kört na fief na halwi süss."],
+        "05:38": [
+            "Dat is all meist twintig vör süss.",
+            "Dat is glieks twintig vör süss.",
+            "Dat is ni ganz twintig vör süss."
+        ],
+        "05:39": [
+            "Dat is all meist twintig vör süss.",
+            "Dat is glieks twintig vör süss.",
+            "Dat is ni ganz twintig vör süss."
+        ],
+        "05:40": ["Dat is twintig vör süss."],
+        "05:41": ["Dat is kört na twintig vör süss."],
+        "05:42": ["Dat is kört na twintig vör süss."],
+        "05:43": [
+            "Dat is all meist viertel vör süss.",
+            "Dat is glieks viertel vör süss.",
+            "Dat is ni ganz viertel vör süss."
+        ],
+        "05:44": [
+            "Dat is all meist viertel vör süss.",
+            "Dat is glieks viertel vör süss.",
+            "Dat is ni ganz viertel vör süss."
+        ],
+        "05:45": ["Dat is viertel vör süss."],
+        "05:46": ["Dat is kört na viertel vör süss."],
+        "05:47": ["Dat is kört na viertel vör süss."],
+        "05:48": [
+            "Dat is all meist teihn vör süss.",
+            "Dat is glieks teihn vör süss.",
+            "Dat is ni ganz teihn vör süss."
+        ],
+        "05:49": [
+            "Dat is all meist teihn vör süss.",
+            "Dat is glieks teihn vör süss.",
+            "Dat is ni ganz teihn vör süss."
+        ],
+        "05:50": ["Dat is teihn vör süss."],
+        "05:51": ["Dat is kört na teihn vör süss."],
+        "05:52": ["Dat is kört na teihn vör süss."],
+        "05:53": [
+            "Dat is all meist fief vör süss.",
+            "Dat is glieks fief vör süss.",
+            "Dat is ni ganz fief vör süss."
+        ],
+        "05:54": [
+            "Dat is all meist fief vör süss.",
+            "Dat is glieks fief vör süss.",
+            "Dat is ni ganz fief vör süss."
+        ],
+        "05:55": ["Dat is fief vör süss."],
+        "05:56": ["Dat is kört na fief vör süss."],
+        "05:57": ["Dat is kört na fief vör süss."],
+        "05:58": [
+            "Dat is all meist Klock süss.",
+            "Dat is glieks Klock süss.",
+            "Dat is ni ganz Klock süss."
+        ],
+        "05:59": [
+            "Dat is all meist Klock süss.",
+            "Dat is glieks Klock süss.",
+            "Dat is ni ganz Klock süss."
+        ],
+        "06:00": ["Dat is Klock süss."],
+        "06:01": ["Dat is kört na Klock süss."],
+        "06:02": ["Dat is kört na Klock süss."],
+        "06:03": [
+            "Dat is all meist fief na süss.",
+            "Dat is glieks fief na süss.",
+            "Dat is ni ganz fief na süss."
+        ],
+        "06:04": [
+            "Dat is all meist fief na süss.",
+            "Dat is glieks fief na süss.",
+            "Dat is ni ganz fief na süss."
+        ],
+        "06:05": ["Dat is fief na süss."],
+        "06:06": ["Dat is kört na fief na süss."],
+        "06:07": ["Dat is kört na fief na süss."],
+        "06:08": [
+            "Dat is all meist teihn na süss.",
+            "Dat is glieks teihn na süss.",
+            "Dat is ni ganz teihn na süss."
+        ],
+        "06:09": [
+            "Dat is all meist teihn na süss.",
+            "Dat is glieks teihn na süss.",
+            "Dat is ni ganz teihn na süss."
+        ],
+        "06:10": ["Dat is teihn na süss."],
+        "06:11": ["Dat is kört na teihn na süss."],
+        "06:12": ["Dat is kört na teihn na süss."],
+        "06:13": [
+            "Dat is all meist viertel na süss.",
+            "Dat is glieks viertel na süss.",
+            "Dat is ni ganz viertel na süss."
+        ],
+        "06:14": [
+            "Dat is all meist viertel na süss.",
+            "Dat is glieks viertel na süss.",
+            "Dat is ni ganz viertel na süss."
+        ],
+        "06:15": ["Dat is viertel na süss."],
+        "06:16": ["Dat is kört na viertel na süss."],
+        "06:17": ["Dat is kört na viertel na süss."],
+        "06:18": [
+            "Dat is all meist twintig na süss.",
+            "Dat is glieks twintig na süss.",
+            "Dat is ni ganz twintig na süss."
+        ],
+        "06:19": [
+            "Dat is all meist twintig na süss.",
+            "Dat is glieks twintig na süss.",
+            "Dat is ni ganz twintig na süss."
+        ],
+        "06:20": ["Dat is twintig na süss."],
+        "06:21": ["Dat is kört na twintig na süss."],
+        "06:22": ["Dat is kört na twintig na süss."],
+        "06:23": [
+            "Dat is all meist fief vör halwi söben.",
+            "Dat is glieks fief vör halwi söben.",
+            "Dat is ni ganz fief vör halwi söben."
+        ],
+        "06:24": [
+            "Dat is all meist fief vör halwi söben.",
+            "Dat is glieks fief vör halwi söben.",
+            "Dat is ni ganz fief vör halwi söben."
+        ],
+        "06:25": ["Dat is fief vör halwi söben."],
+        "06:26": ["Dat is kört na fief vör halwi söben."],
+        "06:27": ["Dat is kört na fief vör halwi söben."],
+        "06:28": [
+            "Dat is all meist halwi söben.",
+            "Dat is glieks halwi söben.",
+            "Dat is ni ganz halwi söben."
+        ],
+        "06:29": [
+            "Dat is all meist halwi söben.",
+            "Dat is glieks halwi söben.",
+            "Dat is ni ganz halwi söben."
+        ],
+        "06:30": ["Dat is halwi söben."],
+        "06:31": ["Dat is kört na halwi söben."],
+        "06:32": ["Dat is kört na halwi söben."],
+        "06:33": [
+            "Dat is all meist fief na halwi söben.",
+            "Dat is glieks fief na halwi söben.",
+            "Dat is ni ganz fief na halwi söben."
+        ],
+        "06:34": [
+            "Dat is all meist fief na halwi söben.",
+            "Dat is glieks fief na halwi söben.",
+            "Dat is ni ganz fief na halwi söben."
+        ],
+        "06:35": ["Dat is fief na halwi söben."],
+        "06:36": ["Dat is kört na fief na halwi söben."],
+        "06:37": ["Dat is kört na fief na halwi söben."],
+        "06:38": [
+            "Dat is all meist twintig vör söben.",
+            "Dat is glieks twintig vör söben.",
+            "Dat is ni ganz twintig vör söben."
+        ],
+        "06:39": [
+            "Dat is all meist twintig vör söben.",
+            "Dat is glieks twintig vör söben.",
+            "Dat is ni ganz twintig vör söben."
+        ],
+        "06:40": ["Dat is twintig vör söben."],
+        "06:41": ["Dat is kört na twintig vör söben."],
+        "06:42": ["Dat is kört na twintig vör söben."],
+        "06:43": [
+            "Dat is all meist viertel vör söben.",
+            "Dat is glieks viertel vör söben.",
+            "Dat is ni ganz viertel vör söben."
+        ],
+        "06:44": [
+            "Dat is all meist viertel vör söben.",
+            "Dat is glieks viertel vör söben.",
+            "Dat is ni ganz viertel vör söben."
+        ],
+        "06:45": ["Dat is viertel vör söben."],
+        "06:46": ["Dat is kört na viertel vör söben."],
+        "06:47": ["Dat is kört na viertel vör söben."],
+        "06:48": [
+            "Dat is all meist teihn vör söben.",
+            "Dat is glieks teihn vör söben.",
+            "Dat is ni ganz teihn vör söben."
+        ],
+        "06:49": [
+            "Dat is all meist teihn vör söben.",
+            "Dat is glieks teihn vör söben.",
+            "Dat is ni ganz teihn vör söben."
+        ],
+        "06:50": ["Dat is teihn vör söben."],
+        "06:51": ["Dat is kört na teihn vör söben."],
+        "06:52": ["Dat is kört na teihn vör söben."],
+        "06:53": [
+            "Dat is all meist fief vör söben.",
+            "Dat is glieks fief vör söben.",
+            "Dat is ni ganz fief vör söben."
+        ],
+        "06:54": [
+            "Dat is all meist fief vör söben.",
+            "Dat is glieks fief vör söben.",
+            "Dat is ni ganz fief vör söben."
+        ],
+        "06:55": ["Dat is fief vör söben."],
+        "06:56": ["Dat is kört na fief vör söben."],
+        "06:57": ["Dat is kört na fief vör söben."],
+        "06:58": [
+            "Dat is all meist Klock söben.",
+            "Dat is glieks Klock söben.",
+            "Dat is ni ganz Klock söben."
+        ],
+        "06:59": [
+            "Dat is all meist Klock söben.",
+            "Dat is glieks Klock söben.",
+            "Dat is ni ganz Klock söben."
+        ],
+        "07:00": ["Dat is Klock söben."],
+        "07:01": ["Dat is kört na Klock söben."],
+        "07:02": ["Dat is kört na Klock söben."],
+        "07:03": [
+            "Dat is all meist fief na söben.",
+            "Dat is glieks fief na söben.",
+            "Dat is ni ganz fief na söben."
+        ],
+        "07:04": [
+            "Dat is all meist fief na söben.",
+            "Dat is glieks fief na söben.",
+            "Dat is ni ganz fief na söben."
+        ],
+        "07:05": ["Dat is fief na söben."],
+        "07:06": ["Dat is kört na fief na söben."],
+        "07:07": ["Dat is kört na fief na söben."],
+        "07:08": [
+            "Dat is all meist teihn na söben.",
+            "Dat is glieks teihn na söben.",
+            "Dat is ni ganz teihn na söben."
+        ],
+        "07:09": [
+            "Dat is all meist teihn na söben.",
+            "Dat is glieks teihn na söben.",
+            "Dat is ni ganz teihn na söben."
+        ],
+        "07:10": ["Dat is teihn na söben."],
+        "07:11": ["Dat is kört na teihn na söben."],
+        "07:12": ["Dat is kört na teihn na söben."],
+        "07:13": [
+            "Dat is all meist viertel na söben.",
+            "Dat is glieks viertel na söben.",
+            "Dat is ni ganz viertel na söben."
+        ],
+        "07:14": [
+            "Dat is all meist viertel na söben.",
+            "Dat is glieks viertel na söben.",
+            "Dat is ni ganz viertel na söben."
+        ],
+        "07:15": ["Dat is viertel na söben."],
+        "07:16": ["Dat is kört na viertel na söben."],
+        "07:17": ["Dat is kört na viertel na söben."],
+        "07:18": [
+            "Dat is all meist twintig na söben.",
+            "Dat is glieks twintig na söben.",
+            "Dat is ni ganz twintig na söben."
+        ],
+        "07:19": [
+            "Dat is all meist twintig na söben.",
+            "Dat is glieks twintig na söben.",
+            "Dat is ni ganz twintig na söben."
+        ],
+        "07:20": ["Dat is twintig na söben."],
+        "07:21": ["Dat is kört na twintig na söben."],
+        "07:22": ["Dat is kört na twintig na söben."],
+        "07:23": [
+            "Dat is all meist fief vör half acht.",
+            "Dat is glieks fief vör half acht.",
+            "Dat is ni ganz fief vör half acht."
+        ],
+        "07:24": [
+            "Dat is all meist fief vör half acht.",
+            "Dat is glieks fief vör half acht.",
+            "Dat is ni ganz fief vör half acht."
+        ],
+        "07:25": ["Dat is fief vör half acht."],
+        "07:26": ["Dat is kört na fief vör half acht."],
+        "07:27": ["Dat is kört na fief vör half acht."],
+        "07:28": [
+            "Dat is all meist half acht.",
+            "Dat is glieks half acht.",
+            "Dat is ni ganz half acht."
+        ],
+        "07:29": [
+            "Dat is all meist half acht.",
+            "Dat is glieks half acht.",
+            "Dat is ni ganz half acht."
+        ],
+        "07:30": ["Dat is half acht."],
+        "07:31": ["Dat is kört na half acht."],
+        "07:32": ["Dat is kört na half acht."],
+        "07:33": [
+            "Dat is all meist fief na half acht.",
+            "Dat is glieks fief na half acht.",
+            "Dat is ni ganz fief na half acht."
+        ],
+        "07:34": [
+            "Dat is all meist fief na half acht.",
+            "Dat is glieks fief na half acht.",
+            "Dat is ni ganz fief na half acht."
+        ],
+        "07:35": ["Dat is fief na half acht."],
+        "07:36": ["Dat is kört na fief na half acht."],
+        "07:37": ["Dat is kört na fief na half acht."],
+        "07:38": [
+            "Dat is all meist twintig vör acht.",
+            "Dat is glieks twintig vör acht.",
+            "Dat is ni ganz twintig vör acht."
+        ],
+        "07:39": [
+            "Dat is all meist twintig vör acht.",
+            "Dat is glieks twintig vör acht.",
+            "Dat is ni ganz twintig vör acht."
+        ],
+        "07:40": ["Dat is twintig vör acht."],
+        "07:41": ["Dat is kört na twintig vör acht."],
+        "07:42": ["Dat is kört na twintig vör acht."],
+        "07:43": [
+            "Dat is all meist viertel vör acht.",
+            "Dat is glieks viertel vör acht.",
+            "Dat is ni ganz viertel vör acht."
+        ],
+        "07:44": [
+            "Dat is all meist viertel vör acht.",
+            "Dat is glieks viertel vör acht.",
+            "Dat is ni ganz viertel vör acht."
+        ],
+        "07:45": ["Dat is viertel vör acht."],
+        "07:46": ["Dat is kört na viertel vör acht."],
+        "07:47": ["Dat is kört na viertel vör acht."],
+        "07:48": [
+            "Dat is all meist teihn vör acht.",
+            "Dat is glieks teihn vör acht.",
+            "Dat is ni ganz teihn vör acht."
+        ],
+        "07:49": [
+            "Dat is all meist teihn vör acht.",
+            "Dat is glieks teihn vör acht.",
+            "Dat is ni ganz teihn vör acht."
+        ],
+        "07:50": ["Dat is teihn vör acht."],
+        "07:51": ["Dat is kört na teihn vör acht."],
+        "07:52": ["Dat is kört na teihn vör acht."],
+        "07:53": [
+            "Dat is all meist fief vör acht.",
+            "Dat is glieks fief vör acht.",
+            "Dat is ni ganz fief vör acht."
+        ],
+        "07:54": [
+            "Dat is all meist fief vör acht.",
+            "Dat is glieks fief vör acht.",
+            "Dat is ni ganz fief vör acht."
+        ],
+        "07:55": ["Dat is fief vör acht."],
+        "07:56": ["Dat is kört na fief vör acht."],
+        "07:57": ["Dat is kört na fief vör acht."],
+        "07:58": [
+            "Dat is all meist Klock acht.",
+            "Dat is glieks Klock acht.",
+            "Dat is ni ganz Klock acht."
+        ],
+        "07:59": [
+            "Dat is all meist Klock acht.",
+            "Dat is glieks Klock acht.",
+            "Dat is ni ganz Klock acht."
+        ],
+        "08:00": ["Dat is Klock acht."],
+        "08:01": ["Dat is kört na Klock acht."],
+        "08:02": ["Dat is kört na Klock acht."],
+        "08:03": [
+            "Dat is all meist fief na acht.",
+            "Dat is glieks fief na acht.",
+            "Dat is ni ganz fief na acht."
+        ],
+        "08:04": [
+            "Dat is all meist fief na acht.",
+            "Dat is glieks fief na acht.",
+            "Dat is ni ganz fief na acht."
+        ],
+        "08:05": ["Dat is fief na acht."],
+        "08:06": ["Dat is kört na fief na acht."],
+        "08:07": ["Dat is kört na fief na acht."],
+        "08:08": [
+            "Dat is all meist teihn na acht.",
+            "Dat is glieks teihn na acht.",
+            "Dat is ni ganz teihn na acht."
+        ],
+        "08:09": [
+            "Dat is all meist teihn na acht.",
+            "Dat is glieks teihn na acht.",
+            "Dat is ni ganz teihn na acht."
+        ],
+        "08:10": ["Dat is teihn na acht."],
+        "08:11": ["Dat is kört na teihn na acht."],
+        "08:12": ["Dat is kört na teihn na acht."],
+        "08:13": [
+            "Dat is all meist viertel na acht.",
+            "Dat is glieks viertel na acht.",
+            "Dat is ni ganz viertel na acht."
+        ],
+        "08:14": [
+            "Dat is all meist viertel na acht.",
+            "Dat is glieks viertel na acht.",
+            "Dat is ni ganz viertel na acht."
+        ],
+        "08:15": ["Dat is viertel na acht."],
+        "08:16": ["Dat is kört na viertel na acht."],
+        "08:17": ["Dat is kört na viertel na acht."],
+        "08:18": [
+            "Dat is all meist twintig na acht.",
+            "Dat is glieks twintig na acht.",
+            "Dat is ni ganz twintig na acht."
+        ],
+        "08:19": [
+            "Dat is all meist twintig na acht.",
+            "Dat is glieks twintig na acht.",
+            "Dat is ni ganz twintig na acht."
+        ],
+        "08:20": ["Dat is twintig na acht."],
+        "08:21": ["Dat is kört na twintig na acht."],
+        "08:22": ["Dat is kört na twintig na acht."],
+        "08:23": [
+            "Dat is all meist fief vör halwi negen.",
+            "Dat is glieks fief vör halwi negen.",
+            "Dat is ni ganz fief vör halwi negen."
+        ],
+        "08:24": [
+            "Dat is all meist fief vör halwi negen.",
+            "Dat is glieks fief vör halwi negen.",
+            "Dat is ni ganz fief vör halwi negen."
+        ],
+        "08:25": ["Dat is fief vör halwi negen."],
+        "08:26": ["Dat is kört na fief vör halwi negen."],
+        "08:27": ["Dat is kört na fief vör halwi negen."],
+        "08:28": [
+            "Dat is all meist halwi negen.",
+            "Dat is glieks halwi negen.",
+            "Dat is ni ganz halwi negen."
+        ],
+        "08:29": [
+            "Dat is all meist halwi negen.",
+            "Dat is glieks halwi negen.",
+            "Dat is ni ganz halwi negen."
+        ],
+        "08:30": ["Dat is halwi negen."],
+        "08:31": ["Dat is kört na halwi negen."],
+        "08:32": ["Dat is kört na halwi negen."],
+        "08:33": [
+            "Dat is all meist fief na halwi negen.",
+            "Dat is glieks fief na halwi negen.",
+            "Dat is ni ganz fief na halwi negen."
+        ],
+        "08:34": [
+            "Dat is all meist fief na halwi negen.",
+            "Dat is glieks fief na halwi negen.",
+            "Dat is ni ganz fief na halwi negen."
+        ],
+        "08:35": ["Dat is fief na halwi negen."],
+        "08:36": ["Dat is kört na fief na halwi negen."],
+        "08:37": ["Dat is kört na fief na halwi negen."],
+        "08:38": [
+            "Dat is all meist twintig vör negen.",
+            "Dat is glieks twintig vör negen.",
+            "Dat is ni ganz twintig vör negen."
+        ],
+        "08:39": [
+            "Dat is all meist twintig vör negen.",
+            "Dat is glieks twintig vör negen.",
+            "Dat is ni ganz twintig vör negen."
+        ],
+        "08:40": ["Dat is twintig vör negen."],
+        "08:41": ["Dat is kört na twintig vör negen."],
+        "08:42": ["Dat is kört na twintig vör negen."],
+        "08:43": [
+            "Dat is all meist viertel vör negen.",
+            "Dat is glieks viertel vör negen.",
+            "Dat is ni ganz viertel vör negen."
+        ],
+        "08:44": [
+            "Dat is all meist viertel vör negen.",
+            "Dat is glieks viertel vör negen.",
+            "Dat is ni ganz viertel vör negen."
+        ],
+        "08:45": ["Dat is viertel vör negen."],
+        "08:46": ["Dat is kört na viertel vör negen."],
+        "08:47": ["Dat is kört na viertel vör negen."],
+        "08:48": [
+            "Dat is all meist teihn vör negen.",
+            "Dat is glieks teihn vör negen.",
+            "Dat is ni ganz teihn vör negen."
+        ],
+        "08:49": [
+            "Dat is all meist teihn vör negen.",
+            "Dat is glieks teihn vör negen.",
+            "Dat is ni ganz teihn vör negen."
+        ],
+        "08:50": ["Dat is teihn vör negen."],
+        "08:51": ["Dat is kört na teihn vör negen."],
+        "08:52": ["Dat is kört na teihn vör negen."],
+        "08:53": [
+            "Dat is all meist fief vör negen.",
+            "Dat is glieks fief vör negen.",
+            "Dat is ni ganz fief vör negen."
+        ],
+        "08:54": [
+            "Dat is all meist fief vör negen.",
+            "Dat is glieks fief vör negen.",
+            "Dat is ni ganz fief vör negen."
+        ],
+        "08:55": ["Dat is fief vör negen."],
+        "08:56": ["Dat is kört na fief vör negen."],
+        "08:57": ["Dat is kört na fief vör negen."],
+        "08:58": [
+            "Dat is all meist Klock negen.",
+            "Dat is glieks Klock negen.",
+            "Dat is ni ganz Klock negen."
+        ],
+        "08:59": [
+            "Dat is all meist Klock negen.",
+            "Dat is glieks Klock negen.",
+            "Dat is ni ganz Klock negen."
+        ],
+        "09:00": ["Dat is Klock negen."],
+        "09:01": ["Dat is kört na Klock negen."],
+        "09:02": ["Dat is kört na Klock negen."],
+        "09:03": [
+            "Dat is all meist fief na negen.",
+            "Dat is glieks fief na negen.",
+            "Dat is ni ganz fief na negen."
+        ],
+        "09:04": [
+            "Dat is all meist fief na negen.",
+            "Dat is glieks fief na negen.",
+            "Dat is ni ganz fief na negen."
+        ],
+        "09:05": ["Dat is fief na negen."],
+        "09:06": ["Dat is kört na fief na negen."],
+        "09:07": ["Dat is kört na fief na negen."],
+        "09:08": [
+            "Dat is all meist teihn na negen.",
+            "Dat is glieks teihn na negen.",
+            "Dat is ni ganz teihn na negen."
+        ],
+        "09:09": [
+            "Dat is all meist teihn na negen.",
+            "Dat is glieks teihn na negen.",
+            "Dat is ni ganz teihn na negen."
+        ],
+        "09:10": ["Dat is teihn na negen."],
+        "09:11": ["Dat is kört na teihn na negen."],
+        "09:12": ["Dat is kört na teihn na negen."],
+        "09:13": [
+            "Dat is all meist viertel na negen.",
+            "Dat is glieks viertel na negen.",
+            "Dat is ni ganz viertel na negen."
+        ],
+        "09:14": [
+            "Dat is all meist viertel na negen.",
+            "Dat is glieks viertel na negen.",
+            "Dat is ni ganz viertel na negen."
+        ],
+        "09:15": ["Dat is viertel na negen."],
+        "09:16": ["Dat is kört na viertel na negen."],
+        "09:17": ["Dat is kört na viertel na negen."],
+        "09:18": [
+            "Dat is all meist twintig na negen.",
+            "Dat is glieks twintig na negen.",
+            "Dat is ni ganz twintig na negen."
+        ],
+        "09:19": [
+            "Dat is all meist twintig na negen.",
+            "Dat is glieks twintig na negen.",
+            "Dat is ni ganz twintig na negen."
+        ],
+        "09:20": ["Dat is twintig na negen."],
+        "09:21": ["Dat is kört na twintig na negen."],
+        "09:22": ["Dat is kört na twintig na negen."],
+        "09:23": [
+            "Dat is all meist fief vör halwi teihn.",
+            "Dat is glieks fief vör halwi teihn.",
+            "Dat is ni ganz fief vör halwi teihn."
+        ],
+        "09:24": [
+            "Dat is all meist fief vör halwi teihn.",
+            "Dat is glieks fief vör halwi teihn.",
+            "Dat is ni ganz fief vör halwi teihn."
+        ],
+        "09:25": ["Dat is fief vör halwi teihn."],
+        "09:26": ["Dat is kört na fief vör halwi teihn."],
+        "09:27": ["Dat is kört na fief vör halwi teihn."],
+        "09:28": [
+            "Dat is all meist halwi teihn.",
+            "Dat is glieks halwi teihn.",
+            "Dat is ni ganz halwi teihn."
+        ],
+        "09:29": [
+            "Dat is all meist halwi teihn.",
+            "Dat is glieks halwi teihn.",
+            "Dat is ni ganz halwi teihn."
+        ],
+        "09:30": ["Dat is halwi teihn."],
+        "09:31": ["Dat is kört na halwi teihn."],
+        "09:32": ["Dat is kört na halwi teihn."],
+        "09:33": [
+            "Dat is all meist fief na halwi teihn.",
+            "Dat is glieks fief na halwi teihn.",
+            "Dat is ni ganz fief na halwi teihn."
+        ],
+        "09:34": [
+            "Dat is all meist fief na halwi teihn.",
+            "Dat is glieks fief na halwi teihn.",
+            "Dat is ni ganz fief na halwi teihn."
+        ],
+        "09:35": ["Dat is fief na halwi teihn."],
+        "09:36": ["Dat is kört na fief na halwi teihn."],
+        "09:37": ["Dat is kört na fief na halwi teihn."],
+        "09:38": [
+            "Dat is all meist twintig vör teihn.",
+            "Dat is glieks twintig vör teihn.",
+            "Dat is ni ganz twintig vör teihn."
+        ],
+        "09:39": [
+            "Dat is all meist twintig vör teihn.",
+            "Dat is glieks twintig vör teihn.",
+            "Dat is ni ganz twintig vör teihn."
+        ],
+        "09:40": ["Dat is twintig vör teihn."],
+        "09:41": ["Dat is kört na twintig vör teihn."],
+        "09:42": ["Dat is kört na twintig vör teihn."],
+        "09:43": [
+            "Dat is all meist viertel vör teihn.",
+            "Dat is glieks viertel vör teihn.",
+            "Dat is ni ganz viertel vör teihn."
+        ],
+        "09:44": [
+            "Dat is all meist viertel vör teihn.",
+            "Dat is glieks viertel vör teihn.",
+            "Dat is ni ganz viertel vör teihn."
+        ],
+        "09:45": ["Dat is viertel vör teihn."],
+        "09:46": ["Dat is kört na viertel vör teihn."],
+        "09:47": ["Dat is kört na viertel vör teihn."],
+        "09:48": [
+            "Dat is all meist teihn vör teihn.",
+            "Dat is glieks teihn vör teihn.",
+            "Dat is ni ganz teihn vör teihn."
+        ],
+        "09:49": [
+            "Dat is all meist teihn vör teihn.",
+            "Dat is glieks teihn vör teihn.",
+            "Dat is ni ganz teihn vör teihn."
+        ],
+        "09:50": ["Dat is teihn vör teihn."],
+        "09:51": ["Dat is kört na teihn vör teihn."],
+        "09:52": ["Dat is kört na teihn vör teihn."],
+        "09:53": [
+            "Dat is all meist fief vör teihn.",
+            "Dat is glieks fief vör teihn.",
+            "Dat is ni ganz fief vör teihn."
+        ],
+        "09:54": [
+            "Dat is all meist fief vör teihn.",
+            "Dat is glieks fief vör teihn.",
+            "Dat is ni ganz fief vör teihn."
+        ],
+        "09:55": ["Dat is fief vör teihn."],
+        "09:56": ["Dat is kört na fief vör teihn."],
+        "09:57": ["Dat is kört na fief vör teihn."],
+        "09:58": [
+            "Dat is all meist Klock teihn.",
+            "Dat is glieks Klock teihn.",
+            "Dat is ni ganz Klock teihn."
+        ],
+        "09:59": [
+            "Dat is all meist Klock teihn.",
+            "Dat is glieks Klock teihn.",
+            "Dat is ni ganz Klock teihn."
+        ],
+        "10:00": ["Dat is Klock teihn."],
+        "10:01": ["Dat is kört na Klock teihn."],
+        "10:02": ["Dat is kört na Klock teihn."],
+        "10:03": [
+            "Dat is all meist fief na teihn.",
+            "Dat is glieks fief na teihn.",
+            "Dat is ni ganz fief na teihn."
+        ],
+        "10:04": [
+            "Dat is all meist fief na teihn.",
+            "Dat is glieks fief na teihn.",
+            "Dat is ni ganz fief na teihn."
+        ],
+        "10:05": ["Dat is fief na teihn."],
+        "10:06": ["Dat is kört na fief na teihn."],
+        "10:07": ["Dat is kört na fief na teihn."],
+        "10:08": [
+            "Dat is all meist teihn na teihn.",
+            "Dat is glieks teihn na teihn.",
+            "Dat is ni ganz teihn na teihn."
+        ],
+        "10:09": [
+            "Dat is all meist teihn na teihn.",
+            "Dat is glieks teihn na teihn.",
+            "Dat is ni ganz teihn na teihn."
+        ],
+        "10:10": ["Dat is teihn na teihn."],
+        "10:11": ["Dat is kört na teihn na teihn."],
+        "10:12": ["Dat is kört na teihn na teihn."],
+        "10:13": [
+            "Dat is all meist viertel na teihn.",
+            "Dat is glieks viertel na teihn.",
+            "Dat is ni ganz viertel na teihn."
+        ],
+        "10:14": [
+            "Dat is all meist viertel na teihn.",
+            "Dat is glieks viertel na teihn.",
+            "Dat is ni ganz viertel na teihn."
+        ],
+        "10:15": ["Dat is viertel na teihn."],
+        "10:16": ["Dat is kört na viertel na teihn."],
+        "10:17": ["Dat is kört na viertel na teihn."],
+        "10:18": [
+            "Dat is all meist twintig na teihn.",
+            "Dat is glieks twintig na teihn.",
+            "Dat is ni ganz twintig na teihn."
+        ],
+        "10:19": [
+            "Dat is all meist twintig na teihn.",
+            "Dat is glieks twintig na teihn.",
+            "Dat is ni ganz twintig na teihn."
+        ],
+        "10:20": ["Dat is twintig na teihn."],
+        "10:21": ["Dat is kört na twintig na teihn."],
+        "10:22": ["Dat is kört na twintig na teihn."],
+        "10:23": [
+            "Dat is all meist fief vör half ölben.",
+            "Dat is glieks fief vör half ölben.",
+            "Dat is ni ganz fief vör half ölben."
+        ],
+        "10:24": [
+            "Dat is all meist fief vör half ölben.",
+            "Dat is glieks fief vör half ölben.",
+            "Dat is ni ganz fief vör half ölben."
+        ],
+        "10:25": ["Dat is fief vör half ölben."],
+        "10:26": ["Dat is kört na fief vör half ölben."],
+        "10:27": ["Dat is kört na fief vör half ölben."],
+        "10:28": [
+            "Dat is all meist half ölben.",
+            "Dat is glieks half ölben.",
+            "Dat is ni ganz half ölben."
+        ],
+        "10:29": [
+            "Dat is all meist half ölben.",
+            "Dat is glieks half ölben.",
+            "Dat is ni ganz half ölben."
+        ],
+        "10:30": ["Dat is half ölben."],
+        "10:31": ["Dat is kört na half ölben."],
+        "10:32": ["Dat is kört na half ölben."],
+        "10:33": [
+            "Dat is all meist fief na half ölben.",
+            "Dat is glieks fief na half ölben.",
+            "Dat is ni ganz fief na half ölben."
+        ],
+        "10:34": [
+            "Dat is all meist fief na half ölben.",
+            "Dat is glieks fief na half ölben.",
+            "Dat is ni ganz fief na half ölben."
+        ],
+        "10:35": ["Dat is fief na half ölben."],
+        "10:36": ["Dat is kört na fief na half ölben."],
+        "10:37": ["Dat is kört na fief na half ölben."],
+        "10:38": [
+            "Dat is all meist twintig vör ölben.",
+            "Dat is glieks twintig vör ölben.",
+            "Dat is ni ganz twintig vör ölben."
+        ],
+        "10:39": [
+            "Dat is all meist twintig vör ölben.",
+            "Dat is glieks twintig vör ölben.",
+            "Dat is ni ganz twintig vör ölben."
+        ],
+        "10:40": ["Dat is twintig vör ölben."],
+        "10:41": ["Dat is kört na twintig vör ölben."],
+        "10:42": ["Dat is kört na twintig vör ölben."],
+        "10:43": [
+            "Dat is all meist viertel vör ölben.",
+            "Dat is glieks viertel vör ölben.",
+            "Dat is ni ganz viertel vör ölben."
+        ],
+        "10:44": [
+            "Dat is all meist viertel vör ölben.",
+            "Dat is glieks viertel vör ölben.",
+            "Dat is ni ganz viertel vör ölben."
+        ],
+        "10:45": ["Dat is viertel vör ölben."],
+        "10:46": ["Dat is kört na viertel vör ölben."],
+        "10:47": ["Dat is kört na viertel vör ölben."],
+        "10:48": [
+            "Dat is all meist teihn vör ölben.",
+            "Dat is glieks teihn vör ölben.",
+            "Dat is ni ganz teihn vör ölben."
+        ],
+        "10:49": [
+            "Dat is all meist teihn vör ölben.",
+            "Dat is glieks teihn vör ölben.",
+            "Dat is ni ganz teihn vör ölben."
+        ],
+        "10:50": ["Dat is teihn vör ölben."],
+        "10:51": ["Dat is kört na teihn vör ölben."],
+        "10:52": ["Dat is kört na teihn vör ölben."],
+        "10:53": [
+            "Dat is all meist fief vör ölben.",
+            "Dat is glieks fief vör ölben.",
+            "Dat is ni ganz fief vör ölben."
+        ],
+        "10:54": [
+            "Dat is all meist fief vör ölben.",
+            "Dat is glieks fief vör ölben.",
+            "Dat is ni ganz fief vör ölben."
+        ],
+        "10:55": ["Dat is fief vör ölben."],
+        "10:56": ["Dat is kört na fief vör ölben."],
+        "10:57": ["Dat is kört na fief vör ölben."],
+        "10:58": [
+            "Dat is all meist Klock ölben.",
+            "Dat is glieks Klock ölben.",
+            "Dat is ni ganz Klock ölben."
+        ],
+        "10:59": [
+            "Dat is all meist Klock ölben.",
+            "Dat is glieks Klock ölben.",
+            "Dat is ni ganz Klock ölben."
+        ],
+        "11:00": ["Dat is Klock ölben."],
+        "11:01": ["Dat is kört na Klock ölben."],
+        "11:02": ["Dat is kört na Klock ölben."],
+        "11:03": [
+            "Dat is all meist fief na ölben.",
+            "Dat is glieks fief na ölben.",
+            "Dat is ni ganz fief na ölben."
+        ],
+        "11:04": [
+            "Dat is all meist fief na ölben.",
+            "Dat is glieks fief na ölben.",
+            "Dat is ni ganz fief na ölben."
+        ],
+        "11:05": ["Dat is fief na ölben."],
+        "11:06": ["Dat is kört na fief na ölben."],
+        "11:07": ["Dat is kört na fief na ölben."],
+        "11:08": [
+            "Dat is all meist teihn na ölben.",
+            "Dat is glieks teihn na ölben.",
+            "Dat is ni ganz teihn na ölben."
+        ],
+        "11:09": [
+            "Dat is all meist teihn na ölben.",
+            "Dat is glieks teihn na ölben.",
+            "Dat is ni ganz teihn na ölben."
+        ],
+        "11:10": ["Dat is teihn na ölben."],
+        "11:11": ["Dat is kört na teihn na ölben."],
+        "11:12": ["Dat is kört na teihn na ölben."],
+        "11:13": [
+            "Dat is all meist viertel na ölben.",
+            "Dat is glieks viertel na ölben.",
+            "Dat is ni ganz viertel na ölben."
+        ],
+        "11:14": [
+            "Dat is all meist viertel na ölben.",
+            "Dat is glieks viertel na ölben.",
+            "Dat is ni ganz viertel na ölben."
+        ],
+        "11:15": ["Dat is viertel na ölben."],
+        "11:16": ["Dat is kört na viertel na ölben."],
+        "11:17": ["Dat is kört na viertel na ölben."],
+        "11:18": [
+            "Dat is all meist twintig na ölben.",
+            "Dat is glieks twintig na ölben.",
+            "Dat is ni ganz twintig na ölben."
+        ],
+        "11:19": [
+            "Dat is all meist twintig na ölben.",
+            "Dat is glieks twintig na ölben.",
+            "Dat is ni ganz twintig na ölben."
+        ],
+        "11:20": ["Dat is twintig na ölben."],
+        "11:21": ["Dat is kört na twintig na ölben."],
+        "11:22": ["Dat is kört na twintig na ölben."],
+        "11:23": [
+            "Dat is all meist fief vör halwi twölf.",
+            "Dat is glieks fief vör halwi twölf.",
+            "Dat is ni ganz fief vör halwi twölf."
+        ],
+        "11:24": [
+            "Dat is all meist fief vör halwi twölf.",
+            "Dat is glieks fief vör halwi twölf.",
+            "Dat is ni ganz fief vör halwi twölf."
+        ],
+        "11:25": ["Dat is fief vör halwi twölf."],
+        "11:26": ["Dat is kört na fief vör halwi twölf."],
+        "11:27": ["Dat is kört na fief vör halwi twölf."],
+        "11:28": [
+            "Dat is all meist halwi twölf.",
+            "Dat is glieks halwi twölf.",
+            "Dat is ni ganz halwi twölf."
+        ],
+        "11:29": [
+            "Dat is all meist halwi twölf.",
+            "Dat is glieks halwi twölf.",
+            "Dat is ni ganz halwi twölf."
+        ],
+        "11:30": ["Dat is halwi twölf."],
+        "11:31": ["Dat is kört na halwi twölf."],
+        "11:32": ["Dat is kört na halwi twölf."],
+        "11:33": [
+            "Dat is all meist fief na halwi twölf.",
+            "Dat is glieks fief na halwi twölf.",
+            "Dat is ni ganz fief na halwi twölf."
+        ],
+        "11:34": [
+            "Dat is all meist fief na halwi twölf.",
+            "Dat is glieks fief na halwi twölf.",
+            "Dat is ni ganz fief na halwi twölf."
+        ],
+        "11:35": ["Dat is fief na halwi twölf."],
+        "11:36": ["Dat is kört na fief na halwi twölf."],
+        "11:37": ["Dat is kört na fief na halwi twölf."],
+        "11:38": [
+            "Dat is all meist twintig vör twölf.",
+            "Dat is glieks twintig vör twölf.",
+            "Dat is ni ganz twintig vör twölf."
+        ],
+        "11:39": [
+            "Dat is all meist twintig vör twölf.",
+            "Dat is glieks twintig vör twölf.",
+            "Dat is ni ganz twintig vör twölf."
+        ],
+        "11:40": ["Dat is twintig vör twölf."],
+        "11:41": ["Dat is kört na twintig vör twölf."],
+        "11:42": ["Dat is kört na twintig vör twölf."],
+        "11:43": [
+            "Dat is all meist viertel vör twölf.",
+            "Dat is glieks viertel vör twölf.",
+            "Dat is ni ganz viertel vör twölf."
+        ],
+        "11:44": [
+            "Dat is all meist viertel vör twölf.",
+            "Dat is glieks viertel vör twölf.",
+            "Dat is ni ganz viertel vör twölf."
+        ],
+        "11:45": ["Dat is viertel vör twölf."],
+        "11:46": ["Dat is kört na viertel vör twölf."],
+        "11:47": ["Dat is kört na viertel vör twölf."],
+        "11:48": [
+            "Dat is all meist teihn vör twölf.",
+            "Dat is glieks teihn vör twölf.",
+            "Dat is ni ganz teihn vör twölf."
+        ],
+        "11:49": [
+            "Dat is all meist teihn vör twölf.",
+            "Dat is glieks teihn vör twölf.",
+            "Dat is ni ganz teihn vör twölf."
+        ],
+        "11:50": ["Dat is teihn vör twölf."],
+        "11:51": ["Dat is kört na teihn vör twölf."],
+        "11:52": ["Dat is kört na teihn vör twölf."],
+        "11:53": [
+            "Dat is all meist fief vör twölf.",
+            "Dat is glieks fief vör twölf.",
+            "Dat is ni ganz fief vör twölf."
+        ],
+        "11:54": [
+            "Dat is all meist fief vör twölf.",
+            "Dat is glieks fief vör twölf.",
+            "Dat is ni ganz fief vör twölf."
+        ],
+        "11:55": ["Dat is fief vör twölf."],
+        "11:56": ["Dat is kört na fief vör twölf."],
+        "11:57": ["Dat is kört na fief vör twölf."],
+        "11:58": [
+            "Dat is all meist Klock twölf.",
+            "Dat is glieks Klock twölf.",
+            "Dat is ni ganz Klock twölf."
+        ],
+        "11:59": [
+            "Dat is all meist Klock twölf.",
+            "Dat is glieks Klock twölf.",
+            "Dat is ni ganz Klock twölf."
+        ],
+        "12:00": ["Jetzt is Meddag."],
+        "12:01": ["Dat is kört na Klock twölf."],
+        "12:02": ["Dat is kört na Klock twölf."],
+        "12:03": [
+            "Dat is all meist fief na twölf.",
+            "Dat is glieks fief na twölf.",
+            "Dat is ni ganz fief na twölf."
+        ],
+        "12:04": [
+            "Dat is all meist fief na twölf.",
+            "Dat is glieks fief na twölf.",
+            "Dat is ni ganz fief na twölf."
+        ],
+        "12:05": ["Dat is fief na twölf."],
+        "12:06": ["Dat is kört na fief na twölf."],
+        "12:07": ["Dat is kört na fief na twölf."],
+        "12:08": [
+            "Dat is all meist teihn na twölf.",
+            "Dat is glieks teihn na twölf.",
+            "Dat is ni ganz teihn na twölf."
+        ],
+        "12:09": [
+            "Dat is all meist teihn na twölf.",
+            "Dat is glieks teihn na twölf.",
+            "Dat is ni ganz teihn na twölf."
+        ],
+        "12:10": ["Dat is teihn na twölf."],
+        "12:11": ["Dat is kört na teihn na twölf."],
+        "12:12": ["Dat is kört na teihn na twölf."],
+        "12:13": [
+            "Dat is all meist viertel na twölf.",
+            "Dat is glieks viertel na twölf.",
+            "Dat is ni ganz viertel na twölf."
+        ],
+        "12:14": [
+            "Dat is all meist viertel na twölf.",
+            "Dat is glieks viertel na twölf.",
+            "Dat is ni ganz viertel na twölf."
+        ],
+        "12:15": ["Dat is viertel na twölf."],
+        "12:16": ["Dat is kört na viertel na twölf."],
+        "12:17": ["Dat is kört na viertel na twölf."],
+        "12:18": [
+            "Dat is all meist twintig na twölf.",
+            "Dat is glieks twintig na twölf.",
+            "Dat is ni ganz twintig na twölf."
+        ],
+        "12:19": [
+            "Dat is all meist twintig na twölf.",
+            "Dat is glieks twintig na twölf.",
+            "Dat is ni ganz twintig na twölf."
+        ],
+        "12:20": ["Dat is twintig na twölf."],
+        "12:21": ["Dat is kört na twintig na twölf."],
+        "12:22": ["Dat is kört na twintig na twölf."],
+        "12:23": [
+            "Dat is all meist fief vör half een.",
+            "Dat is glieks fief vör half een.",
+            "Dat is ni ganz fief vör half een."
+        ],
+        "12:24": [
+            "Dat is all meist fief vör half een.",
+            "Dat is glieks fief vör half een.",
+            "Dat is ni ganz fief vör half een."
+        ],
+        "12:25": ["Dat is fief vör half een."],
+        "12:26": ["Dat is kört na fief vör half een."],
+        "12:27": ["Dat is kört na fief vör half een."],
+        "12:28": [
+            "Dat is all meist half een.",
+            "Dat is glieks half een.",
+            "Dat is ni ganz half een."
+        ],
+        "12:29": [
+            "Dat is all meist half een.",
+            "Dat is glieks half een.",
+            "Dat is ni ganz half een."
+        ],
+        "12:30": ["Dat is half een."],
+        "12:31": ["Dat is kört na half een."],
+        "12:32": ["Dat is kört na half een."],
+        "12:33": [
+            "Dat is all meist fief na half een.",
+            "Dat is glieks fief na half een.",
+            "Dat is ni ganz fief na half een."
+        ],
+        "12:34": [
+            "Dat is all meist fief na half een.",
+            "Dat is glieks fief na half een.",
+            "Dat is ni ganz fief na half een."
+        ],
+        "12:35": ["Dat is fief na half een."],
+        "12:36": ["Dat is kört na fief na half een."],
+        "12:37": ["Dat is kört na fief na half een."],
+        "12:38": [
+            "Dat is all meist twintig vör een.",
+            "Dat is glieks twintig vör een.",
+            "Dat is ni ganz twintig vör een."
+        ],
+        "12:39": [
+            "Dat is all meist twintig vör een.",
+            "Dat is glieks twintig vör een.",
+            "Dat is ni ganz twintig vör een."
+        ],
+        "12:40": ["Dat is twintig vör een."],
+        "12:41": ["Dat is kört na twintig vör een."],
+        "12:42": ["Dat is kört na twintig vör een."],
+        "12:43": [
+            "Dat is all meist viertel vör een.",
+            "Dat is glieks viertel vör een.",
+            "Dat is ni ganz viertel vör een."
+        ],
+        "12:44": [
+            "Dat is all meist viertel vör een.",
+            "Dat is glieks viertel vör een.",
+            "Dat is ni ganz viertel vör een."
+        ],
+        "12:45": ["Dat is viertel vör een."],
+        "12:46": ["Dat is kört na viertel vör een."],
+        "12:47": ["Dat is kört na viertel vör een."],
+        "12:48": [
+            "Dat is all meist teihn vör een.",
+            "Dat is glieks teihn vör een.",
+            "Dat is ni ganz teihn vör een."
+        ],
+        "12:49": [
+            "Dat is all meist teihn vör een.",
+            "Dat is glieks teihn vör een.",
+            "Dat is ni ganz teihn vör een."
+        ],
+        "12:50": ["Dat is teihn vör een."],
+        "12:51": ["Dat is kört na teihn vör een."],
+        "12:52": ["Dat is kört na teihn vör een."],
+        "12:53": [
+            "Dat is all meist fief vör een.",
+            "Dat is glieks fief vör een.",
+            "Dat is ni ganz fief vör een."
+        ],
+        "12:54": [
+            "Dat is all meist fief vör een.",
+            "Dat is glieks fief vör een.",
+            "Dat is ni ganz fief vör een."
+        ],
+        "12:55": ["Dat is fief vör een."],
+        "12:56": ["Dat is kört na fief vör een."],
+        "12:57": ["Dat is kört na fief vör een."],
+        "12:58": ["Glieks ia dat Klock een."],
+        "12:59": ["Glieks ia dat Klock een."],
+        "13:00": ["Jetzt is Klock een."],
+        "13:01": ["Dat ist kört na een."],
+        "13:02": ["Dat ist kört na een."],
+        "13:03": [
+            "Dat is all meist fief na een.",
+            "Dat is glieks fief na een.",
+            "Dat is ni ganz fief na een."
+        ],
+        "13:04": [
+            "Dat is all meist fief na een.",
+            "Dat is glieks fief na een.",
+            "Dat is ni ganz fief na een."
+        ],
+        "13:05": ["Dat is fief na een."],
+        "13:06": ["Dat is kört na fief na een."],
+        "13:07": ["Dat is kört na fief na een."],
+        "13:08": [
+            "Dat is all meist teihn na een.",
+            "Dat is glieks teihn na een.",
+            "Dat is ni ganz teihn na een."
+        ],
+        "13:09": [
+            "Dat is all meist teihn na een.",
+            "Dat is glieks teihn na een.",
+            "Dat is ni ganz teihn na een."
+        ],
+        "13:10": ["Dat is teihn na een."],
+        "13:11": ["Dat is kört na teihn na een."],
+        "13:12": ["Dat is kört na teihn na een."],
+        "13:13": [
+            "Dat is all meist viertel na een.",
+            "Dat is glieks viertel na een.",
+            "Dat is ni ganz viertel na een."
+        ],
+        "13:14": [
+            "Dat is all meist viertel na een.",
+            "Dat is glieks viertel na een.",
+            "Dat is ni ganz viertel na een."
+        ],
+        "13:15": ["Dat is viertel na een."],
+        "13:16": ["Dat is kört na viertel na een."],
+        "13:17": ["Dat is kört na viertel na een."],
+        "13:18": [
+            "Dat is all meist twintig na een.",
+            "Dat is glieks twintig na een.",
+            "Dat is ni ganz twintig na een."
+        ],
+        "13:19": [
+            "Dat is all meist twintig na een.",
+            "Dat is glieks twintig na een.",
+            "Dat is ni ganz twintig na een."
+        ],
+        "13:20": ["Dat is twintig na een."],
+        "13:21": ["Dat is kört na twintig na een."],
+        "13:22": ["Dat is kört na twintig na een."],
+        "13:23": [
+            "Dat is all meist fief vör halwi twee.",
+            "Dat is glieks fief vör halwi twee.",
+            "Dat is ni ganz fief vör halwi twee."
+        ],
+        "13:24": [
+            "Dat is all meist fief vör halwi twee.",
+            "Dat is glieks fief vör halwi twee.",
+            "Dat is ni ganz fief vör halwi twee."
+        ],
+        "13:25": ["Dat is fief vör halwi twee."],
+        "13:26": ["Dat is kört na fief vör halwi twee."],
+        "13:27": ["Dat is kört na fief vör halwi twee."],
+        "13:28": [
+            "Dat is all meist halwi twee.",
+            "Dat is glieks halwi twee.",
+            "Dat is ni ganz halwi twee."
+        ],
+        "13:29": [
+            "Dat is all meist halwi twee.",
+            "Dat is glieks halwi twee.",
+            "Dat is ni ganz halwi twee."
+        ],
+        "13:30": ["Dat is halwi twee."],
+        "13:31": ["Dat is kört na halwi twee."],
+        "13:32": ["Dat is kört na halwi twee."],
+        "13:33": [
+            "Dat is all meist fief na halwi twee.",
+            "Dat is glieks fief na halwi twee.",
+            "Dat is ni ganz fief na halwi twee."
+        ],
+        "13:34": [
+            "Dat is all meist fief na halwi twee.",
+            "Dat is glieks fief na halwi twee.",
+            "Dat is ni ganz fief na halwi twee."
+        ],
+        "13:35": ["Dat is fief na halwi twee."],
+        "13:36": ["Dat is kört na fief na halwi twee."],
+        "13:37": ["Dat is kört na fief na halwi twee."],
+        "13:38": [
+            "Dat is all meist twintig vör twee.",
+            "Dat is glieks twintig vör twee.",
+            "Dat is ni ganz twintig vör twee."
+        ],
+        "13:39": [
+            "Dat is all meist twintig vör twee.",
+            "Dat is glieks twintig vör twee.",
+            "Dat is ni ganz twintig vör twee."
+        ],
+        "13:40": ["Dat is twintig vör twee."],
+        "13:41": ["Dat is kört na twintig vör twee."],
+        "13:42": ["Dat is kört na twintig vör twee."],
+        "13:43": [
+            "Dat is all meist viertel vör twee.",
+            "Dat is glieks viertel vör twee.",
+            "Dat is ni ganz viertel vör twee."
+        ],
+        "13:44": [
+            "Dat is all meist viertel vör twee.",
+            "Dat is glieks viertel vör twee.",
+            "Dat is ni ganz viertel vör twee."
+        ],
+        "13:45": ["Dat is viertel vör twee."],
+        "13:46": ["Dat is kört na viertel vör twee."],
+        "13:47": ["Dat is kört na viertel vör twee."],
+        "13:48": [
+            "Dat is all meist teihn vör twee.",
+            "Dat is glieks teihn vör twee.",
+            "Dat is ni ganz teihn vör twee."
+        ],
+        "13:49": [
+            "Dat is all meist teihn vör twee.",
+            "Dat is glieks teihn vör twee.",
+            "Dat is ni ganz teihn vör twee."
+        ],
+        "13:50": ["Dat is teihn vör twee."],
+        "13:51": ["Dat is kört na teihn vör twee."],
+        "13:52": ["Dat is kört na teihn vör twee."],
+        "13:53": [
+            "Dat is all meist fief vör twee.",
+            "Dat is glieks fief vör twee.",
+            "Dat is ni ganz fief vör twee."
+        ],
+        "13:54": [
+            "Dat is all meist fief vör twee.",
+            "Dat is glieks fief vör twee.",
+            "Dat is ni ganz fief vör twee."
+        ],
+        "13:55": ["Dat is fief vör twee."],
+        "13:56": ["Dat is kört na fief vör twee."],
+        "13:57": ["Dat is kört na fief vör twee."],
+        "13:58": [
+            "Dat is all meist Klock twee.",
+            "Dat is glieks Klock twee.",
+            "Dat is ni ganz Klock twee."
+        ],
+        "13:59": [
+            "Dat is all meist Klock twee.",
+            "Dat is glieks Klock twee.",
+            "Dat is ni ganz Klock twee."
+        ],
+        "14:00": ["Dat is Klock twee."],
+        "14:01": ["Dat is kört na Klock twee."],
+        "14:02": ["Dat is kört na Klock twee."],
+        "14:03": [
+            "Dat is all meist fief na twee.",
+            "Dat is glieks fief na twee.",
+            "Dat is ni ganz fief na twee."
+        ],
+        "14:04": [
+            "Dat is all meist fief na twee.",
+            "Dat is glieks fief na twee.",
+            "Dat is ni ganz fief na twee."
+        ],
+        "14:05": ["Dat is fief na twee."],
+        "14:06": ["Dat is kört na fief na twee."],
+        "14:07": ["Dat is kört na fief na twee."],
+        "14:08": [
+            "Dat is all meist teihn na twee.",
+            "Dat is glieks teihn na twee.",
+            "Dat is ni ganz teihn na twee."
+        ],
+        "14:09": [
+            "Dat is all meist teihn na twee.",
+            "Dat is glieks teihn na twee.",
+            "Dat is ni ganz teihn na twee."
+        ],
+        "14:10": ["Dat is teihn na twee."],
+        "14:11": ["Dat is kört na teihn na twee."],
+        "14:12": ["Dat is kört na teihn na twee."],
+        "14:13": [
+            "Dat is all meist viertel na twee.",
+            "Dat is glieks viertel na twee.",
+            "Dat is ni ganz viertel na twee."
+        ],
+        "14:14": [
+            "Dat is all meist viertel na twee.",
+            "Dat is glieks viertel na twee.",
+            "Dat is ni ganz viertel na twee."
+        ],
+        "14:15": ["Dat is viertel na twee."],
+        "14:16": ["Dat is kört na viertel na twee."],
+        "14:17": ["Dat is kört na viertel na twee."],
+        "14:18": [
+            "Dat is all meist twintig na twee.",
+            "Dat is glieks twintig na twee.",
+            "Dat is ni ganz twintig na twee."
+        ],
+        "14:19": [
+            "Dat is all meist twintig na twee.",
+            "Dat is glieks twintig na twee.",
+            "Dat is ni ganz twintig na twee."
+        ],
+        "14:20": ["Dat is twintig na twee."],
+        "14:21": ["Dat is kört na twintig na twee."],
+        "14:22": ["Dat is kört na twintig na twee."],
+        "14:23": [
+            "Dat is all meist fief vör halwi dree.",
+            "Dat is glieks fief vör halwi dree.",
+            "Dat is ni ganz fief vör halwi dree."
+        ],
+        "14:24": [
+            "Dat is all meist fief vör halwi dree.",
+            "Dat is glieks fief vör halwi dree.",
+            "Dat is ni ganz fief vör halwi dree."
+        ],
+        "14:25": ["Dat is fief vör halwi dree."],
+        "14:26": ["Dat is kört na fief vör halwi dree."],
+        "14:27": ["Dat is kört na fief vör halwi dree."],
+        "14:28": [
+            "Dat is all meist halwi dree.",
+            "Dat is glieks halwi dree.",
+            "Dat is ni ganz halwi dree."
+        ],
+        "14:29": [
+            "Dat is all meist halwi dree.",
+            "Dat is glieks halwi dree.",
+            "Dat is ni ganz halwi dree."
+        ],
+        "14:30": ["Dat is halwi dree."],
+        "14:31": ["Dat is kört na halwi dree."],
+        "14:32": ["Dat is kört na halwi dree."],
+        "14:33": [
+            "Dat is all meist fief na halwi dree.",
+            "Dat is glieks fief na halwi dree.",
+            "Dat is ni ganz fief na halwi dree."
+        ],
+        "14:34": [
+            "Dat is all meist fief na halwi dree.",
+            "Dat is glieks fief na halwi dree.",
+            "Dat is ni ganz fief na halwi dree."
+        ],
+        "14:35": ["Dat is fief na halwi dree."],
+        "14:36": ["Dat is kört na fief na halwi dree."],
+        "14:37": ["Dat is kört na fief na halwi dree."],
+        "14:38": [
+            "Dat is all meist twintig vör dree.",
+            "Dat is glieks twintig vör dree.",
+            "Dat is ni ganz twintig vör dree."
+        ],
+        "14:39": [
+            "Dat is all meist twintig vör dree.",
+            "Dat is glieks twintig vör dree.",
+            "Dat is ni ganz twintig vör dree."
+        ],
+        "14:40": ["Dat is twintig vör dree."],
+        "14:41": ["Dat is kört na twintig vör dree."],
+        "14:42": ["Dat is kört na twintig vör dree."],
+        "14:43": [
+            "Dat is all meist viertel vör dree.",
+            "Dat is glieks viertel vör dree.",
+            "Dat is ni ganz viertel vör dree."
+        ],
+        "14:44": [
+            "Dat is all meist viertel vör dree.",
+            "Dat is glieks viertel vör dree.",
+            "Dat is ni ganz viertel vör dree."
+        ],
+        "14:45": ["Dat is viertel vör dree."],
+        "14:46": ["Dat is kört na viertel vör dree."],
+        "14:47": ["Dat is kört na viertel vör dree."],
+        "14:48": [
+            "Dat is all meist teihn vör dree.",
+            "Dat is glieks teihn vör dree.",
+            "Dat is ni ganz teihn vör dree."
+        ],
+        "14:49": [
+            "Dat is all meist teihn vör dree.",
+            "Dat is glieks teihn vör dree.",
+            "Dat is ni ganz teihn vör dree."
+        ],
+        "14:50": ["Dat is teihn vör dree."],
+        "14:51": ["Dat is kört na teihn vör dree."],
+        "14:52": ["Dat is kört na teihn vör dree."],
+        "14:53": [
+            "Dat is all meist fief vör dree.",
+            "Dat is glieks fief vör dree.",
+            "Dat is ni ganz fief vör dree."
+        ],
+        "14:54": [
+            "Dat is all meist fief vör dree.",
+            "Dat is glieks fief vör dree.",
+            "Dat is ni ganz fief vör dree."
+        ],
+        "14:55": ["Dat is fief vör dree."],
+        "14:56": ["Dat is kört na fief vör dree."],
+        "14:57": ["Dat is kört na fief vör dree."],
+        "14:58": [
+            "Dat is all meist Klock dree.",
+            "Dat is glieks Klock dree.",
+            "Dat is ni ganz Klock dree."
+        ],
+        "14:59": [
+            "Dat is all meist Klock dree.",
+            "Dat is glieks Klock dree.",
+            "Dat is ni ganz Klock dree."
+        ],
+        "15:00": ["Dat is Klock dree."],
+        "15:01": ["Dat is kört na Klock dree."],
+        "15:02": ["Dat is kört na Klock dree."],
+        "15:03": [
+            "Dat is all meist fief na dree.",
+            "Dat is glieks fief na dree.",
+            "Dat is ni ganz fief na dree."
+        ],
+        "15:04": [
+            "Dat is all meist fief na dree.",
+            "Dat is glieks fief na dree.",
+            "Dat is ni ganz fief na dree."
+        ],
+        "15:05": ["Dat is fief na dree."],
+        "15:06": ["Dat is kört na fief na dree."],
+        "15:07": ["Dat is kört na fief na dree."],
+        "15:08": [
+            "Dat is all meist teihn na dree.",
+            "Dat is glieks teihn na dree.",
+            "Dat is ni ganz teihn na dree."
+        ],
+        "15:09": [
+            "Dat is all meist teihn na dree.",
+            "Dat is glieks teihn na dree.",
+            "Dat is ni ganz teihn na dree."
+        ],
+        "15:10": ["Dat is teihn na dree."],
+        "15:11": ["Dat is kört na teihn na dree."],
+        "15:12": ["Dat is kört na teihn na dree."],
+        "15:13": [
+            "Dat is all meist viertel na dree.",
+            "Dat is glieks viertel na dree.",
+            "Dat is ni ganz viertel na dree."
+        ],
+        "15:14": [
+            "Dat is all meist viertel na dree.",
+            "Dat is glieks viertel na dree.",
+            "Dat is ni ganz viertel na dree."
+        ],
+        "15:15": ["Dat is viertel na dree."],
+        "15:16": ["Dat is kört na viertel na dree."],
+        "15:17": ["Dat is kört na viertel na dree."],
+        "15:18": [
+            "Dat is all meist twintig na dree.",
+            "Dat is glieks twintig na dree.",
+            "Dat is ni ganz twintig na dree."
+        ],
+        "15:19": [
+            "Dat is all meist twintig na dree.",
+            "Dat is glieks twintig na dree.",
+            "Dat is ni ganz twintig na dree."
+        ],
+        "15:20": ["Dat is twintig na dree."],
+        "15:21": ["Dat is kört na twintig na dree."],
+        "15:22": ["Dat is kört na twintig na dree."],
+        "15:23": [
+            "Dat is all meist fief vör halwi veer.",
+            "Dat is glieks fief vör halwi veer.",
+            "Dat is ni ganz fief vör halwi veer."
+        ],
+        "15:24": [
+            "Dat is all meist fief vör halwi veer.",
+            "Dat is glieks fief vör halwi veer.",
+            "Dat is ni ganz fief vör halwi veer."
+        ],
+        "15:25": ["Dat is fief vör halwi veer."],
+        "15:26": ["Dat is kört na fief vör halwi veer."],
+        "15:27": ["Dat is kört na fief vör halwi veer."],
+        "15:28": [
+            "Dat is all meist halwi veer.",
+            "Dat is glieks halwi veer.",
+            "Dat is ni ganz halwi veer."
+        ],
+        "15:29": [
+            "Dat is all meist halwi veer.",
+            "Dat is glieks halwi veer.",
+            "Dat is ni ganz halwi veer."
+        ],
+        "15:30": ["Dat is halwi veer."],
+        "15:31": ["Dat is kört na halwi veer."],
+        "15:32": ["Dat is kört na halwi veer."],
+        "15:33": [
+            "Dat is all meist fief na halwi veer.",
+            "Dat is glieks fief na halwi veer.",
+            "Dat is ni ganz fief na halwi veer."
+        ],
+        "15:34": [
+            "Dat is all meist fief na halwi veer.",
+            "Dat is glieks fief na halwi veer.",
+            "Dat is ni ganz fief na halwi veer."
+        ],
+        "15:35": ["Dat is fief na halwi veer."],
+        "15:36": ["Dat is kört na fief na halwi veer."],
+        "15:37": ["Dat is kört na fief na halwi veer."],
+        "15:38": [
+            "Dat is all meist twintig vör veer.",
+            "Dat is glieks twintig vör veer.",
+            "Dat is ni ganz twintig vör veer."
+        ],
+        "15:39": [
+            "Dat is all meist twintig vör veer.",
+            "Dat is glieks twintig vör veer.",
+            "Dat is ni ganz twintig vör veer."
+        ],
+        "15:40": ["Dat is twintig vör veer."],
+        "15:41": ["Dat is kört na twintig vör veer."],
+        "15:42": ["Dat is kört na twintig vör veer."],
+        "15:43": [
+            "Dat is all meist viertel vör veer.",
+            "Dat is glieks viertel vör veer.",
+            "Dat is ni ganz viertel vör veer."
+        ],
+        "15:44": [
+            "Dat is all meist viertel vör veer.",
+            "Dat is glieks viertel vör veer.",
+            "Dat is ni ganz viertel vör veer."
+        ],
+        "15:45": ["Dat is viertel vör veer."],
+        "15:46": ["Dat is kört na viertel vör veer."],
+        "15:47": ["Dat is kört na viertel vör veer."],
+        "15:48": [
+            "Dat is all meist teihn vör veer.",
+            "Dat is glieks teihn vör veer.",
+            "Dat is ni ganz teihn vör veer."
+        ],
+        "15:49": [
+            "Dat is all meist teihn vör veer.",
+            "Dat is glieks teihn vör veer.",
+            "Dat is ni ganz teihn vör veer."
+        ],
+        "15:50": ["Dat is teihn vör veer."],
+        "15:51": ["Dat is kört na teihn vör veer."],
+        "15:52": ["Dat is kört na teihn vör veer."],
+        "15:53": [
+            "Dat is all meist fief vör veer.",
+            "Dat is glieks fief vör veer.",
+            "Dat is ni ganz fief vör veer."
+        ],
+        "15:54": [
+            "Dat is all meist fief vör veer.",
+            "Dat is glieks fief vör veer.",
+            "Dat is ni ganz fief vör veer."
+        ],
+        "15:55": ["Dat is fief vör veer."],
+        "15:56": ["Dat is kört na fief vör veer."],
+        "15:57": ["Dat is kört na fief vör veer."],
+        "15:58": [
+            "Dat is all meist Klock veer.",
+            "Dat is glieks Klock veer.",
+            "Dat is ni ganz Klock veer."
+        ],
+        "15:59": [
+            "Dat is all meist Klock veer.",
+            "Dat is glieks Klock veer.",
+            "Dat is ni ganz Klock veer."
+        ],
+        "16:00": ["Dat is Klock veer."],
+        "16:01": ["Dat is kört na Klock veer."],
+        "16:02": ["Dat is kört na Klock veer."],
+        "16:03": [
+            "Dat is all meist fief na veer.",
+            "Dat is glieks fief na veer.",
+            "Dat is ni ganz fief na veer."
+        ],
+        "16:04": [
+            "Dat is all meist fief na veer.",
+            "Dat is glieks fief na veer.",
+            "Dat is ni ganz fief na veer."
+        ],
+        "16:05": ["Dat is fief na veer."],
+        "16:06": ["Dat is kört na fief na veer."],
+        "16:07": ["Dat is kört na fief na veer."],
+        "16:08": [
+            "Dat is all meist teihn na veer.",
+            "Dat is glieks teihn na veer.",
+            "Dat is ni ganz teihn na veer."
+        ],
+        "16:09": [
+            "Dat is all meist teihn na veer.",
+            "Dat is glieks teihn na veer.",
+            "Dat is ni ganz teihn na veer."
+        ],
+        "16:10": ["Dat is teihn na veer."],
+        "16:11": ["Dat is kört na teihn na veer."],
+        "16:12": ["Dat is kört na teihn na veer."],
+        "16:13": [
+            "Dat is all meist viertel na veer.",
+            "Dat is glieks viertel na veer.",
+            "Dat is ni ganz viertel na veer."
+        ],
+        "16:14": [
+            "Dat is all meist viertel na veer.",
+            "Dat is glieks viertel na veer.",
+            "Dat is ni ganz viertel na veer."
+        ],
+        "16:15": ["Dat is viertel na veer."],
+        "16:16": ["Dat is kört na viertel na veer."],
+        "16:17": ["Dat is kört na viertel na veer."],
+        "16:18": [
+            "Dat is all meist twintig na veer.",
+            "Dat is glieks twintig na veer.",
+            "Dat is ni ganz twintig na veer."
+        ],
+        "16:19": [
+            "Dat is all meist twintig na veer.",
+            "Dat is glieks twintig na veer.",
+            "Dat is ni ganz twintig na veer."
+        ],
+        "16:20": ["Dat is twintig na veer."],
+        "16:21": ["Dat is kört na twintig na veer."],
+        "16:22": ["Dat is kört na twintig na veer."],
+        "16:23": [
+            "Dat is all meist fief vör halwi fief.",
+            "Dat is glieks fief vör halwi fief.",
+            "Dat is ni ganz fief vör halwi fief."
+        ],
+        "16:24": [
+            "Dat is all meist fief vör halwi fief.",
+            "Dat is glieks fief vör halwi fief.",
+            "Dat is ni ganz fief vör halwi fief."
+        ],
+        "16:25": ["Dat is fief vör halwi fief."],
+        "16:26": ["Dat is kört na fief vör halwi fief."],
+        "16:27": ["Dat is kört na fief vör halwi fief."],
+        "16:28": [
+            "Dat is all meist halwi fief.",
+            "Dat is glieks halwi fief.",
+            "Dat is ni ganz halwi fief."
+        ],
+        "16:29": [
+            "Dat is all meist halwi fief.",
+            "Dat is glieks halwi fief.",
+            "Dat is ni ganz halwi fief."
+        ],
+        "16:30": ["Dat is halwi fief."],
+        "16:31": ["Dat is kört na halwi fief."],
+        "16:32": ["Dat is kört na halwi fief."],
+        "16:33": [
+            "Dat is all meist fief na halwi fief.",
+            "Dat is glieks fief na halwi fief.",
+            "Dat is ni ganz fief na halwi fief."
+        ],
+        "16:34": [
+            "Dat is all meist fief na halwi fief.",
+            "Dat is glieks fief na halwi fief.",
+            "Dat is ni ganz fief na halwi fief."
+        ],
+        "16:35": ["Dat is fief na halwi fief."],
+        "16:36": ["Dat is kört na fief na halwi fief."],
+        "16:37": ["Dat is kört na fief na halwi fief."],
+        "16:38": [
+            "Dat is all meist twintig vör fief.",
+            "Dat is glieks twintig vör fief.",
+            "Dat is ni ganz twintig vör fief."
+        ],
+        "16:39": [
+            "Dat is all meist twintig vör fief.",
+            "Dat is glieks twintig vör fief.",
+            "Dat is ni ganz twintig vör fief."
+        ],
+        "16:40": ["Dat is twintig vör fief."],
+        "16:41": ["Dat is kört na twintig vör fief."],
+        "16:42": ["Dat is kört na twintig vör fief."],
+        "16:43": [
+            "Dat is all meist viertel vör fief.",
+            "Dat is glieks viertel vör fief.",
+            "Dat is ni ganz viertel vör fief."
+        ],
+        "16:44": [
+            "Dat is all meist viertel vör fief.",
+            "Dat is glieks viertel vör fief.",
+            "Dat is ni ganz viertel vör fief."
+        ],
+        "16:45": ["Dat is viertel vör fief."],
+        "16:46": ["Dat is kört na viertel vör fief."],
+        "16:47": ["Dat is kört na viertel vör fief."],
+        "16:48": [
+            "Dat is all meist teihn vör fief.",
+            "Dat is glieks teihn vör fief.",
+            "Dat is ni ganz teihn vör fief."
+        ],
+        "16:49": [
+            "Dat is all meist teihn vör fief.",
+            "Dat is glieks teihn vör fief.",
+            "Dat is ni ganz teihn vör fief."
+        ],
+        "16:50": ["Dat is teihn vör fief."],
+        "16:51": ["Dat is kört na teihn vör fief."],
+        "16:52": ["Dat is kört na teihn vör fief."],
+        "16:53": [
+            "Dat is all meist fief vör fief.",
+            "Dat is glieks fief vör fief.",
+            "Dat is ni ganz fief vör fief."
+        ],
+        "16:54": [
+            "Dat is all meist fief vör fief.",
+            "Dat is glieks fief vör fief.",
+            "Dat is ni ganz fief vör fief."
+        ],
+        "16:55": ["Dat is fief vör fief."],
+        "16:56": ["Dat is kört na fief vör fief."],
+        "16:57": ["Dat is kört na fief vör fief."],
+        "16:58": [
+            "Dat is all meist Klock fief.",
+            "Dat is glieks Klock fief.",
+            "Dat is ni ganz Klock fief."
+        ],
+        "16:59": [
+            "Dat is all meist Klock fief.",
+            "Dat is glieks Klock fief.",
+            "Dat is ni ganz Klock fief."
+        ],
+        "17:00": ["Dat is Klock fief."],
+        "17:01": ["Dat is kört na Klock fief."],
+        "17:02": ["Dat is kört na Klock fief."],
+        "17:03": [
+            "Dat is all meist fief na fief.",
+            "Dat is glieks fief na fief.",
+            "Dat is ni ganz fief na fief."
+        ],
+        "17:04": [
+            "Dat is all meist fief na fief.",
+            "Dat is glieks fief na fief.",
+            "Dat is ni ganz fief na fief."
+        ],
+        "17:05": ["Dat is fief na fief."],
+        "17:06": ["Dat is kört na fief na fief."],
+        "17:07": ["Dat is kört na fief na fief."],
+        "17:08": [
+            "Dat is all meist teihn na fief.",
+            "Dat is glieks teihn na fief.",
+            "Dat is ni ganz teihn na fief."
+        ],
+        "17:09": [
+            "Dat is all meist teihn na fief.",
+            "Dat is glieks teihn na fief.",
+            "Dat is ni ganz teihn na fief."
+        ],
+        "17:10": ["Dat is teihn na fief."],
+        "17:11": ["Dat is kört na teihn na fief."],
+        "17:12": ["Dat is kört na teihn na fief."],
+        "17:13": [
+            "Dat is all meist viertel na fief.",
+            "Dat is glieks viertel na fief.",
+            "Dat is ni ganz viertel na fief."
+        ],
+        "17:14": [
+            "Dat is all meist viertel na fief.",
+            "Dat is glieks viertel na fief.",
+            "Dat is ni ganz viertel na fief."
+        ],
+        "17:15": ["Dat is viertel na fief."],
+        "17:16": ["Dat is kört na viertel na fief."],
+        "17:17": ["Dat is kört na viertel na fief."],
+        "17:18": [
+            "Dat is all meist twintig na fief.",
+            "Dat is glieks twintig na fief.",
+            "Dat is ni ganz twintig na fief."
+        ],
+        "17:19": [
+            "Dat is all meist twintig na fief.",
+            "Dat is glieks twintig na fief.",
+            "Dat is ni ganz twintig na fief."
+        ],
+        "17:20": ["Dat is twintig na fief."],
+        "17:21": ["Dat is kört na twintig na fief."],
+        "17:22": ["Dat is kört na twintig na fief."],
+        "17:23": [
+            "Dat is all meist fief vör halwi süss.",
+            "Dat is glieks fief vör halwi süss.",
+            "Dat is ni ganz fief vör halwi süss."
+        ],
+        "17:24": [
+            "Dat is all meist fief vör halwi süss.",
+            "Dat is glieks fief vör halwi süss.",
+            "Dat is ni ganz fief vör halwi süss."
+        ],
+        "17:25": ["Dat is fief vör halwi süss."],
+        "17:26": ["Dat is kört na fief vör halwi süss."],
+        "17:27": ["Dat is kört na fief vör halwi süss."],
+        "17:28": [
+            "Dat is all meist halwi süss.",
+            "Dat is glieks halwi süss.",
+            "Dat is ni ganz halwi süss."
+        ],
+        "17:29": [
+            "Dat is all meist halwi süss.",
+            "Dat is glieks halwi süss.",
+            "Dat is ni ganz halwi süss."
+        ],
+        "17:30": ["Dat is halwi süss."],
+        "17:31": ["Dat is kört na halwi süss."],
+        "17:32": ["Dat is kört na halwi süss."],
+        "17:33": [
+            "Dat is all meist fief na halwi süss.",
+            "Dat is glieks fief na halwi süss.",
+            "Dat is ni ganz fief na halwi süss."
+        ],
+        "17:34": [
+            "Dat is all meist fief na halwi süss.",
+            "Dat is glieks fief na halwi süss.",
+            "Dat is ni ganz fief na halwi süss."
+        ],
+        "17:35": ["Dat is fief na halwi süss."],
+        "17:36": ["Dat is kört na fief na halwi süss."],
+        "17:37": ["Dat is kört na fief na halwi süss."],
+        "17:38": [
+            "Dat is all meist twintig vör süss.",
+            "Dat is glieks twintig vör süss.",
+            "Dat is ni ganz twintig vör süss."
+        ],
+        "17:39": [
+            "Dat is all meist twintig vör süss.",
+            "Dat is glieks twintig vör süss.",
+            "Dat is ni ganz twintig vör süss."
+        ],
+        "17:40": ["Dat is twintig vör süss."],
+        "17:41": ["Dat is kört na twintig vör süss."],
+        "17:42": ["Dat is kört na twintig vör süss."],
+        "17:43": [
+            "Dat is all meist viertel vör süss.",
+            "Dat is glieks viertel vör süss.",
+            "Dat is ni ganz viertel vör süss."
+        ],
+        "17:44": [
+            "Dat is all meist viertel vör süss.",
+            "Dat is glieks viertel vör süss.",
+            "Dat is ni ganz viertel vör süss."
+        ],
+        "17:45": ["Dat is viertel vör süss."],
+        "17:46": ["Dat is kört na viertel vör süss."],
+        "17:47": ["Dat is kört na viertel vör süss."],
+        "17:48": [
+            "Dat is all meist teihn vör süss.",
+            "Dat is glieks teihn vör süss.",
+            "Dat is ni ganz teihn vör süss."
+        ],
+        "17:49": [
+            "Dat is all meist teihn vör süss.",
+            "Dat is glieks teihn vör süss.",
+            "Dat is ni ganz teihn vör süss."
+        ],
+        "17:50": ["Dat is teihn vör süss."],
+        "17:51": ["Dat is kört na teihn vör süss."],
+        "17:52": ["Dat is kört na teihn vör süss."],
+        "17:53": [
+            "Dat is all meist fief vör süss.",
+            "Dat is glieks fief vör süss.",
+            "Dat is ni ganz fief vör süss."
+        ],
+        "17:54": [
+            "Dat is all meist fief vör süss.",
+            "Dat is glieks fief vör süss.",
+            "Dat is ni ganz fief vör süss."
+        ],
+        "17:55": ["Dat is fief vör süss."],
+        "17:56": ["Dat is kört na fief vör süss."],
+        "17:57": ["Dat is kört na fief vör süss."],
+        "17:58": [
+            "Dat is all meist Klock süss.",
+            "Dat is glieks Klock süss.",
+            "Dat is ni ganz Klock süss."
+        ],
+        "17:59": [
+            "Dat is all meist Klock süss.",
+            "Dat is glieks Klock süss.",
+            "Dat is ni ganz Klock süss."
+        ],
+        "18:00": ["Dat is Klock süss."],
+        "18:01": ["Dat is kört na Klock süss."],
+        "18:02": ["Dat is kört na Klock süss."],
+        "18:03": [
+            "Dat is all meist fief na süss.",
+            "Dat is glieks fief na süss.",
+            "Dat is ni ganz fief na süss."
+        ],
+        "18:04": [
+            "Dat is all meist fief na süss.",
+            "Dat is glieks fief na süss.",
+            "Dat is ni ganz fief na süss."
+        ],
+        "18:05": ["Dat is fief na süss."],
+        "18:06": ["Dat is kört na fief na süss."],
+        "18:07": ["Dat is kört na fief na süss."],
+        "18:08": [
+            "Dat is all meist teihn na süss.",
+            "Dat is glieks teihn na süss.",
+            "Dat is ni ganz teihn na süss."
+        ],
+        "18:09": [
+            "Dat is all meist teihn na süss.",
+            "Dat is glieks teihn na süss.",
+            "Dat is ni ganz teihn na süss."
+        ],
+        "18:10": ["Dat is teihn na süss."],
+        "18:11": ["Dat is kört na teihn na süss."],
+        "18:12": ["Dat is kört na teihn na süss."],
+        "18:13": [
+            "Dat is all meist viertel na süss.",
+            "Dat is glieks viertel na süss.",
+            "Dat is ni ganz viertel na süss."
+        ],
+        "18:14": [
+            "Dat is all meist viertel na süss.",
+            "Dat is glieks viertel na süss.",
+            "Dat is ni ganz viertel na süss."
+        ],
+        "18:15": ["Dat is viertel na süss."],
+        "18:16": ["Dat is kört na viertel na süss."],
+        "18:17": ["Dat is kört na viertel na süss."],
+        "18:18": [
+            "Dat is all meist twintig na süss.",
+            "Dat is glieks twintig na süss.",
+            "Dat is ni ganz twintig na süss."
+        ],
+        "18:19": [
+            "Dat is all meist twintig na süss.",
+            "Dat is glieks twintig na süss.",
+            "Dat is ni ganz twintig na süss."
+        ],
+        "18:20": ["Dat is twintig na süss."],
+        "18:21": ["Dat is kört na twintig na süss."],
+        "18:22": ["Dat is kört na twintig na süss."],
+        "18:23": [
+            "Dat is all meist fief vör halwi söben.",
+            "Dat is glieks fief vör halwi söben.",
+            "Dat is ni ganz fief vör halwi söben."
+        ],
+        "18:24": [
+            "Dat is all meist fief vör halwi söben.",
+            "Dat is glieks fief vör halwi söben.",
+            "Dat is ni ganz fief vör halwi söben."
+        ],
+        "18:25": ["Dat is fief vör halwi söben."],
+        "18:26": ["Dat is kört na fief vör halwi söben."],
+        "18:27": ["Dat is kört na fief vör halwi söben."],
+        "18:28": [
+            "Dat is all meist halwi söben.",
+            "Dat is glieks halwi söben.",
+            "Dat is ni ganz halwi söben."
+        ],
+        "18:29": [
+            "Dat is all meist halwi söben.",
+            "Dat is glieks halwi söben.",
+            "Dat is ni ganz halwi söben."
+        ],
+        "18:30": ["Dat is halwi söben."],
+        "18:31": ["Dat is kört na halwi söben."],
+        "18:32": ["Dat is kört na halwi söben."],
+        "18:33": [
+            "Dat is all meist fief na halwi söben.",
+            "Dat is glieks fief na halwi söben.",
+            "Dat is ni ganz fief na halwi söben."
+        ],
+        "18:34": [
+            "Dat is all meist fief na halwi söben.",
+            "Dat is glieks fief na halwi söben.",
+            "Dat is ni ganz fief na halwi söben."
+        ],
+        "18:35": ["Dat is fief na halwi söben."],
+        "18:36": ["Dat is kört na fief na halwi söben."],
+        "18:37": ["Dat is kört na fief na halwi söben."],
+        "18:38": [
+            "Dat is all meist twintig vör söben.",
+            "Dat is glieks twintig vör söben.",
+            "Dat is ni ganz twintig vör söben."
+        ],
+        "18:39": [
+            "Dat is all meist twintig vör söben.",
+            "Dat is glieks twintig vör söben.",
+            "Dat is ni ganz twintig vör söben."
+        ],
+        "18:40": ["Dat is twintig vör söben."],
+        "18:41": ["Dat is kört na twintig vör söben."],
+        "18:42": ["Dat is kört na twintig vör söben."],
+        "18:43": [
+            "Dat is all meist viertel vör söben.",
+            "Dat is glieks viertel vör söben.",
+            "Dat is ni ganz viertel vör söben."
+        ],
+        "18:44": [
+            "Dat is all meist viertel vör söben.",
+            "Dat is glieks viertel vör söben.",
+            "Dat is ni ganz viertel vör söben."
+        ],
+        "18:45": ["Dat is viertel vör söben."],
+        "18:46": ["Dat is kört na viertel vör söben."],
+        "18:47": ["Dat is kört na viertel vör söben."],
+        "18:48": [
+            "Dat is all meist teihn vör söben.",
+            "Dat is glieks teihn vör söben.",
+            "Dat is ni ganz teihn vör söben."
+        ],
+        "18:49": [
+            "Dat is all meist teihn vör söben.",
+            "Dat is glieks teihn vör söben.",
+            "Dat is ni ganz teihn vör söben."
+        ],
+        "18:50": ["Dat is teihn vör söben."],
+        "18:51": ["Dat is kört na teihn vör söben."],
+        "18:52": ["Dat is kört na teihn vör söben."],
+        "18:53": [
+            "Dat is all meist fief vör söben.",
+            "Dat is glieks fief vör söben.",
+            "Dat is ni ganz fief vör söben."
+        ],
+        "18:54": [
+            "Dat is all meist fief vör söben.",
+            "Dat is glieks fief vör söben.",
+            "Dat is ni ganz fief vör söben."
+        ],
+        "18:55": ["Dat is fief vör söben."],
+        "18:56": ["Dat is kört na fief vör söben."],
+        "18:57": ["Dat is kört na fief vör söben."],
+        "18:58": [
+            "Dat is all meist Klock söben.",
+            "Dat is glieks Klock söben.",
+            "Dat is ni ganz Klock söben."
+        ],
+        "18:59": [
+            "Dat is all meist Klock söben.",
+            "Dat is glieks Klock söben.",
+            "Dat is ni ganz Klock söben."
+        ],
+        "19:00": ["Dat is Klock söben."],
+        "19:01": ["Dat is kört na Klock söben."],
+        "19:02": ["Dat is kört na Klock söben."],
+        "19:03": [
+            "Dat is all meist fief na söben.",
+            "Dat is glieks fief na söben.",
+            "Dat is ni ganz fief na söben."
+        ],
+        "19:04": [
+            "Dat is all meist fief na söben.",
+            "Dat is glieks fief na söben.",
+            "Dat is ni ganz fief na söben."
+        ],
+        "19:05": ["Dat is fief na söben."],
+        "19:06": ["Dat is kört na fief na söben."],
+        "19:07": ["Dat is kört na fief na söben."],
+        "19:08": [
+            "Dat is all meist teihn na söben.",
+            "Dat is glieks teihn na söben.",
+            "Dat is ni ganz teihn na söben."
+        ],
+        "19:09": [
+            "Dat is all meist teihn na söben.",
+            "Dat is glieks teihn na söben.",
+            "Dat is ni ganz teihn na söben."
+        ],
+        "19:10": ["Dat is teihn na söben."],
+        "19:11": ["Dat is kört na teihn na söben."],
+        "19:12": ["Dat is kört na teihn na söben."],
+        "19:13": [
+            "Dat is all meist viertel na söben.",
+            "Dat is glieks viertel na söben.",
+            "Dat is ni ganz viertel na söben."
+        ],
+        "19:14": [
+            "Dat is all meist viertel na söben.",
+            "Dat is glieks viertel na söben.",
+            "Dat is ni ganz viertel na söben."
+        ],
+        "19:15": ["Dat is viertel na söben."],
+        "19:16": ["Dat is kört na viertel na söben."],
+        "19:17": ["Dat is kört na viertel na söben."],
+        "19:18": [
+            "Dat is all meist twintig na söben.",
+            "Dat is glieks twintig na söben.",
+            "Dat is ni ganz twintig na söben."
+        ],
+        "19:19": [
+            "Dat is all meist twintig na söben.",
+            "Dat is glieks twintig na söben.",
+            "Dat is ni ganz twintig na söben."
+        ],
+        "19:20": ["Dat is twintig na söben."],
+        "19:21": ["Dat is kört na twintig na söben."],
+        "19:22": ["Dat is kört na twintig na söben."],
+        "19:23": [
+            "Dat is all meist fief vör half acht.",
+            "Dat is glieks fief vör half acht.",
+            "Dat is ni ganz fief vör half acht."
+        ],
+        "19:24": [
+            "Dat is all meist fief vör half acht.",
+            "Dat is glieks fief vör half acht.",
+            "Dat is ni ganz fief vör half acht."
+        ],
+        "19:25": ["Dat is fief vör half acht."],
+        "19:26": ["Dat is kört na fief vör half acht."],
+        "19:27": ["Dat is kört na fief vör half acht."],
+        "19:28": [
+            "Dat is all meist half acht.",
+            "Dat is glieks half acht.",
+            "Dat is ni ganz half acht."
+        ],
+        "19:29": [
+            "Dat is all meist half acht.",
+            "Dat is glieks half acht.",
+            "Dat is ni ganz half acht."
+        ],
+        "19:30": ["Dat is half acht."],
+        "19:31": ["Dat is kört na half acht."],
+        "19:32": ["Dat is kört na half acht."],
+        "19:33": [
+            "Dat is all meist fief na half acht.",
+            "Dat is glieks fief na half acht.",
+            "Dat is ni ganz fief na half acht."
+        ],
+        "19:34": [
+            "Dat is all meist fief na half acht.",
+            "Dat is glieks fief na half acht.",
+            "Dat is ni ganz fief na half acht."
+        ],
+        "19:35": ["Dat is fief na half acht."],
+        "19:36": ["Dat is kört na fief na half acht."],
+        "19:37": ["Dat is kört na fief na half acht."],
+        "19:38": [
+            "Dat is all meist twintig vör acht.",
+            "Dat is glieks twintig vör acht.",
+            "Dat is ni ganz twintig vör acht."
+        ],
+        "19:39": [
+            "Dat is all meist twintig vör acht.",
+            "Dat is glieks twintig vör acht.",
+            "Dat is ni ganz twintig vör acht."
+        ],
+        "19:40": ["Dat is twintig vör acht."],
+        "19:41": ["Dat is kört na twintig vör acht."],
+        "19:42": ["Dat is kört na twintig vör acht."],
+        "19:43": [
+            "Dat is all meist viertel vör acht.",
+            "Dat is glieks viertel vör acht.",
+            "Dat is ni ganz viertel vör acht."
+        ],
+        "19:44": [
+            "Dat is all meist viertel vör acht.",
+            "Dat is glieks viertel vör acht.",
+            "Dat is ni ganz viertel vör acht."
+        ],
+        "19:45": ["Dat is viertel vör acht."],
+        "19:46": ["Dat is kört na viertel vör acht."],
+        "19:47": ["Dat is kört na viertel vör acht."],
+        "19:48": [
+            "Dat is all meist teihn vör acht.",
+            "Dat is glieks teihn vör acht.",
+            "Dat is ni ganz teihn vör acht."
+        ],
+        "19:49": [
+            "Dat is all meist teihn vör acht.",
+            "Dat is glieks teihn vör acht.",
+            "Dat is ni ganz teihn vör acht."
+        ],
+        "19:50": ["Dat is teihn vör acht."],
+        "19:51": ["Dat is kört na teihn vör acht."],
+        "19:52": ["Dat is kört na teihn vör acht."],
+        "19:53": [
+            "Dat is all meist fief vör acht.",
+            "Dat is glieks fief vör acht.",
+            "Dat is ni ganz fief vör acht."
+        ],
+        "19:54": [
+            "Dat is all meist fief vör acht.",
+            "Dat is glieks fief vör acht.",
+            "Dat is ni ganz fief vör acht."
+        ],
+        "19:55": ["Dat is fief vör acht."],
+        "19:56": ["Dat is kört na fief vör acht."],
+        "19:57": ["Dat is kört na fief vör acht."],
+        "19:58": [
+            "Dat is all meist Klock acht.",
+            "Dat is glieks Klock acht.",
+            "Dat is ni ganz Klock acht."
+        ],
+        "19:59": [
+            "Dat is all meist Klock acht.",
+            "Dat is glieks Klock acht.",
+            "Dat is ni ganz Klock acht."
+        ],
+        "20:00": ["Dat is Klock acht."],
+        "20:01": ["Dat is kört na Klock acht."],
+        "20:02": ["Dat is kört na Klock acht."],
+        "20:03": [
+            "Dat is all meist fief na acht.",
+            "Dat is glieks fief na acht.",
+            "Dat is ni ganz fief na acht."
+        ],
+        "20:04": [
+            "Dat is all meist fief na acht.",
+            "Dat is glieks fief na acht.",
+            "Dat is ni ganz fief na acht."
+        ],
+        "20:05": ["Dat is fief na acht."],
+        "20:06": ["Dat is kört na fief na acht."],
+        "20:07": ["Dat is kört na fief na acht."],
+        "20:08": [
+            "Dat is all meist teihn na acht.",
+            "Dat is glieks teihn na acht.",
+            "Dat is ni ganz teihn na acht."
+        ],
+        "20:09": [
+            "Dat is all meist teihn na acht.",
+            "Dat is glieks teihn na acht.",
+            "Dat is ni ganz teihn na acht."
+        ],
+        "20:10": ["Dat is teihn na acht."],
+        "20:11": ["Dat is kört na teihn na acht."],
+        "20:12": ["Dat is kört na teihn na acht."],
+        "20:13": [
+            "Dat is all meist viertel na acht.",
+            "Dat is glieks viertel na acht.",
+            "Dat is ni ganz viertel na acht."
+        ],
+        "20:14": [
+            "Dat is all meist viertel na acht.",
+            "Dat is glieks viertel na acht.",
+            "Dat is ni ganz viertel na acht."
+        ],
+        "20:15": ["Dat is viertel na acht."],
+        "20:16": ["Dat is kört na viertel na acht."],
+        "20:17": ["Dat is kört na viertel na acht."],
+        "20:18": [
+            "Dat is all meist twintig na acht.",
+            "Dat is glieks twintig na acht.",
+            "Dat is ni ganz twintig na acht."
+        ],
+        "20:19": [
+            "Dat is all meist twintig na acht.",
+            "Dat is glieks twintig na acht.",
+            "Dat is ni ganz twintig na acht."
+        ],
+        "20:20": ["Dat is twintig na acht."],
+        "20:21": ["Dat is kört na twintig na acht."],
+        "20:22": ["Dat is kört na twintig na acht."],
+        "20:23": [
+            "Dat is all meist fief vör halwi negen.",
+            "Dat is glieks fief vör halwi negen.",
+            "Dat is ni ganz fief vör halwi negen."
+        ],
+        "20:24": [
+            "Dat is all meist fief vör halwi negen.",
+            "Dat is glieks fief vör halwi negen.",
+            "Dat is ni ganz fief vör halwi negen."
+        ],
+        "20:25": ["Dat is fief vör halwi negen."],
+        "20:26": ["Dat is kört na fief vör halwi negen."],
+        "20:27": ["Dat is kört na fief vör halwi negen."],
+        "20:28": [
+            "Dat is all meist halwi negen.",
+            "Dat is glieks halwi negen.",
+            "Dat is ni ganz halwi negen."
+        ],
+        "20:29": [
+            "Dat is all meist halwi negen.",
+            "Dat is glieks halwi negen.",
+            "Dat is ni ganz halwi negen."
+        ],
+        "20:30": ["Dat is halwi negen."],
+        "20:31": ["Dat is kört na halwi negen."],
+        "20:32": ["Dat is kört na halwi negen."],
+        "20:33": [
+            "Dat is all meist fief na halwi negen.",
+            "Dat is glieks fief na halwi negen.",
+            "Dat is ni ganz fief na halwi negen."
+        ],
+        "20:34": [
+            "Dat is all meist fief na halwi negen.",
+            "Dat is glieks fief na halwi negen.",
+            "Dat is ni ganz fief na halwi negen."
+        ],
+        "20:35": ["Dat is fief na halwi negen."],
+        "20:36": ["Dat is kört na fief na halwi negen."],
+        "20:37": ["Dat is kört na fief na halwi negen."],
+        "20:38": [
+            "Dat is all meist twintig vör negen.",
+            "Dat is glieks twintig vör negen.",
+            "Dat is ni ganz twintig vör negen."
+        ],
+        "20:39": [
+            "Dat is all meist twintig vör negen.",
+            "Dat is glieks twintig vör negen.",
+            "Dat is ni ganz twintig vör negen."
+        ],
+        "20:40": ["Dat is twintig vör negen."],
+        "20:41": ["Dat is kört na twintig vör negen."],
+        "20:42": ["Dat is kört na twintig vör negen."],
+        "20:43": [
+            "Dat is all meist viertel vör negen.",
+            "Dat is glieks viertel vör negen.",
+            "Dat is ni ganz viertel vör negen."
+        ],
+        "20:44": [
+            "Dat is all meist viertel vör negen.",
+            "Dat is glieks viertel vör negen.",
+            "Dat is ni ganz viertel vör negen."
+        ],
+        "20:45": ["Dat is viertel vör negen."],
+        "20:46": ["Dat is kört na viertel vör negen."],
+        "20:47": ["Dat is kört na viertel vör negen."],
+        "20:48": [
+            "Dat is all meist teihn vör negen.",
+            "Dat is glieks teihn vör negen.",
+            "Dat is ni ganz teihn vör negen."
+        ],
+        "20:49": [
+            "Dat is all meist teihn vör negen.",
+            "Dat is glieks teihn vör negen.",
+            "Dat is ni ganz teihn vör negen."
+        ],
+        "20:50": ["Dat is teihn vör negen."],
+        "20:51": ["Dat is kört na teihn vör negen."],
+        "20:52": ["Dat is kört na teihn vör negen."],
+        "20:53": [
+            "Dat is all meist fief vör negen.",
+            "Dat is glieks fief vör negen.",
+            "Dat is ni ganz fief vör negen."
+        ],
+        "20:54": [
+            "Dat is all meist fief vör negen.",
+            "Dat is glieks fief vör negen.",
+            "Dat is ni ganz fief vör negen."
+        ],
+        "20:55": ["Dat is fief vör negen."],
+        "20:56": ["Dat is kört na fief vör negen."],
+        "20:57": ["Dat is kört na fief vör negen."],
+        "20:58": [
+            "Dat is all meist Klock negen.",
+            "Dat is glieks Klock negen.",
+            "Dat is ni ganz Klock negen."
+        ],
+        "20:59": [
+            "Dat is all meist Klock negen.",
+            "Dat is glieks Klock negen.",
+            "Dat is ni ganz Klock negen."
+        ],
+        "21:00": ["Dat is Klock negen."],
+        "21:01": ["Dat is kört na Klock negen."],
+        "21:02": ["Dat is kört na Klock negen."],
+        "21:03": [
+            "Dat is all meist fief na negen.",
+            "Dat is glieks fief na negen.",
+            "Dat is ni ganz fief na negen."
+        ],
+        "21:04": [
+            "Dat is all meist fief na negen.",
+            "Dat is glieks fief na negen.",
+            "Dat is ni ganz fief na negen."
+        ],
+        "21:05": ["Dat is fief na negen."],
+        "21:06": ["Dat is kört na fief na negen."],
+        "21:07": ["Dat is kört na fief na negen."],
+        "21:08": [
+            "Dat is all meist teihn na negen.",
+            "Dat is glieks teihn na negen.",
+            "Dat is ni ganz teihn na negen."
+        ],
+        "21:09": [
+            "Dat is all meist teihn na negen.",
+            "Dat is glieks teihn na negen.",
+            "Dat is ni ganz teihn na negen."
+        ],
+        "21:10": ["Dat is teihn na negen."],
+        "21:11": ["Dat is kört na teihn na negen."],
+        "21:12": ["Dat is kört na teihn na negen."],
+        "21:13": [
+            "Dat is all meist viertel na negen.",
+            "Dat is glieks viertel na negen.",
+            "Dat is ni ganz viertel na negen."
+        ],
+        "21:14": [
+            "Dat is all meist viertel na negen.",
+            "Dat is glieks viertel na negen.",
+            "Dat is ni ganz viertel na negen."
+        ],
+        "21:15": ["Dat is viertel na negen."],
+        "21:16": ["Dat is kört na viertel na negen."],
+        "21:17": ["Dat is kört na viertel na negen."],
+        "21:18": [
+            "Dat is all meist twintig na negen.",
+            "Dat is glieks twintig na negen.",
+            "Dat is ni ganz twintig na negen."
+        ],
+        "21:19": [
+            "Dat is all meist twintig na negen.",
+            "Dat is glieks twintig na negen.",
+            "Dat is ni ganz twintig na negen."
+        ],
+        "21:20": ["Dat is twintig na negen."],
+        "21:21": ["Dat is kört na twintig na negen."],
+        "21:22": ["Dat is kört na twintig na negen."],
+        "21:23": [
+            "Dat is all meist fief vör halwi teihn.",
+            "Dat is glieks fief vör halwi teihn.",
+            "Dat is ni ganz fief vör halwi teihn."
+        ],
+        "21:24": [
+            "Dat is all meist fief vör halwi teihn.",
+            "Dat is glieks fief vör halwi teihn.",
+            "Dat is ni ganz fief vör halwi teihn."
+        ],
+        "21:25": ["Dat is fief vör halwi teihn."],
+        "21:26": ["Dat is kört na fief vör halwi teihn."],
+        "21:27": ["Dat is kört na fief vör halwi teihn."],
+        "21:28": [
+            "Dat is all meist halwi teihn.",
+            "Dat is glieks halwi teihn.",
+            "Dat is ni ganz halwi teihn."
+        ],
+        "21:29": [
+            "Dat is all meist halwi teihn.",
+            "Dat is glieks halwi teihn.",
+            "Dat is ni ganz halwi teihn."
+        ],
+        "21:30": ["Dat is halwi teihn."],
+        "21:31": ["Dat is kört na halwi teihn."],
+        "21:32": ["Dat is kört na halwi teihn."],
+        "21:33": [
+            "Dat is all meist fief na halwi teihn.",
+            "Dat is glieks fief na halwi teihn.",
+            "Dat is ni ganz fief na halwi teihn."
+        ],
+        "21:34": [
+            "Dat is all meist fief na halwi teihn.",
+            "Dat is glieks fief na halwi teihn.",
+            "Dat is ni ganz fief na halwi teihn."
+        ],
+        "21:35": ["Dat is fief na halwi teihn."],
+        "21:36": ["Dat is kört na fief na halwi teihn."],
+        "21:37": ["Dat is kört na fief na halwi teihn."],
+        "21:38": [
+            "Dat is all meist twintig vör teihn.",
+            "Dat is glieks twintig vör teihn.",
+            "Dat is ni ganz twintig vör teihn."
+        ],
+        "21:39": [
+            "Dat is all meist twintig vör teihn.",
+            "Dat is glieks twintig vör teihn.",
+            "Dat is ni ganz twintig vör teihn."
+        ],
+        "21:40": ["Dat is twintig vör teihn."],
+        "21:41": ["Dat is kört na twintig vör teihn."],
+        "21:42": ["Dat is kört na twintig vör teihn."],
+        "21:43": [
+            "Dat is all meist viertel vör teihn.",
+            "Dat is glieks viertel vör teihn.",
+            "Dat is ni ganz viertel vör teihn."
+        ],
+        "21:44": [
+            "Dat is all meist viertel vör teihn.",
+            "Dat is glieks viertel vör teihn.",
+            "Dat is ni ganz viertel vör teihn."
+        ],
+        "21:45": ["Dat is viertel vör teihn."],
+        "21:46": ["Dat is kört na viertel vör teihn."],
+        "21:47": ["Dat is kört na viertel vör teihn."],
+        "21:48": [
+            "Dat is all meist teihn vör teihn.",
+            "Dat is glieks teihn vör teihn.",
+            "Dat is ni ganz teihn vör teihn."
+        ],
+        "21:49": [
+            "Dat is all meist teihn vör teihn.",
+            "Dat is glieks teihn vör teihn.",
+            "Dat is ni ganz teihn vör teihn."
+        ],
+        "21:50": ["Dat is teihn vör teihn."],
+        "21:51": ["Dat is kört na teihn vör teihn."],
+        "21:52": ["Dat is kört na teihn vör teihn."],
+        "21:53": [
+            "Dat is all meist fief vör teihn.",
+            "Dat is glieks fief vör teihn.",
+            "Dat is ni ganz fief vör teihn."
+        ],
+        "21:54": [
+            "Dat is all meist fief vör teihn.",
+            "Dat is glieks fief vör teihn.",
+            "Dat is ni ganz fief vör teihn."
+        ],
+        "21:55": ["Dat is fief vör teihn."],
+        "21:56": ["Dat is kört na fief vör teihn."],
+        "21:57": ["Dat is kört na fief vör teihn."],
+        "21:58": [
+            "Dat is all meist Klock teihn.",
+            "Dat is glieks Klock teihn.",
+            "Dat is ni ganz Klock teihn."
+        ],
+        "21:59": [
+            "Dat is all meist Klock teihn.",
+            "Dat is glieks Klock teihn.",
+            "Dat is ni ganz Klock teihn."
+        ],
+        "22:00": ["Dat is Klock teihn."],
+        "22:01": ["Dat is kört na Klock teihn."],
+        "22:02": ["Dat is kört na Klock teihn."],
+        "22:03": [
+            "Dat is all meist fief na teihn.",
+            "Dat is glieks fief na teihn.",
+            "Dat is ni ganz fief na teihn."
+        ],
+        "22:04": [
+            "Dat is all meist fief na teihn.",
+            "Dat is glieks fief na teihn.",
+            "Dat is ni ganz fief na teihn."
+        ],
+        "22:05": ["Dat is fief na teihn."],
+        "22:06": ["Dat is kört na fief na teihn."],
+        "22:07": ["Dat is kört na fief na teihn."],
+        "22:08": [
+            "Dat is all meist teihn na teihn.",
+            "Dat is glieks teihn na teihn.",
+            "Dat is ni ganz teihn na teihn."
+        ],
+        "22:09": [
+            "Dat is all meist teihn na teihn.",
+            "Dat is glieks teihn na teihn.",
+            "Dat is ni ganz teihn na teihn."
+        ],
+        "22:10": ["Dat is teihn na teihn."],
+        "22:11": ["Dat is kört na teihn na teihn."],
+        "22:12": ["Dat is kört na teihn na teihn."],
+        "22:13": [
+            "Dat is all meist viertel na teihn.",
+            "Dat is glieks viertel na teihn.",
+            "Dat is ni ganz viertel na teihn."
+        ],
+        "22:14": [
+            "Dat is all meist viertel na teihn.",
+            "Dat is glieks viertel na teihn.",
+            "Dat is ni ganz viertel na teihn."
+        ],
+        "22:15": ["Dat is viertel na teihn."],
+        "22:16": ["Dat is kört na viertel na teihn."],
+        "22:17": ["Dat is kört na viertel na teihn."],
+        "22:18": [
+            "Dat is all meist twintig na teihn.",
+            "Dat is glieks twintig na teihn.",
+            "Dat is ni ganz twintig na teihn."
+        ],
+        "22:19": [
+            "Dat is all meist twintig na teihn.",
+            "Dat is glieks twintig na teihn.",
+            "Dat is ni ganz twintig na teihn."
+        ],
+        "22:20": ["Dat is twintig na teihn."],
+        "22:21": ["Dat is kört na twintig na teihn."],
+        "22:22": ["Dat is kört na twintig na teihn."],
+        "22:23": [
+            "Dat is all meist fief vör half ölben.",
+            "Dat is glieks fief vör half ölben.",
+            "Dat is ni ganz fief vör half ölben."
+        ],
+        "22:24": [
+            "Dat is all meist fief vör half ölben.",
+            "Dat is glieks fief vör half ölben.",
+            "Dat is ni ganz fief vör half ölben."
+        ],
+        "22:25": ["Dat is fief vör half ölben."],
+        "22:26": ["Dat is kört na fief vör half ölben."],
+        "22:27": ["Dat is kört na fief vör half ölben."],
+        "22:28": [
+            "Dat is all meist half ölben.",
+            "Dat is glieks half ölben.",
+            "Dat is ni ganz half ölben."
+        ],
+        "22:29": [
+            "Dat is all meist half ölben.",
+            "Dat is glieks half ölben.",
+            "Dat is ni ganz half ölben."
+        ],
+        "22:30": ["Dat is half ölben."],
+        "22:31": ["Dat is kört na half ölben."],
+        "22:32": ["Dat is kört na half ölben."],
+        "22:33": [
+            "Dat is all meist fief na half ölben.",
+            "Dat is glieks fief na half ölben.",
+            "Dat is ni ganz fief na half ölben."
+        ],
+        "22:34": [
+            "Dat is all meist fief na half ölben.",
+            "Dat is glieks fief na half ölben.",
+            "Dat is ni ganz fief na half ölben."
+        ],
+        "22:35": ["Dat is fief na half ölben."],
+        "22:36": ["Dat is kört na fief na half ölben."],
+        "22:37": ["Dat is kört na fief na half ölben."],
+        "22:38": [
+            "Dat is all meist twintig vör ölben.",
+            "Dat is glieks twintig vör ölben.",
+            "Dat is ni ganz twintig vör ölben."
+        ],
+        "22:39": [
+            "Dat is all meist twintig vör ölben.",
+            "Dat is glieks twintig vör ölben.",
+            "Dat is ni ganz twintig vör ölben."
+        ],
+        "22:40": ["Dat is twintig vör ölben."],
+        "22:41": ["Dat is kört na twintig vör ölben."],
+        "22:42": ["Dat is kört na twintig vör ölben."],
+        "22:43": [
+            "Dat is all meist viertel vör ölben.",
+            "Dat is glieks viertel vör ölben.",
+            "Dat is ni ganz viertel vör ölben."
+        ],
+        "22:44": [
+            "Dat is all meist viertel vör ölben.",
+            "Dat is glieks viertel vör ölben.",
+            "Dat is ni ganz viertel vör ölben."
+        ],
+        "22:45": ["Dat is viertel vör ölben."],
+        "22:46": ["Dat is kört na viertel vör ölben."],
+        "22:47": ["Dat is kört na viertel vör ölben."],
+        "22:48": [
+            "Dat is all meist teihn vör ölben.",
+            "Dat is glieks teihn vör ölben.",
+            "Dat is ni ganz teihn vör ölben."
+        ],
+        "22:49": [
+            "Dat is all meist teihn vör ölben.",
+            "Dat is glieks teihn vör ölben.",
+            "Dat is ni ganz teihn vör ölben."
+        ],
+        "22:50": ["Dat is teihn vör ölben."],
+        "22:51": ["Dat is kört na teihn vör ölben."],
+        "22:52": ["Dat is kört na teihn vör ölben."],
+        "22:53": [
+            "Dat is all meist fief vör ölben.",
+            "Dat is glieks fief vör ölben.",
+            "Dat is ni ganz fief vör ölben."
+        ],
+        "22:54": [
+            "Dat is all meist fief vör ölben.",
+            "Dat is glieks fief vör ölben.",
+            "Dat is ni ganz fief vör ölben."
+        ],
+        "22:55": ["Dat is fief vör ölben."],
+        "22:56": ["Dat is kört na fief vör ölben."],
+        "22:57": ["Dat is kört na fief vör ölben."],
+        "22:58": [
+            "Dat is all meist Klock ölben.",
+            "Dat is glieks Klock ölben.",
+            "Dat is ni ganz Klock ölben."
+        ],
+        "22:59": [
+            "Dat is all meist Klock ölben.",
+            "Dat is glieks Klock ölben.",
+            "Dat is ni ganz Klock ölben."
+        ],
+        "23:00": ["Dat is Klock ölben."],
+        "23:01": ["Dat is kört na Klock ölben."],
+        "23:02": ["Dat is kört na Klock ölben."],
+        "23:03": [
+            "Dat is all meist fief na ölben.",
+            "Dat is glieks fief na ölben.",
+            "Dat is ni ganz fief na ölben."
+        ],
+        "23:04": [
+            "Dat is all meist fief na ölben.",
+            "Dat is glieks fief na ölben.",
+            "Dat is ni ganz fief na ölben."
+        ],
+        "23:05": ["Dat is fief na ölben."],
+        "23:06": ["Dat is kört na fief na ölben."],
+        "23:07": ["Dat is kört na fief na ölben."],
+        "23:08": [
+            "Dat is all meist teihn na ölben.",
+            "Dat is glieks teihn na ölben.",
+            "Dat is ni ganz teihn na ölben."
+        ],
+        "23:09": [
+            "Dat is all meist teihn na ölben.",
+            "Dat is glieks teihn na ölben.",
+            "Dat is ni ganz teihn na ölben."
+        ],
+        "23:10": ["Dat is teihn na ölben."],
+        "23:11": ["Dat is kört na teihn na ölben."],
+        "23:12": ["Dat is kört na teihn na ölben."],
+        "23:13": [
+            "Dat is all meist viertel na ölben.",
+            "Dat is glieks viertel na ölben.",
+            "Dat is ni ganz viertel na ölben."
+        ],
+        "23:14": [
+            "Dat is all meist viertel na ölben.",
+            "Dat is glieks viertel na ölben.",
+            "Dat is ni ganz viertel na ölben."
+        ],
+        "23:15": ["Dat is viertel na ölben."],
+        "23:16": ["Dat is kört na viertel na ölben."],
+        "23:17": ["Dat is kört na viertel na ölben."],
+        "23:18": [
+            "Dat is all meist twintig na ölben.",
+            "Dat is glieks twintig na ölben.",
+            "Dat is ni ganz twintig na ölben."
+        ],
+        "23:19": [
+            "Dat is all meist twintig na ölben.",
+            "Dat is glieks twintig na ölben.",
+            "Dat is ni ganz twintig na ölben."
+        ],
+        "23:20": ["Dat is twintig na ölben."],
+        "23:21": ["Dat is kört na twintig na ölben."],
+        "23:22": ["Dat is kört na twintig na ölben."],
+        "23:23": [
+            "Dat is all meist fief vör halwi twölf.",
+            "Dat is glieks fief vör halwi twölf.",
+            "Dat is ni ganz fief vör halwi twölf."
+        ],
+        "23:24": [
+            "Dat is all meist fief vör halwi twölf.",
+            "Dat is glieks fief vör halwi twölf.",
+            "Dat is ni ganz fief vör halwi twölf."
+        ],
+        "23:25": ["Dat is fief vör halwi twölf."],
+        "23:26": ["Dat is kört na fief vör halwi twölf."],
+        "23:27": ["Dat is kört na fief vör halwi twölf."],
+        "23:28": [
+            "Dat is all meist halwi twölf.",
+            "Dat is glieks halwi twölf.",
+            "Dat is ni ganz halwi twölf."
+        ],
+        "23:29": [
+            "Dat is all meist halwi twölf.",
+            "Dat is glieks halwi twölf.",
+            "Dat is ni ganz halwi twölf."
+        ],
+        "23:30": ["Dat is halwi twölf."],
+        "23:31": ["Dat is kört na halwi twölf."],
+        "23:32": ["Dat is kört na halwi twölf."],
+        "23:33": [
+            "Dat is all meist fief na halwi twölf.",
+            "Dat is glieks fief na halwi twölf.",
+            "Dat is ni ganz fief na halwi twölf."
+        ],
+        "23:34": [
+            "Dat is all meist fief na halwi twölf.",
+            "Dat is glieks fief na halwi twölf.",
+            "Dat is ni ganz fief na halwi twölf."
+        ],
+        "23:35": ["Dat is fief na halwi twölf."],
+        "23:36": ["Dat is kört na fief na halwi twölf."],
+        "23:37": ["Dat is kört na fief na halwi twölf."],
+        "23:38": [
+            "Dat is all meist twintig vör twölf.",
+            "Dat is glieks twintig vör twölf.",
+            "Dat is ni ganz twintig vör twölf."
+        ],
+        "23:39": [
+            "Dat is all meist twintig vör twölf.",
+            "Dat is glieks twintig vör twölf.",
+            "Dat is ni ganz twintig vör twölf."
+        ],
+        "23:40": ["Dat is twintig vör twölf."],
+        "23:41": ["Dat is kört na twintig vör twölf."],
+        "23:42": ["Dat is kört na twintig vör twölf."],
+        "23:43": [
+            "Dat is all meist viertel vör twölf.",
+            "Dat is glieks viertel vör twölf.",
+            "Dat is ni ganz viertel vör twölf."
+        ],
+        "23:44": [
+            "Dat is all meist viertel vör twölf.",
+            "Dat is glieks viertel vör twölf.",
+            "Dat is ni ganz viertel vör twölf."
+        ],
+        "23:45": ["Dat is viertel vör twölf."],
+        "23:46": ["Dat is kört na viertel vör twölf."],
+        "23:47": ["Dat is kört na viertel vör twölf."],
+        "23:48": [
+            "Dat is all meist teihn vör twölf.",
+            "Dat is glieks teihn vör twölf.",
+            "Dat is ni ganz teihn vör twölf."
+        ],
+        "23:49": [
+            "Dat is all meist teihn vör twölf.",
+            "Dat is glieks teihn vör twölf.",
+            "Dat is ni ganz teihn vör twölf."
+        ],
+        "23:50": ["Dat is teihn vör twölf."],
+        "23:51": ["Dat is kört na teihn vör twölf."],
+        "23:52": ["Dat is kört na teihn vör twölf."],
+        "23:53": [
+            "Dat is all meist fief vör twölf.",
+            "Dat is glieks fief vör twölf.",
+            "Dat is ni ganz fief vör twölf."
+        ],
+        "23:54": [
+            "Dat is all meist fief vör twölf.",
+            "Dat is glieks fief vör twölf.",
+            "Dat is ni ganz fief vör twölf."
+        ],
+        "23:55": ["Dat is fief vör twölf."],
+        "23:56": ["Dat is kört na fief vör twölf."],
+        "23:57": ["Dat is kört na fief vör twölf."],
+        "23:58": ["Dat is vör Mitternacht."],
+        "23:59": ["Dat is vör Mitternacht."]
+    }
+}
