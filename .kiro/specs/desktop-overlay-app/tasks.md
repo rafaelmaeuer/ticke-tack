@@ -144,7 +144,7 @@
     - _Requirements: 6.2, 6.3, 8.1_
 
 - [ ] 5. Integration
-- [ ] 5.1 Build the coordinator with event routing and selection observation
+- [x] 5.1 Build the coordinator with event routing and selection observation
     - Build the coordinator with injected dependencies plus a production factory that is the only place touching system singletons; start and stop all models and the overlay controller
     - Route every system time event to a clock refresh and phrase recompute, resetting the cached system time zone first on time zone changes; reconcile overlays when the monitor selection changes
     - Test first: settings-propagation tests with a coordinator built from isolated defaults, fakes and private notification centers show that changing the monitor selection reconciles the overlays, changing the variant updates the phrase, and a time zone notification triggers a refresh; each test awaits the observation change (a `withObservationTracking`-based helper, or a confirmation or polling with a timeout) instead of asserting synchronously; each test stops the coordinator and closes its windows, and the suite runs serialized
@@ -199,3 +199,4 @@
 - 4.1: catalog strings for 5.3: "Schrift", "Systemschrift", "Schriftgröße", "Textfarbe", "Position", "%lld Punkt", "%lld pt", positions "oben links/oben Mitte/oben rechts/Mitte links/Mitte/Mitte rechts/unten links/unten Mitte/unten rechts". DesignSettingsView reads font families in init — 4.4 container may cache. Bindings exposed as internal computed props for tests.
 - 4.3: catalog strings for 5.3: "Monitorauswahl", "Alle Monitore", "%@ (nicht verbunden)", "TickeTack beim Anmelden öffnen", "Das Öffnen beim Anmelden muss in den Systemeinstellungen erlaubt werden.", "Systemeinstellungen öffnen", "Fehler: %@". Construct as `GeneralSettingsView(settings:loginItem:screenProvider:)`.
 - 4.4: catalog strings for 5.3: "TickeTack Einstellungen", "Design", "Sprache", "Allgemein", "Einstellungen…", "TickeTack beenden". `Settings` scene not added yet (5.2) — `openSettings()` no-ops until then. Window title via .navigationTitle may be overridden by tab name in a Settings scene: verify in the launched app (5.2/6.2).
+- 5.1: AppDelegate must hold the coordinator STRONGLY (closures are weak) and call `stop()` in applicationWillTerminate. Never call `AppCoordinator.production()` in the test host (reads .standard defaults + SMAppService status). Scenes use `coordinator.settings/.loginItem/.screens`.
