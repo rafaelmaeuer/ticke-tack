@@ -91,7 +91,7 @@
     - _Depends: 3.3_
     - _Requirements: 1.6, 3.4, 4.3, 5.1, 6.3_
 
-- [ ] 4.3 (P) Author the Schwizzerdüütsch and Berner Schwizzerdüütsch variants
+- [x] 4.3 (P) Author the Schwizzerdüütsch and Berner Schwizzerdüütsch variants
     - Re-type `de4` verbatim with its special cases: midnight, "Z'Nüünizyt." 08:58 to 09:02, "Viertel ab chueche." 09:13 to 09:17 and "Z'Vierizyt" 15:58 to 16:02 without final period; no noon or one-o'clock cases
     - Re-type `de6` verbatim with its special cases: midnight, Znüni 08:58 to 09:02, "Viertu ab Nüüni." 09:13 to 09:17, Zmittag 11:58 to 12:02 and Zvieri 15:58 to 16:02 without final period; the commented-out Znacht entries stay inactive
     - Test first: spot checks for 09:15 and 16:00 in both variants and 12:00 in `de6`; fidelity of each definition against its fixture
