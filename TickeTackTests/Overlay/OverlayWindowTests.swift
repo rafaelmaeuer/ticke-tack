@@ -1,0 +1,149 @@
+import AppKit
+import SwiftUI
+import Testing
+
+@testable import TickeTack
+
+/// Verifies the desktop-level, click-through overlay window and the phrase layout inside it
+/// (requirements 1.2, 1.3, 1.5–1.7, 1.9, 4.4–4.7).
+///
+/// Every test closes each window it creates before returning and checks that no overlay window stays visible.
+@MainActor @Suite(.serialized, .enabled(if: !NSScreen.screens.isEmpty, "Needs a connected display"))
+struct OverlayWindowTests {
+    /// A 640 × 480 screen with a 24 pt menu bar and a 70 pt bottom Dock.
+    private static let sampleScreen = ScreenDescriptor(
+        displayID: 9_001,
+        name: "Sample",
+        frame: CGRect(x: 0, y: 0, width: 640, height: 480),
+        visibleFrame: CGRect(x: 0, y: 70, width: 640, height: 386),
+        isMain: false
+    )
+
+    private let testDefaults: TestDefaults
+    private let scheduler = FakeMinuteScheduler()
+
+    init() throws {
+        testDefaults = try TestDefaults(suiteName: "TickeTackTests.OverlayWindow")
+    }
+
+    private func makeModels() -> (settings: SettingsStore, phrase: PhraseProvider) {
+        let settings = SettingsStore(defaults: testDefaults.defaults)
+        let minute = Date(timeIntervalSince1970: 1_795_696_440)
+        let clock = MinuteClock(now: { minute }, scheduler: scheduler)
+        clock.start()
+        var calendar = Calendar(identifier: .gregorian)
+        calendar.timeZone = TimeZone(identifier: "Europe/Berlin") ?? .gmt
+        let phrase = PhraseProvider(clock: clock, settings: settings, calendar: { calendar })
+        return (settings, phrase)
+    }
+
+    private func mainScreen() throws -> ScreenDescriptor {
+        try #require(SystemScreenProvider().screens().first { $0.isMain } ?? SystemScreenProvider().screens().first)
+    }
+
+    private func close(_ window: OverlayWindow) {
+        window.close()
+        #expect(!window.isVisible)
+        #expect(!NSApp.windows.contains { $0 is OverlayWindow && $0.isVisible })
+    }
+
+    // MARK: Window configuration
+
+    @Test func aCreatedWindowSitsOneLevelAboveTheDesktopAndPassesClicksThrough() throws {
+        let screen = try mainScreen()
+        let window = OverlayWindow(screen: screen, content: Color.clear)
+        defer { close(window) }
+
+        #expect(window.level.rawValue == Int(CGWindowLevelForKey(.desktopWindow)) + 1)
+        #expect(window.level == OverlayWindow.desktopLevel)
+        #expect(window.collectionBehavior.contains(.canJoinAllSpaces))
+        #expect(window.collectionBehavior.contains(.stationary))
+        #expect(window.collectionBehavior.contains(.ignoresCycle))
+        #expect(window.ignoresMouseEvents)
+    }
+
+    @Test func aCreatedWindowIsTransparentQuietAndHiddenFromWindowLists() throws {
+        let screen = try mainScreen()
+        let window = OverlayWindow(screen: screen, content: Color.clear)
+        defer { close(window) }
+
+        #expect(window.styleMask == .borderless)
+        #expect(!window.isOpaque)
+        #expect(window.backgroundColor == .clear)
+        #expect(!window.hasShadow)
+        #expect(!window.isReleasedWhenClosed)
+        #expect(window.animationBehavior == .none)
+        #expect(window.isExcludedFromWindowsMenu)
+        #expect(!window.canBecomeKey)
+        #expect(!window.canBecomeMain)
+    }
+
+    @Test func aCreatedWindowCoversTheScreenFrameAndItsHostingViewDoesNotSizeIt() throws {
+        let screen = try mainScreen()
+        let window = OverlayWindow(screen: screen, content: Color.clear)
+        defer { close(window) }
+
+        #expect(window.frame == screen.frame)
+        let hostingView = try #require(window.contentView as? NSHostingView<AnyView>)
+        #expect(hostingView.sizingOptions.isEmpty)
+    }
+
+    @Test func updatingMovesTheWindowToTheNewScreenFrame() throws {
+        let window = OverlayWindow(screen: try mainScreen(), content: Color.clear)
+        defer { close(window) }
+
+        window.update(screen: Self.sampleScreen, content: Color.clear)
+        #expect(window.frame == Self.sampleScreen.frame)
+    }
+
+    @Test func aClosedWindowIsReleasedOnceTheOwnerDropsIt() async {
+        weak var releasedWindow: OverlayWindow?
+        autoreleasepool {
+            let window = OverlayWindow(screen: Self.sampleScreen, content: Color.clear)
+            releasedWindow = window
+            close(window)
+        }
+        #expect(await waitUntil { releasedWindow == nil })
+    }
+
+    // MARK: Phrase layout
+
+    @Test(arguments: [TextPosition.topLeading, .center, .bottomTrailing])
+    func thePhraseStaysInsideTheInsetsAndWrapsAtTheMaximumTextWidth(position: TextPosition) async throws {
+        let models = makeModels()
+        models.settings.textStyle.fontSize = 120
+        models.settings.textStyle.position = position
+        let layout = OverlayLayout(screen: Self.sampleScreen)
+        let frameBox = FrameBox()
+        let view = PhraseOverlayView(
+            phrase: models.phrase,
+            settings: models.settings,
+            layout: layout,
+            fontResolver: FontResolver(),
+            onTextFrameChange: { frameBox.frame = $0 }
+        )
+        let window = OverlayWindow(screen: Self.sampleScreen, content: view)
+        defer { close(window) }
+
+        window.contentView?.layoutSubtreeIfNeeded()
+        #expect(await waitUntil { frameBox.frame != nil })
+        let textFrame = try #require(frameBox.frame)
+        let size = Self.sampleScreen.frame.size
+
+        #expect(!models.phrase.phrase.isEmpty)
+        #expect(textFrame.width > 0)
+        #expect(textFrame.width <= layout.maxTextWidth)
+        // The phrase at 120 pt is wider than the 544 pt maximum, so it must wrap onto further lines.
+        #expect(textFrame.height > 1.5 * models.settings.textStyle.fontSize)
+        #expect(textFrame.minX >= layout.insets.leading)
+        #expect(textFrame.minY >= layout.insets.top)
+        #expect(textFrame.maxX <= size.width - layout.insets.trailing)
+        #expect(textFrame.maxY <= size.height - layout.insets.bottom)
+    }
+}
+
+/// Holds the latest text frame reported by the phrase view.
+@MainActor
+private final class FrameBox {
+    var frame: CGRect?
+}

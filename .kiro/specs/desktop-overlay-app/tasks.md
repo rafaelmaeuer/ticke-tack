@@ -88,7 +88,7 @@
     - _Requirements: 1.4, 1.10, 2.2, 2.5, 2.7_
 
 - [ ] 3. Overlay windows
-- [ ] 3.1 Build the overlay window and the phrase view
+- [x] 3.1 Build the overlay window and the phrase view
     - Test first: a created overlay window has the level one above the desktop window level, joins all Spaces, is stationary and ignored by window cycling, ignores mouse events, is transparent without shadow, is excluded from the Window menu, cannot become key or main, has no open/close animation, covers the screen frame, and its hosting view has empty sizing options
     - Build the phrase view: styled text in the resolved font, color and position inside the layout insets, wrapping at the maximum width, subtle dark shadow, hidden from accessibility
     - Test first: the phrase view hosted for a sample screen lays out with the text inside the insets and its width not above the maximum text width
@@ -194,3 +194,4 @@
 - 2.5: Debouncer has optional `sleep:` init param (tests use ManualSleeper in DebouncerTests.swift — move to Support/ if reused); no deinit cancel, a pending action still runs after release (owner is long-lived). FontResolver hides "."-prefixed system families; installed family uses weight 5 (regular).
 - 2.6: German string "Anmeldeobjekt konnte nicht geändert werden." must be added to Localizable.xcstrings in 5.3. Tests never touch real SMAppService (pure static status mapper only).
 - 2.7: PhraseProvider auto-recompute is async (one MainActor hop after change) — tests use `waitUntil` (Support/WaitUntil.swift). Calendar injected as closure: production passes `{ .autoupdatingCurrent }`; coordinator calls clock.refresh() then provider.recompute() on time-zone/locale events. TimeBox/ChangeCounter now in Support/.
+- 3.1: OverlayWindow is created hidden — the controller (3.2) must `orderFrontRegardless()`; `update(screen:content:)` swaps root view + frame. View is `PhraseOverlayView(provider:settings:layout:fontResolver:onTextFrameChange:)` (hook nil in prod). Window tests: `.serialized`, `defer close`, skip without screens.
