@@ -134,7 +134,7 @@
     - _Requirements: 2.1, 2.2, 2.3, 2.4, 2.5, 5.5, 6.5_
 
 - [ ] 6. Validation: fidelity and quality gates
-- [ ] 6.1 Run the full fidelity suite through the public API
+- [x] 6.1 Run the full fidelity suite through the public API
     - In the fidelity test file, for every catalog variant and all 1440 minutes, assert the possible phrases equal the fixture set
     - For every minute, assert phrases from a fixed range of seeds through the public facade are always in the fixture set and together cover every fixture phrase
     - Done when the complete engine test suite passes twice in a row with identical results and without the original app folder or network access
@@ -157,3 +157,4 @@
 - 4.1: variant files are `extension VariantDefinition { static let <name> }` in Sources/…/Variants/, tests in Tests/…/Variants/<Name>Tests.swift; data duplicated per file on purpose (independent variants).
 - 5.1: `VariantCatalog.definition(for:)` (internal) is the facade lookup; `all` derives from the same definitions array.
 - 5.2: placeholder EnginePackage + smoke test removed; PhraseEngineTests is the public-API smoke test. `minuteSeed` returns 0 for NaN/out-of-range dates (no trap).
+- 6.1: ReferenceFidelityTests (seeds 0..<256 × 1440 × 7) takes ~17–19 s in debug; full suite ~20 s (design target 30 s).
