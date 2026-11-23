@@ -187,7 +187,7 @@
 
 > Replaces the nine fixed positions with drag placement on a display preview and makes the default centered. New German strings go straight into the String Catalog in the task that adds them.
 
-- [ ] 7.1 (P) Add the placement value and the shared placement layout
+- [x] 7.1 (P) Add the placement value and the shared placement layout
     - Add the placement value type from the design: unit point clamped to 0…1 on init and decode, centered constant, legacy mapping for the nine old raw values, point-to-placement mapping for a rectangle, arrow-key steps of 0.05 that stop at the edges, wrapped-line alignment by thirds, and the German spoken description of the nearest of nine regions
     - Add the single-subview layout that places its subview at the placement inside its bounds and pins an oversized subview to the origin
     - Purely additive: existing types and views stay untouched
@@ -249,3 +249,4 @@
 - 6.1: built app arm64 only; no entitlements; no CODE_SIGN_ENTITLEMENTS; no .entitlements file.
 - 6.1: no files from original/ (no filename/shasum matches); only non-Swift files are two Contents.json + Localizable.xcstrings; AppIcon has no images.
 - 6.2: docs/manual-test-checklist.md — 6 automated items PASS on macOS 27.2.1; 46 pending (manual / second display / macOS 26). Before release a human must run the pending items; req 9.6 (macOS 26) unproven until section 13 runs.
+- 7.1: TextPlacement x/y are settable vars (clamp only in init/decode/moved/placement(at:in:)) — build new values through those, never assign x/y directly.
