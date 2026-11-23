@@ -83,7 +83,7 @@ struct SettingsView: View {
     private func content(for tab: SettingsTab) -> some View {
         switch tab {
         case .design:
-            DesignSettingsView(settings: settings, fontResolver: fontResolver)
+            DesignSettingsView(settings: settings, screenProvider: screenProvider, fontResolver: fontResolver)
         case .language:
             LanguageSettingsView(settings: settings)
         case .general:

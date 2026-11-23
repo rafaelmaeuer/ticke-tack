@@ -25,50 +25,22 @@ struct PhraseOverlayView: View {
     var body: some View {
         let style = settings.textStyle
         PlacementLayout(placement: style.placement) {
-            Text(phrase.phrase)
-                .font(fontResolver.font(family: style.fontFamily, size: style.fontSize))
-                .foregroundStyle(style.color.color)
-                .multilineTextAlignment(style.placement.textAlignment)
-                .onGeometryChange(for: CGRect.self) { proxy in
-                    proxy.frame(in: .named(Self.coordinateSpaceName))
-                } action: { frame in
-                    onTextFrameChange?(frame)
-                }
-                .modifier(MaxWidth(maxWidth: layout.maxTextWidth))
-                .shadow(color: .black.opacity(0.35), radius: 3, x: 0, y: 1)
+            MaxWidthLayout(maxWidth: layout.maxTextWidth) {
+                Text(phrase.phrase)
+                    .font(fontResolver.font(family: style.fontFamily, size: style.fontSize))
+                    .foregroundStyle(style.color.color)
+                    .multilineTextAlignment(style.placement.textAlignment)
+                    .onGeometryChange(for: CGRect.self) { proxy in
+                        proxy.frame(in: .named(Self.coordinateSpaceName))
+                    } action: { frame in
+                        onTextFrameChange?(frame)
+                    }
+            }
+            .shadow(color: .black.opacity(0.35), radius: 3, x: 0, y: 1)
         }
         .padding(layout.insets)
         .frame(maxWidth: .infinity, maxHeight: .infinity)
         .coordinateSpace(.named(Self.coordinateSpaceName))
         .accessibilityHidden(true)
-    }
-}
-
-/// Limits the width proposed to the text to `maxWidth` while keeping the text's own size.
-///
-/// `frame(maxWidth:)` would grow to the full maximum width whenever more space is offered, so a short phrase would
-/// sit centered in a wide box and the placement's x would have no visible effect.
-private struct MaxWidth: ViewModifier {
-    let maxWidth: CGFloat
-
-    func body(content: Content) -> some View {
-        MaxWidthLayout(maxWidth: maxWidth) { content }
-    }
-}
-
-private struct MaxWidthLayout: Layout {
-    let maxWidth: CGFloat
-
-    func sizeThatFits(proposal: ProposedViewSize, subviews: Subviews, cache: inout ()) -> CGSize {
-        guard let subview = subviews.first else { return .zero }
-        return subview.sizeThatFits(limited(proposal))
-    }
-
-    func placeSubviews(in bounds: CGRect, proposal: ProposedViewSize, subviews: Subviews, cache: inout ()) {
-        subviews.first?.place(at: bounds.origin, anchor: .topLeading, proposal: limited(proposal))
-    }
-
-    private func limited(_ proposal: ProposedViewSize) -> ProposedViewSize {
-        ProposedViewSize(width: min(proposal.width ?? maxWidth, maxWidth), height: proposal.height)
     }
 }

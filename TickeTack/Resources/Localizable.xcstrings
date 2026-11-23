@@ -111,6 +111,17 @@
         }
       }
     },
+    "Mit den Pfeiltasten verschieben" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mit den Pfeiltasten verschieben"
+          }
+        }
+      }
+    },
     "Mitte" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -151,6 +162,28 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Monitorauswahl"
+          }
+        }
+      }
+    },
+    "Nach oben" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nach oben"
+          }
+        }
+      }
+    },
+    "Nach unten" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nach unten"
           }
         }
       }

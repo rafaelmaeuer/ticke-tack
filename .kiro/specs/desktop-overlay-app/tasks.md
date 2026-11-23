@@ -206,7 +206,7 @@
     - _Boundary: TextStyle, SettingsStore, PhraseOverlayView, DesignSettingsView_
     - _Requirements: 4.5, 4.6, 4.9, 4.11, 4.13_
 
-- [ ] 7.3 Build the placement preview and put it into the design tab
+- [x] 7.3 Build the placement preview and put it into the design tab
     - Add the preview from the design: display aspect ratio with dimmed menu bar and Dock areas, dashed allowed area, the selected variant's sample phrase as the scaled marker in the chosen font, size and color, placed with the shared layout
     - Dragging moves the marker inside the allowed area and writes the placement once on drop; arrow keys move it with keyboard focus; VoiceOver reads "Position" with the spoken description, a hint, and actions to move it
     - Add the preview as the design tab's "Position" row; the tab gets the screen provider to choose the preview display; add the new German strings to the String Catalog
@@ -251,3 +251,4 @@
 - 6.2: docs/manual-test-checklist.md — 6 automated items PASS on macOS 27.2.1; 46 pending (manual / second display / macOS 26). Before release a human must run the pending items; req 9.6 (macOS 26) unproven until section 13 runs.
 - 7.1: TextPlacement x/y are settable vars (clamp only in init/decode/moved/placement(at:in:)) — build new values through those, never assign x/y directly.
 - 7.2: PhraseOverlayView limits width with a private MaxWidthLayout, not frame(maxWidth:) (that widens short phrases and cancels x). The preview in 7.3 must use the same width limit so it matches the wallpaper.
+- 7.3: Drag uses minimumDistance 0 (a click places the marker) and may not give keyboard focus; check focus and arrow keys in the live app (7.4 checklist).

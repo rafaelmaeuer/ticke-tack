@@ -39,6 +39,9 @@ struct LocalizationCatalogTests {
         "unten links",
         "unten Mitte",
         "unten rechts",
+        "Mit den Pfeiltasten verschieben",
+        "Nach oben",
+        "Nach unten",
         // General tab
         "Monitorauswahl",
         "Alle Monitore",
