@@ -666,7 +666,7 @@ final class Debouncer {
 
 #### PhraseOverlayView
 
-Summary-only: `Text(phraseProvider.phrase)` with `FontResolver.font`, `foregroundStyle(style.color.color)`, `multilineTextAlignment(placement.textAlignment)`, `frame(maxWidth: layout.maxTextWidth)`, placed by `PlacementLayout(placement:)` that fills the window inside `.padding(layout.insets)`; `.shadow(color: .black.opacity(0.35), radius: 3, x: 0, y: 1)` (1.9); no background; `accessibilityHidden(true)` because the window is not interactive. Re-renders automatically when the phrase or style changes (4.7, 2.7).
+Summary-only: `Text(phraseProvider.phrase)` with `FontResolver.font`, `foregroundStyle(style.color.color)`, `multilineTextAlignment(placement.textAlignment)`, a private max-width layout that offers the text at most `layout.maxTextWidth` but keeps the text's own size (a plain `frame(maxWidth:)` would widen a short phrase to the full width and cancel the x placement), placed by `PlacementLayout(placement:)` that fills the window inside `.padding(layout.insets)`; `.shadow(color: .black.opacity(0.35), radius: 3, x: 0, y: 1)` (1.9); no background; `accessibilityHidden(true)` because the window is not interactive. Re-renders automatically when the phrase or style changes (4.7, 2.7).
 
 #### OverlayWindow
 

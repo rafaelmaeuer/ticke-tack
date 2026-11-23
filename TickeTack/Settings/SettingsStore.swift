@@ -4,12 +4,13 @@ import TimePhraseEngine
 import os
 
 /// The persisted user preferences: variant, text style and monitor selection
-/// (requirements 1.10, 3.4, 4.2, 4.7, 4.9, 5.3, 5.4, 8.4–8.6).
+/// (requirements 1.10, 3.4, 4.2, 4.7, 4.9, 4.13, 5.3, 5.4, 8.4–8.6).
 ///
 /// Every key is loaded and validated on its own when the store is created; an invalid value is replaced by its
 /// default and rewritten while the other keys keep their values. Setters write through to the injected defaults
 /// immediately. The variant setter accepts any identifier; a variant that becomes unknown while the app runs is
-/// reset by the phrase provider through ``resetVariant()``.
+/// reset by the phrase provider through ``resetVariant()``. A position stored by an earlier version is migrated
+/// once to its placement.
 @MainActor @Observable
 final class SettingsStore {
     /// Standard German, used when no valid variant is stored (requirement 5.4).
@@ -20,7 +21,7 @@ final class SettingsStore {
         didSet { writeVariant() }
     }
 
-    /// The phrase's font family, size, color and position; each field is stored under its own key.
+    /// The phrase's font family, size, color and placement; each field is stored under its own key.
     var textStyle: TextStyle {
         didSet { writeTextStyle() }
     }
@@ -35,7 +36,9 @@ final class SettingsStore {
         static let fontFamily = "fontFamily"
         static let fontSize = "fontSize"
         static let textColor = "textColor"
-        static let textPosition = "textPosition"
+        static let textPlacement = "textPlacement"
+        /// The nine-position key of earlier versions, read once for migration and then removed.
+        static let legacyPosition = "textPosition"
         static let monitorSelection = "monitorSelection"
     }
 
@@ -70,7 +73,7 @@ final class SettingsStore {
         Self.writeFontFamily(textStyle.fontFamily, to: defaults)
         defaults.set(textStyle.fontSize, forKey: Key.fontSize)
         writeJSON(textStyle.color, forKey: Key.textColor)
-        defaults.set(textStyle.position.rawValue, forKey: Key.textPosition)
+        writeJSON(textStyle.placement, forKey: Key.textPlacement)
     }
 
     private func writeMonitorSelection() {
@@ -112,7 +115,7 @@ final class SettingsStore {
             fontFamily: loadFontFamily(from: defaults),
             fontSize: loadFontSize(from: defaults, fallback: fallback.fontSize),
             color: loadJSON(forKey: Key.textColor, from: defaults, fallback: fallback.color),
-            position: loadPosition(from: defaults, fallback: fallback.position)
+            placement: loadPlacement(from: defaults, fallback: fallback.placement)
         )
     }
 
@@ -142,15 +145,21 @@ final class SettingsStore {
         return size
     }
 
-    private static func loadPosition(from defaults: UserDefaults, fallback: TextPosition) -> TextPosition {
-        guard let stored = defaults.object(forKey: Key.textPosition) else {
-            return fallback
+    /// Loads the placement; without one, migrates a known old position. The old key is always removed
+    /// (requirement 4.13).
+    private static func loadPlacement(from defaults: UserDefaults, fallback: TextPlacement) -> TextPlacement {
+        let legacyValue = defaults.object(forKey: Key.legacyPosition)
+        defaults.removeObject(forKey: Key.legacyPosition)
+        if defaults.object(forKey: Key.textPlacement) == nil,
+            let rawValue = legacyValue as? String,
+            let migrated = TextPlacement(legacyPosition: rawValue)
+        {
+            if let data = try? JSONEncoder().encode(migrated) {
+                defaults.set(data, forKey: Key.textPlacement)
+            }
+            return migrated
         }
-        if let rawValue = stored as? String, let position = TextPosition(rawValue: rawValue) {
-            return position
-        }
-        defaults.set(fallback.rawValue, forKey: Key.textPosition)
-        return fallback
+        return loadJSON(forKey: Key.textPlacement, from: defaults, fallback: fallback)
     }
 
     private static func loadMonitorSelection(from defaults: UserDefaults) -> MonitorSelection {

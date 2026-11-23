@@ -6,13 +6,13 @@ import Testing
 /// Verifies the default text style and the font size range (requirements 4.2, 4.9), and that every shared value
 /// type is concurrency-safe.
 @Suite struct TextStyleTests {
-    @Test func defaultStyleIsSystemFont64PointOpaqueWhiteTopLeading() {
+    @Test func defaultStyleIsSystemFont64PointOpaqueWhiteCentered() {
         let style = TextStyle.default
         #expect(style.fontFamily == nil)
         #expect(style.fontSize == 64)
         #expect(style.color == .white)
         #expect(style.color.opacity == 1)
-        #expect(style.position == .topLeading)
+        #expect(style.placement == .center)
     }
 
     @Test func sizeRangeIsTwelveToTwoHundredPoints() {
@@ -21,10 +21,11 @@ import Testing
 
     @Test(arguments: [(3.0, 12.0), (12.0, 12.0), (64.0, 64.0), (200.0, 200.0), (500.0, 200.0)])
     func clampsTheFontSizeOnInit(requested: Double, expected: Double) {
-        let style = TextStyle(fontFamily: "Avenir", fontSize: requested, color: .white, position: .center)
+        let topTrailing = TextPlacement(x: 1, y: 0)
+        let style = TextStyle(fontFamily: "Avenir", fontSize: requested, color: .white, placement: topTrailing)
         #expect(style.fontSize == expected)
         #expect(style.fontFamily == "Avenir")
-        #expect(style.position == .center)
+        #expect(style.placement == topTrailing)
     }
 
     @Test func clampsTheFontSizeOnMutation() {
@@ -36,7 +37,7 @@ import Testing
     }
 
     @Test func allSharedValueTypesAreSendableValues() {
-        requireSendableValue(TextPosition.self)
+        requireSendableValue(TextPlacement.self)
         requireSendableValue(RGBAColor.self)
         requireSendableValue(MonitorSelection.self)
         requireSendableValue(TextStyle.self)

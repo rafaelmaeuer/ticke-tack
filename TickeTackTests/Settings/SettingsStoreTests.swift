@@ -5,7 +5,7 @@ import TimePhraseEngine
 @testable import TickeTack
 
 /// Verifies defaults, persistence, per-key validation and observation of `SettingsStore`
-/// (requirements 1.10, 3.4, 4.2, 4.7, 4.9, 5.3, 5.4, 8.4–8.6).
+/// (requirements 1.10, 3.4, 4.2, 4.7, 4.9, 4.13, 5.3, 5.4, 8.4–8.6).
 @MainActor @Suite(.serialized) struct SettingsStoreTests {
     private let testDefaults: TestDefaults
     private var defaults: UserDefaults { testDefaults.defaults }
@@ -14,7 +14,7 @@ import TimePhraseEngine
         fontFamily: "Helvetica Neue",
         fontSize: 120,
         color: RGBAColor(red: 0.2, green: 0.4, blue: 0.6, opacity: 0.8),
-        position: .bottomTrailing
+        placement: TextPlacement(x: 0.8, y: 0.25)
     )
     private static let customSelection = MonitorSelection.display(id: 4_280_324, name: "LG UltraFine")
 
@@ -43,7 +43,7 @@ import TimePhraseEngine
         #expect(store.textStyle.fontFamily == nil)
         #expect(store.textStyle.fontSize == 64)
         #expect(store.textStyle.color == .white)
-        #expect(store.textStyle.position == .topLeading)
+        #expect(store.textStyle.placement == .center)
         #expect(store.monitorSelection == .allDisplays)
     }
 
@@ -66,7 +66,9 @@ import TimePhraseEngine
         store.textStyle = Self.customStyle
         #expect(defaults.string(forKey: "fontFamily") == "Helvetica Neue")
         #expect(defaults.double(forKey: "fontSize") == 120)
-        #expect(defaults.string(forKey: "textPosition") == "bottomTrailing")
+        let placementData = try #require(defaults.data(forKey: "textPlacement"))
+        #expect(try JSONDecoder().decode(TextPlacement.self, from: placementData) == Self.customStyle.placement)
+        #expect(defaults.object(forKey: "textPosition") == nil)
         let colorData = try #require(defaults.data(forKey: "textColor"))
         #expect(try JSONDecoder().decode(RGBAColor.self, from: colorData) == Self.customStyle.color)
 
@@ -115,7 +117,7 @@ import TimePhraseEngine
         #expect(store.textStyle.color == .white)
         #expect(store.textStyle.fontFamily == Self.customStyle.fontFamily)
         #expect(store.textStyle.fontSize == Self.customStyle.fontSize)
-        #expect(store.textStyle.position == Self.customStyle.position)
+        #expect(store.textStyle.placement == Self.customStyle.placement)
         #expect(store.variant == .de3)
         #expect(store.monitorSelection == Self.customSelection)
         #expect(makeStore().textStyle.color == .white)
@@ -131,14 +133,59 @@ import TimePhraseEngine
         #expect(makeStore().monitorSelection == .allDisplays)
     }
 
-    @Test func anUnknownPositionFallsBackToTopLeadingWhileOtherSettingsKeepTheirValues() {
+    @Test func anUndecodablePlacementFallsBackToCenterWhileOtherSettingsKeepTheirValues() throws {
         storeCustomSettings()
-        defaults.set("middle", forKey: "textPosition")
+        defaults.set(Data(#"{"x":"left"}"#.utf8), forKey: "textPlacement")
         let store = makeStore()
-        #expect(store.textStyle.position == .topLeading)
+        #expect(store.textStyle.placement == .center)
         #expect(store.textStyle.fontSize == Self.customStyle.fontSize)
         #expect(store.variant == .de3)
-        #expect(defaults.string(forKey: "textPosition") == "topLeading")
+        let rewritten = try #require(defaults.data(forKey: "textPlacement"))
+        #expect(try JSONDecoder().decode(TextPlacement.self, from: rewritten) == .center)
+    }
+
+    @Test func anOutOfRangeStoredPlacementIsClampedIntoTheArea() {
+        defaults.set(Data(#"{"x":-2,"y":7.5}"#.utf8), forKey: "textPlacement")
+        #expect(makeStore().textStyle.placement == TextPlacement(x: 0, y: 1))
+    }
+
+    // MARK: Migration of the nine old positions
+
+    @Test(arguments: [
+        ("topLeading", 0.0, 0.0), ("top", 0.5, 0.0), ("topTrailing", 1.0, 0.0),
+        ("leading", 0.0, 0.5), ("center", 0.5, 0.5), ("trailing", 1.0, 0.5),
+        ("bottomLeading", 0.0, 1.0), ("bottom", 0.5, 1.0), ("bottomTrailing", 1.0, 1.0),
+    ])
+    func anOldPositionLoadsAsItsPointAndIsRewrittenUnderTheNewKey(rawValue: String, x: Double, y: Double) throws {
+        let expected = TextPlacement(x: x, y: y)
+        defaults.set(rawValue, forKey: "textPosition")
+
+        let store = makeStore()
+        #expect(store.textStyle.placement == expected)
+        #expect(defaults.object(forKey: "textPosition") == nil)
+        let migrated = try #require(defaults.data(forKey: "textPlacement"))
+        #expect(try JSONDecoder().decode(TextPlacement.self, from: migrated) == expected)
+        #expect(makeStore().textStyle.placement == expected)
+    }
+
+    @Test func anUnknownOldPositionIsRemovedAndTheCenterIsUsed() {
+        storeCustomSettings()
+        defaults.removeObject(forKey: "textPlacement")
+        defaults.set("middle", forKey: "textPosition")
+
+        let store = makeStore()
+        #expect(store.textStyle.placement == .center)
+        #expect(defaults.object(forKey: "textPosition") == nil)
+        #expect(store.textStyle.fontSize == Self.customStyle.fontSize)
+        #expect(store.variant == .de3)
+    }
+
+    @Test func aStoredPlacementWinsOverAStaleOldPositionWhichIsRemoved() {
+        storeCustomSettings()
+        defaults.set("bottomLeading", forKey: "textPosition")
+
+        #expect(makeStore().textStyle.placement == Self.customStyle.placement)
+        #expect(defaults.object(forKey: "textPosition") == nil)
     }
 
     @Test func anEmptyFontFamilyFallsBackToTheSystemFont() {
@@ -158,7 +205,7 @@ import TimePhraseEngine
         #expect(store.textStyle.fontSize == expected)
         #expect(defaults.double(forKey: "fontSize") == expected)
         #expect(store.textStyle.color == Self.customStyle.color)
-        #expect(store.textStyle.position == Self.customStyle.position)
+        #expect(store.textStyle.placement == Self.customStyle.placement)
         #expect(store.variant == .de3)
         #expect(store.monitorSelection == Self.customSelection)
     }
@@ -212,7 +259,7 @@ import TimePhraseEngine
             } onChange: {
                 changed()
             }
-            store.textStyle.position = .center
+            store.textStyle.placement = TextPlacement(x: 0.1, y: 0.9)
         }
     }
 

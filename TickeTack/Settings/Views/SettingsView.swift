@@ -2,7 +2,7 @@ import SwiftUI
 
 /// One tab of the settings window.
 enum SettingsTab: CaseIterable, Hashable, Sendable {
-    /// Font family, size, color and position of the phrase.
+    /// Font family, size, color and placement of the phrase.
     case design
     /// The language variant of the phrase.
     case language

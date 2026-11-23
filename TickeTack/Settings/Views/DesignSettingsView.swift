@@ -1,6 +1,6 @@
 import SwiftUI
 
-/// The design tab: font family, size, color and position of the phrase (requirements 4.1–4.4, 4.7, 8.4, 8.7).
+/// The design tab: font family, size and color of the phrase (requirements 4.1–4.3, 4.7, 8.4, 8.7).
 ///
 /// Every control writes straight to ``SettingsStore/textStyle``; there is no save step. The store clamps the size.
 struct DesignSettingsView: View {
@@ -51,14 +51,6 @@ struct DesignSettingsView: View {
         )
     }
 
-    /// The stored text position.
-    var positionBinding: Binding<TextPosition> {
-        Binding(
-            get: { settings.textStyle.position },
-            set: { settings.textStyle.position = $0 }
-        )
-    }
-
     /// The design form.
     var body: some View {
         Form {
@@ -73,7 +65,6 @@ struct DesignSettingsView: View {
             }
             sizeRow
             ColorPicker("Textfarbe", selection: colorBinding, supportsOpacity: true)
-            PositionPicker("Position", selection: positionBinding)
         }
         .formStyle(.grouped)
     }

@@ -196,7 +196,7 @@
     - _Boundary: TextPlacement, PlacementLayout_
     - _Requirements: 4.5, 4.10, 4.11, 4.12, 4.13_
 
-- [ ] 7.2 Switch style, store and overlay to the placement and remove the nine positions
+- [x] 7.2 Switch style, store and overlay to the placement and remove the nine positions
     - The text style holds the placement with a centered default; the settings store persists it under its new key, migrates a known old position value once (writes the new key, removes the old one) and drops an unknown old value
     - The overlay phrase view places the phrase with the shared layout inside the existing insets, wrapping at the existing maximum width, lines aligned from the placement
     - Remove the old position type, the 3×3 picker, the design tab's position row and their tests; the nine German region words now come from the placement type
@@ -250,3 +250,4 @@
 - 6.1: no files from original/ (no filename/shasum matches); only non-Swift files are two Contents.json + Localizable.xcstrings; AppIcon has no images.
 - 6.2: docs/manual-test-checklist.md — 6 automated items PASS on macOS 27.2.1; 46 pending (manual / second display / macOS 26). Before release a human must run the pending items; req 9.6 (macOS 26) unproven until section 13 runs.
 - 7.1: TextPlacement x/y are settable vars (clamp only in init/decode/moved/placement(at:in:)) — build new values through those, never assign x/y directly.
+- 7.2: PhraseOverlayView limits width with a private MaxWidthLayout, not frame(maxWidth:) (that widens short phrases and cancels x). The preview in 7.3 must use the same width limit so it matches the wallpaper.

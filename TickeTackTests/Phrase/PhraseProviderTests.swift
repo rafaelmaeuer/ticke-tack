@@ -143,7 +143,7 @@ import TimePhraseEngine
         let readsAfterInit = source.readCount
 
         settings.textStyle.fontSize = 120
-        settings.textStyle.position = .bottomTrailing
+        settings.textStyle.placement = TextPlacement(x: 1, y: 1)
         await settle()
         #expect(source.readCount == readsAfterInit)
 

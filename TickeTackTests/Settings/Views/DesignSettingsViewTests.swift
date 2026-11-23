@@ -5,7 +5,7 @@ import Testing
 @testable import TickeTack
 
 /// Verifies the hosted design tab and that its bindings write to the settings store immediately
-/// (requirements 4.1–4.4, 4.7, 8.4, 8.7).
+/// (requirements 4.1–4.3, 4.7, 8.4, 8.7).
 @MainActor @Suite(.serialized) struct DesignSettingsViewTests {
     private let testDefaults: TestDefaults
     private var defaults: UserDefaults { testDefaults.defaults }
@@ -105,16 +105,5 @@ import Testing
     @Test func theTabOffersTheInstalledFamilies() {
         let view = DesignSettingsView(settings: makeStore())
         #expect(view.fontFamilies == FontResolver().availableFamilies())
-    }
-
-    // MARK: Position
-
-    @Test func choosingAPositionWritesThrough() {
-        let settings = makeStore()
-        let view = DesignSettingsView(settings: settings)
-
-        view.positionBinding.wrappedValue = .bottomTrailing
-        #expect(settings.textStyle.position == .bottomTrailing)
-        #expect(makeStore().textStyle.position == .bottomTrailing)
     }
 }
