@@ -9,6 +9,22 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [0.4.0] - 2026-11-23 (Free phrase placement)
+
+### Added
+
+- Placement preview in the design tab to drag the phrase to any spot
+- Arrow-key and VoiceOver control of the phrase placement
+
+### Changed
+
+- Phrase placed freely and centered by default, replacing the nine positions
+- Stored nine-position choices migrated to the same spot
+
+### Fixed
+
+- Tick marks no longer drawn under the font size slider
+
 ## [0.3.0] - 2026-11-20 (Desktop overlay app)
 
 ### Added

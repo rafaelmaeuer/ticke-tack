@@ -183,7 +183,7 @@
     - Done when the checklist file exists and is linked from the README, every item has a result or "pending", and each failing item is either fixed and re-run to a pass, or recorded in the checklist as a known issue with a follow-up ticket reference
     - _Requirements: 1.2, 1.5, 1.6, 1.7, 1.8, 2.3, 3.5, 6.4, 7.4, 8.7, 9.6_
 
-- [ ] 7. Free phrase placement (change 2026-11-23)
+- [x] 7. Free phrase placement (change 2026-11-23)
 
 > Replaces the nine fixed positions with drag placement on a display preview and makes the default centered. New German strings go straight into the String Catalog in the task that adds them.
 
@@ -216,7 +216,7 @@
     - _Boundary: PlacementPreview, DesignSettingsView, SettingsView, Localizable.xcstrings_
     - _Requirements: 4.4, 4.10, 4.12, 8.7_
 
-- [ ] 7.4 Verify placement end to end and update the checklist
+- [x] 7.4 Verify placement end to end and update the checklist
     - Run the full app test suite and strict lint; launch the built app and confirm the phrase starts centered on a fresh defaults domain
     - Update the manual checklist: replace the nine-position items with drag, drop, keyboard, VoiceOver, multi-display and legacy-migration items, marked pending (manual)
     - Done when all tests and lint pass and the checklist has the new placement items
@@ -252,3 +252,4 @@
 - 7.1: TextPlacement x/y are settable vars (clamp only in init/decode/moved/placement(at:in:)) — build new values through those, never assign x/y directly.
 - 7.2: PhraseOverlayView limits width with a private MaxWidthLayout, not frame(maxWidth:) (that widens short phrases and cancels x). The preview in 7.3 must use the same width limit so it matches the wallpaper.
 - 7.3: Drag uses minimumDistance 0 (a click places the marker) and may not give keyboard focus; check focus and arrow keys in the live app (7.4 checklist).
+- 7.4: 200 app + 180 engine tests pass, lint clean. Live smoke launch skipped on purpose: a second instance would migrate the user's real defaults domain. Checklist items PL-01–PL-07 (placement) added as pending (manual).
