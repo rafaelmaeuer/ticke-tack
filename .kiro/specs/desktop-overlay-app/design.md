@@ -29,8 +29,8 @@ Confirmed by the user after the design draft (recorded here as decisions, not as
 | Topic | Decision |
 | --- | --- |
 | Default variant | `de2` (standard German) |
-| Default text style | System font, light weight, 64 pt, opaque white, top-leading position |
-| Text positions | Nine fixed positions (3×3) inside the visible frame with a 48 pt margin |
+| Default text style | System font, light weight, 64 pt, opaque white, centered (placement 0.5, 0.5) |
+| Text placement | Free placement by dragging a marker in a scaled display preview, applied on drop; unit point inside the visible frame minus a 48 pt margin (changed 2026-11-23, replaces the nine fixed positions) |
 | Font size range | 12–200 pt |
 | Selected monitor missing | Phrase moves to the main display; the stored selection is kept and the phrase returns to that monitor when it reconnects |
 | UI language | German labels as source strings in a String Catalog (development region `de`); English can be added later without code changes |
@@ -111,7 +111,7 @@ graph TB
 - Domain boundaries: `Clock/` (time), `Phrase/` (engine call), `Settings/` (preferences and settings UI), `Overlay/` (screens, windows, phrase view), `LoginItem/` (launch at login), `App/` (lifecycle, menu bar, wiring).
 - Steering compliance: all UI and window types `@MainActor`; time, calendar, screens, defaults and login service injected; views thin; one primary type per file; Apple frameworks only.
 - Dependency direction (enforced; a file may use only types to its left or in its own group):
-  `Value types (ScreenDescriptor, TextPosition, RGBAColor, MonitorSelection, TextStyle, LoginItemStatus)` → `Pure logic (MinuteBoundary, ScreenSelection, OverlayPlan, OverlayLayout, FontResolver)` → `System adapters and protocols (MinuteScheduling/TimerMinuteScheduler, ScreenProviding/SystemScreenProvider, LoginItemService/SystemLoginItemService, Debouncer, SystemTimeEventMonitor)` → `Models (MinuteClock, SettingsStore, PhraseProvider, LoginItemModel)` → `Views (PhraseOverlayView, settings views, MenuBarMenu)` → `Controllers (OverlayWindow, OverlayController)` → `Composition (AppCoordinator, AppDelegate, TickeTackApp)`.
+  `Value types (ScreenDescriptor, TextPlacement, RGBAColor, MonitorSelection, TextStyle, LoginItemStatus)` → `Pure logic (MinuteBoundary, ScreenSelection, OverlayPlan, OverlayLayout, PlacementLayout, FontResolver)` → `System adapters and protocols (MinuteScheduling/TimerMinuteScheduler, ScreenProviding/SystemScreenProvider, LoginItemService/SystemLoginItemService, Debouncer, SystemTimeEventMonitor)` → `Models (MinuteClock, SettingsStore, PhraseProvider, LoginItemModel)` → `Views (PhraseOverlayView, settings views, MenuBarMenu)` → `Controllers (OverlayWindow, OverlayController)` → `Composition (AppCoordinator, AppDelegate, TickeTackApp)`.
 
 ### Technology Stack
 
@@ -153,7 +153,7 @@ TickeTack/
 ├── Phrase/
 │   └── PhraseProvider.swift               # @Observable phrase text from engine; unknown-variant fallback
 ├── Settings/
-│   ├── TextPosition.swift                 # 9 positions, alignment mapping
+│   ├── TextPlacement.swift                # Unit point (x, y) in the allowed area; legacy nine-position mapping; text alignment
 │   ├── RGBAColor.swift                    # Codable sRGB color with opacity, SwiftUI Color bridge
 │   ├── MonitorSelection.swift             # .allDisplays / .display(id, name), Codable
 │   ├── TextStyle.swift                    # fontFamily, fontSize, color, position + defaults and size range
@@ -161,7 +161,7 @@ TickeTack/
 │   └── Views/
 │       ├── SettingsView.swift             # TabView: Design, Sprache, Allgemein
 │       ├── DesignSettingsView.swift       # Font family, size, color, position
-│       ├── PositionPicker.swift           # 3×3 accessible position grid
+│       ├── PlacementPreview.swift         # Scaled display preview with draggable, keyboard-movable phrase marker
 │       ├── LanguageSettingsView.swift     # Variant list with display name + sample phrase
 │       └── GeneralSettingsView.swift      # Monitor picker, launch-at-login toggle, approval hint, error text
 ├── Overlay/
@@ -171,6 +171,7 @@ TickeTack/
 │   ├── ScreenSelection.swift              # Pure: targets(for:in:) incl. main-display fallback
 │   ├── OverlayPlan.swift                  # Pure diff: create / update / remove display IDs
 │   ├── OverlayLayout.swift                # Pure: insets from frame vs visibleFrame + margin, max text width
+│   ├── PlacementLayout.swift              # SwiftUI Layout placing one subview at a TextPlacement inside its bounds
 │   ├── FontResolver.swift                 # Family → Font; system light fallback; installed family list
 │   ├── Debouncer.swift                    # Cancel-and-restart Task.sleep debouncer
 │   ├── PhraseOverlayView.swift            # SwiftUI text with style, shadow, alignment, wrapping
@@ -193,10 +194,10 @@ TickeTackTests/
 │   └── TestDefaults.swift                 # Fresh UserDefaults(suiteName:) per test, removed afterwards
 ├── Clock/  MinuteBoundaryTests, MinuteClockTests, SystemTimeEventMonitorTests
 ├── Phrase/ PhraseProviderTests
-├── Settings/ TextPositionTests, RGBAColorTests, MonitorSelectionTests, SettingsStoreTests
-├── Overlay/ ScreenSelectionTests, OverlayPlanTests, OverlayLayoutTests, FontResolverTests, DebouncerTests, OverlayWindowTests,
+├── Settings/ TextPlacementTests, RGBAColorTests, MonitorSelectionTests, SettingsStoreTests
+├── Overlay/ ScreenSelectionTests, OverlayPlanTests, OverlayLayoutTests, PlacementLayoutTests, FontResolverTests, DebouncerTests, OverlayWindowTests,
 │            OverlayControllerTests
-├── Settings/Views/ DesignSettingsViewTests, LanguageSettingsViewTests, GeneralSettingsViewTests (hosted render + model effects)
+├── Settings/Views/ DesignSettingsViewTests, PlacementPreviewTests, LanguageSettingsViewTests, GeneralSettingsViewTests (hosted render + model effects)
 ├── App/ SettingsPropagationTests (AppCoordinator wiring with injected fakes)
 ├── LoginItem/ LoginItemModelTests
 └── Localization/ LocalizationCatalogTests
@@ -280,12 +281,16 @@ flowchart TD
 | 4.1 | Font family incl. system | FontResolver, DesignSettingsView | `availableFamilies()` | — |
 | 4.2 | Size 12–200 pt | TextStyle, SettingsStore, DesignSettingsView | `TextStyle.sizeRange` | — |
 | 4.3 | Color with opacity | RGBAColor, DesignSettingsView | `ColorPicker(supportsOpacity:)` | — |
-| 4.4 | Nine positions | TextPosition, PositionPicker | `alignment` | — |
-| 4.5 | Inside visible area with margin | OverlayLayout, PhraseOverlayView | `insets(for:)` | — |
+| 4.4 | Drag placement in preview, applied on drop | PlacementPreview, SettingsStore, PlacementLayout | `placement(at:in:)`, `textStyle.placement` | Placement drag |
+| 4.5 | Inside visible area with margin | OverlayLayout, PlacementLayout, PhraseOverlayView | `insets`, `origin(for:in:placement:)` | — |
 | 4.6 | Wrap long phrase | OverlayLayout, PhraseOverlayView | `maxTextWidth` | — |
 | 4.7 | Style change applied immediately | SettingsStore, PhraseOverlayView | observation | — |
 | 4.8 | Missing font → system font | FontResolver | `font(for:)` | — |
-| 4.9 | Default style | TextStyle | `TextStyle.default` | — |
+| 4.9 | Default style (centered) | TextStyle, TextPlacement | `TextStyle.default`, `TextPlacement.center` | — |
+| 4.10 | Marker kept inside preview area | PlacementPreview, TextPlacement | `placement(at:in:)` clamps to 0…1 | Placement drag |
+| 4.11 | Relative placement on every display | TextPlacement, PlacementLayout | unit point in the allowed area | — |
+| 4.12 | Arrow keys and VoiceOver wording | PlacementPreview, TextPlacement | `moved(_:)`, `spokenDescription` | — |
+| 4.13 | Legacy nine positions keep their place | SettingsStore, TextPlacement | `TextPlacement(legacyPosition:)` | — |
 | 5.1 | List all variants in order | LanguageSettingsView | `VariantCatalog.all` | — |
 | 5.2 | Mark selection | LanguageSettingsView | `List(selection:)` | — |
 | 5.3 | Select and store | SettingsStore | `variant` setter | — |
@@ -309,7 +314,7 @@ flowchart TD
 | 8.4 | Immediate apply | SettingsStore | write-through setters | — |
 | 8.5 | Restore at launch | SettingsStore | `init(defaults:)` loads | — |
 | 8.6 | Invalid setting → default per key | SettingsStore | per-key validation | — |
-| 8.7 | Keyboard and VoiceOver | Settings views, PositionPicker | `accessibilityLabel`, standard controls | — |
+| 8.7 | Keyboard and VoiceOver | Settings views, PlacementPreview | `accessibilityLabel`, standard controls | — |
 | 9.1 | arm64, macOS 14 | Project build settings | `ARCHS`, `MACOSX_DEPLOYMENT_TARGET` | — |
 | 9.2 | No entitlements | Project build settings, OverlayWindow | no entitlements file, sandbox off | — |
 | 9.3 | No original assets | All resources | SF Symbol menu icon, system fonts | — |
@@ -326,16 +331,16 @@ flowchart TD
 | MinuteClock | Clock / model | Owns `currentMinute` | 1.4, 2.1–2.6, 2.8 | MinuteScheduling (P0) | Service, State |
 | SystemTimeEventMonitor | Clock / adapter | System time events → handler | 2.3–2.6 | NotificationCenter, NSWorkspace (P0) | Event |
 | PhraseProvider | Phrase / model | Phrase text for current minute | 1.4, 1.10, 2.2, 2.5, 2.7 | MinuteClock, SettingsStore, TimePhraseEngine (P0) | Service, State |
-| Value types (TextPosition, RGBAColor, MonitorSelection, TextStyle) | Settings / values | Typed preferences | 3.7, 4.2–4.4, 4.9 | SwiftUI (P1) | State |
+| Value types (TextPlacement, RGBAColor, MonitorSelection, TextStyle) | Settings / values | Typed preferences | 3.7, 4.2–4.4, 4.9–4.13 | SwiftUI (P1) | State |
 | SettingsStore | Settings / model | Persisted, validated preferences | 1.10, 3.4, 4.7, 5.3, 5.4, 8.4–8.6 | UserDefaults (P0), VariantCatalog (P0) | Service, State |
-| Settings views | Settings / UI | German settings window | 3.1, 4.1–4.4, 5.1, 5.2, 5.5, 7.1, 7.4, 7.5, 8.1, 8.2, 8.7 | SettingsStore, LoginItemModel, FontResolver (P0) | — |
+| Settings views | Settings / UI | German settings window | 3.1, 4.1–4.4, 4.10, 4.12, 5.1, 5.2, 5.5, 7.1, 7.4, 7.5, 8.1, 8.2, 8.7 | SettingsStore, LoginItemModel, FontResolver (P0) | — |
 | ScreenDescriptor, ScreenProviding, SystemScreenProvider | Overlay / adapter | Screen snapshot | 3.1, 3.7 | AppKit `NSScreen` (P0) | Service |
 | ScreenSelection | Overlay / pure | Which screens get overlays | 1.1, 3.2–3.4 | — | Service |
 | OverlayPlan | Overlay / pure | Diff of windows to create/update/remove | 3.5 | — | Service |
 | OverlayLayout | Overlay / pure | Insets and text width | 4.5, 4.6 | — | Service |
 | FontResolver | Overlay / adapter | Family → Font, fallback | 4.1, 4.8, 4.9 | AppKit `NSFontManager` (P0) | Service |
 | Debouncer | Overlay / utility | Collapse bursts | 3.6 | Swift Concurrency (P0) | Service |
-| PhraseOverlayView | Overlay / UI | Styled phrase text | 1.3, 1.9, 4.4–4.7 | PhraseProvider, SettingsStore (P0) | — |
+| PhraseOverlayView | Overlay / UI | Styled phrase text | 1.3, 1.9, 4.4–4.7, 4.11 | PhraseProvider, SettingsStore (P0) | — |
 | OverlayWindow | Overlay / controller | Desktop-level click-through window | 1.2, 1.3, 1.5–1.8 | AppKit (P0) | State |
 | OverlayController | Overlay / controller | Window lifecycle per display | 1.1, 3.5, 3.6, 3.8, 6.4 | ScreenProviding, Debouncer, OverlayPlan (P0) | Service, Event |
 | LoginItemStatus, LoginItemService, SystemLoginItemService | LoginItem / adapter | SMAppService wrapper | 7.2, 7.3, 7.5 | ServiceManagement (P0) | Service |
@@ -463,10 +468,22 @@ final class PhraseProvider {
 #### Value types
 
 ```swift
-enum TextPosition: String, CaseIterable, Codable, Sendable {
-    case topLeading, top, topTrailing, leading, center, trailing, bottomLeading, bottom, bottomTrailing
-    var alignment: Alignment { get }                       // SwiftUI frame alignment
-    var textAlignment: TextAlignment { get }               // leading / center / trailing for wrapped lines
+/// Where the phrase sits inside the allowed area: (0, 0) = top-leading, (1, 1) = bottom-trailing.
+/// The phrase's own point (x, y) is aligned with the area's point (x, y), so every value in 0…1 keeps the
+/// whole phrase inside the area, and the nine old positions map exactly to x, y ∈ {0, 0.5, 1}.
+struct TextPlacement: Codable, Hashable, Sendable {
+    var x: Double                                          // clamped to 0…1 on init and decode
+    var y: Double
+    static let center: TextPlacement                       // (0.5, 0.5)
+    static let keyboardStep: Double = 0.05
+    init(x: Double, y: Double)
+    init?(legacyPosition rawValue: String)                 // "topLeading" … "bottomTrailing" → corner/edge/center point
+    /// Maps a point inside a rectangle of `size` (preview coordinates) to a placement, clamped to 0…1 (4.10).
+    static func placement(at point: CGPoint, in size: CGSize) -> TextPlacement
+    func moved(_ direction: MoveDirection) -> TextPlacement // ± keyboardStep, clamped (4.12)
+    var textAlignment: TextAlignment { get }               // x < 1/3 leading, x > 2/3 trailing, else center
+    var spokenDescription: String { get }                  // nearest of nine German words, e.g. "oben links", "Mitte" (4.12)
+    enum MoveDirection: Sendable { case up, down, left, right }
 }
 
 struct RGBAColor: Codable, Hashable, Sendable {
@@ -486,9 +503,9 @@ struct TextStyle: Hashable, Sendable {
     var fontFamily: String?                                // nil = system font
     var fontSize: Double                                   // clamped to sizeRange
     var color: RGBAColor
-    var position: TextPosition
+    var placement: TextPlacement
     static let sizeRange: ClosedRange<Double> = 12...200
-    static let `default`: TextStyle                        // nil, 64, .white, .topLeading (system font, light weight)
+    static let `default`: TextStyle                        // nil, 64, .white, .center (system font, light weight)
 }
 ```
 
@@ -521,11 +538,13 @@ final class SettingsStore {
 | `fontFamily` | `String`, absent = system | non-empty | absent |
 | `fontSize` | `Double` | within 12…200 (out-of-range values are clamped) | 64 |
 | `textColor` | `Data` (JSON `RGBAColor`) | decodes | white, opacity 1 |
-| `textPosition` | `String` (`TextPosition` rawValue) | known case | `topLeading` |
+| `textPlacement` | `Data` (JSON `TextPlacement`) | decodes; components clamped to 0…1 | center (0.5, 0.5) |
+| `textPosition` (legacy, read once) | `String` | one of the nine old raw values | — |
 | `monitorSelection` | `Data` (JSON `MonitorSelection`) | decodes | `allDisplays` |
 
 - Each key is validated independently when the store loads; an invalid value is replaced by its default and rewritten, other keys keep their values (8.6). The `variant` setter writes through without validation (it accepts any `VariantID`); a variant that becomes unknown while the app runs is handled by `PhraseProvider` (engine throws `unknownVariant` → `resetVariant()`) (1.10).
 - Setters write synchronously to `UserDefaults`; no save step (8.4). The stored single-display selection is never changed by the app when the display is absent (3.4).
+- Migration (4.13): when `textPlacement` is absent and `textPosition` holds a known old value, the store loads `TextPlacement(legacyPosition:)`, writes `textPlacement` and removes `textPosition`. An unknown old value is removed and the default is used.
 - Launch at login is not stored here; `SMAppService` is the source of truth.
 
 #### Settings views
@@ -533,8 +552,28 @@ final class SettingsStore {
 Summary-only UI components (no new boundaries):
 
 - `SettingsView`: `TabView` with tabs "Design" (`textformat`), "Sprache" (`globe`), "Allgemein" (`gearshape`); window title "TickeTack Einstellungen"; fixed width ~480 pt.
-- `DesignSettingsView`: `Form` with `Picker("Schrift")` (entry "Systemschrift" + `FontResolver.availableFamilies()`), `Slider` + `Stepper("Schriftgröße")` bound to `fontSize` 12…200 step 1, `ColorPicker("Textfarbe", supportsOpacity: true)`, `PositionPicker("Position")`.
-- `PositionPicker`: 3×3 grid of toggle-style buttons; each has an accessibility label ("oben links" … "unten rechts") and `.isSelected` trait; arrow keys move the selection; it is one accessibility element group labelled "Position".
+- `DesignSettingsView`: `Form` with `Picker("Schrift")` (entry "Systemschrift" + `FontResolver.availableFamilies()`), `Slider` (no `step`: a stepped macOS slider draws one tick per step; the binding rounds to whole points) + `Stepper("Schriftgröße")` bound to `fontSize` 12…200, `ColorPicker("Textfarbe", supportsOpacity: true)`, `PlacementPreview` in a "Position" row. It receives `screenProvider` to pick the preview display.
+- `PlacementPreview`: see the component block below.
+
+#### PlacementPreview
+
+| Field | Detail |
+| --- | --- |
+| Intent | Let the user place the phrase by dragging a marker on a scaled display preview |
+| Requirements | 4.4, 4.10, 4.12 |
+
+```swift
+struct PlacementPreview: View {
+    init(settings: SettingsStore, screen: ScreenDescriptor?)  // nil → 16:10 fallback preview
+    /// The preview screen: first of ScreenSelection.targets(for: settings.monitorSelection, in: screens), else nil.
+    static func previewScreen(selection: MonitorSelection, screens: [ScreenDescriptor]) -> ScreenDescriptor?
+}
+```
+
+- Draws a rounded rectangle with the display's aspect ratio (width ≈ 260 pt), a dimmed band for the menu bar/Dock areas and a dashed outline of the allowed area (visible frame minus margin), all scaled by `previewWidth / screen.frame.width`.
+- The marker is the selected variant's `samplePhrase` in the chosen font, color and `fontSize × scale` (minimum 6 pt), wrapped at `maxTextWidth × scale`, placed with `PlacementLayout` inside the allowed-area rectangle.
+- `DragGesture(coordinateSpace: allowed area)`: during the drag a local `@State` placement moves the marker (`TextPlacement.placement(at:in:)`, clamped, 4.10); `onEnded` writes `settings.textStyle.placement` once (4.4). The overlay therefore moves on drop, not during the drag.
+- Keyboard: `.focusable()` + `.onKeyPress` for the four arrow keys writes `placement.moved(_:)` (4.12). VoiceOver: one element labelled "Position", value `spokenDescription`, hint "Mit den Pfeiltasten verschieben"; `accessibilityAdjustableAction` moves right/left and named actions "Nach oben" / "Nach unten" move vertically.
 - `LanguageSettingsView`: `List(VariantCatalog.all, selection:)` showing `displayName` (headline) and `samplePhrase` (secondary); accessibility label combines both (5.5).
 - `GeneralSettingsView`: `Picker("Monitorauswahl")` with "Alle Monitore", one entry per current `ScreenDescriptor` by `name`, plus the stored absent display as "\(name) (nicht verbunden)"; `Toggle("TickeTack beim Anmelden öffnen")`; approval hint text with button "Systemeinstellungen öffnen"; error text in red with a warning icon (not color alone). Calls `loginItem.refresh()` and re-reads screens in `.onAppear` (7.4).
 
@@ -586,6 +625,19 @@ struct OverlayLayout: Equatable {
 }
 ```
 
+#### PlacementLayout
+
+```swift
+struct PlacementLayout: Layout {
+    let placement: TextPlacement
+    /// Origin of a subview of `size` inside `bounds`: bounds.origin + (bounds.size - size) × (x, y);
+    /// a subview larger than the bounds is pinned to the bounds' origin on that axis.
+    static func origin(for size: CGSize, in bounds: CGRect, placement: TextPlacement) -> CGPoint
+}
+```
+
+- Proposes the bounds' size to its single subview (so the text wraps at its own `maxTextWidth`), takes all offered space, places the subview at `origin(for:in:placement:)`. Used by both `PhraseOverlayView` and `PlacementPreview`, so the preview matches the wallpaper (4.11).
+
 #### FontResolver
 
 ```swift
@@ -614,7 +666,7 @@ final class Debouncer {
 
 #### PhraseOverlayView
 
-Summary-only: `Text(phraseProvider.phrase)` with `FontResolver.font`, `foregroundStyle(style.color.color)`, `multilineTextAlignment(position.textAlignment)`, `frame(maxWidth: layout.maxTextWidth, alignment:)`, inside `.padding(layout.insets)` and `.frame(maxWidth: .infinity, maxHeight: .infinity, alignment: position.alignment)`; `.shadow(color: .black.opacity(0.35), radius: 3, x: 0, y: 1)` (1.9); no background; `accessibilityHidden(true)` because the window is not interactive. Re-renders automatically when the phrase or style changes (4.7, 2.7).
+Summary-only: `Text(phraseProvider.phrase)` with `FontResolver.font`, `foregroundStyle(style.color.color)`, `multilineTextAlignment(placement.textAlignment)`, `frame(maxWidth: layout.maxTextWidth)`, placed by `PlacementLayout(placement:)` that fills the window inside `.padding(layout.insets)`; `.shadow(color: .black.opacity(0.35), radius: 3, x: 0, y: 1)` (1.9); no background; `accessibilityHidden(true)` because the window is not interactive. Re-renders automatically when the phrase or style changes (4.7, 2.7).
 
 #### OverlayWindow
 
@@ -747,7 +799,7 @@ final class AppCoordinator {
 ### Domain Model
 
 - Aggregate: `SettingsStore` (variant, text style, monitor selection) — the single source of user preferences; views and controllers observe it.
-- Value objects: `TextStyle`, `TextPosition`, `RGBAColor`, `MonitorSelection`, `ScreenDescriptor`, `OverlayPlan`, `OverlayLayout`, `LoginItemStatus`.
+- Value objects: `TextStyle`, `TextPlacement`, `RGBAColor`, `MonitorSelection`, `ScreenDescriptor`, `OverlayPlan`, `OverlayLayout`, `LoginItemStatus`.
 - Derived state (not persisted): `MinuteClock.currentMinute`, `PhraseProvider.phrase`, `LoginItemModel.status`.
 - Invariants: `fontSize ∈ 12…200`; after loading, `variant` is known to `VariantCatalog` (later writes are not validated; the phrase provider resets an unknown variant at runtime); colors are sRGB components in 0…1; one overlay window per target display ID.
 
@@ -788,8 +840,12 @@ All automated tests use Swift Testing in `TickeTackTests`, are `@MainActor` wher
 - `MinuteClockTests` with `FakeMinuteScheduler` and a mutable fake `now`: `start()` schedules the next boundary; firing the tick advances `currentMinute`; `refresh()` after a simulated clock jump (now moved back 2 h) sets the new minute and reschedules; repeated `refresh()` within one minute keeps `currentMinute` unchanged and only one pending schedule exists (2.1, 2.2, 2.4, 2.8).
 - `SystemTimeEventMonitorTests`: posting each of the six notifications on injected private `NotificationCenter`s calls the handler with the matching event; after `stop()` no calls (2.3–2.6).
 - `PhraseProviderTests` (real engine): phrase equals `PhraseEngine.phrase(... seed: minuteSeed)` for a fixed minute; equal across repeated recompute within a minute; changes after variant change to `de3` (awaited through the observation change, not asserted synchronously); uses supplied calendar time zone (Berlin vs. Los Angeles give different hour words); an unknown stored variant id resets settings to `de2` and yields a `de2` phrase (1.4, 1.10, 2.2, 2.5, 2.7).
-- `SettingsStoreTests` with `TestDefaults`: defaults on empty store (`de2`, 64 pt, white, top-leading, all displays, system font) (4.9, 5.4); round-trip of every key through a new store instance (8.5); invalid variant, bad JSON, size 500 and size 3 each fall back/clamp while other keys keep values (8.6); setters write immediately (8.4); absent display selection is preserved (3.4).
-- `TextPositionTests`, `RGBAColorTests`, `MonitorSelectionTests`: 9 positions map to distinct alignments; color clamping and JSON round-trip; selection JSON round-trip (4.3, 4.4, 3.7).
+- `SettingsStoreTests` with `TestDefaults`: defaults on empty store (`de2`, 64 pt, white, centered, all displays, system font) (4.9, 5.4); round-trip of every key through a new store instance (8.5); invalid variant, bad JSON, size 500 and size 3 each fall back/clamp while other keys keep values (8.6); setters write immediately (8.4); absent display selection is preserved (3.4).
+- `SettingsStoreTests` migration: each of the nine old `textPosition` values loads as its point and is rewritten as `textPlacement` with the old key removed; an unknown old value falls back to center (4.13).
+- `TextPlacementTests`: clamping on init and decode; legacy mapping for all nine values; `placement(at:in:)` at corners, center and outside the area (4.10); `moved` steps and stops at the edges; `spokenDescription` for the nine regions; `textAlignment` thirds (4.12).
+- `PlacementLayoutTests`: origin at (0,0), (0.5,0.5), (1,1) and for an oversized subview (4.5, 4.11).
+- `PlacementPreviewTests`: hosted render; `previewScreen` for all displays, a single present display and an absent one (fallback to main).
+- `RGBAColorTests`, `MonitorSelectionTests`: color clamping and JSON round-trip; selection JSON round-trip (4.3, 3.7).
 - `ScreenSelectionTests`: all displays → all; connected single → that one; missing single → main; missing single and no main flag → first; empty screens → empty (1.1, 3.2–3.4).
 - `OverlayPlanTests`: add, remove, keep-and-update, identical sets, empty → empty (3.5).
 - `OverlayLayoutTests`: a 1512×982 screen with 24 pt menu bar and 70 pt bottom Dock yields the expected insets including margin; side Dock yields leading/trailing inset; `maxTextWidth` never negative (4.5, 4.6).

@@ -183,6 +183,46 @@
     - Done when the checklist file exists and is linked from the README, every item has a result or "pending", and each failing item is either fixed and re-run to a pass, or recorded in the checklist as a known issue with a follow-up ticket reference
     - _Requirements: 1.2, 1.5, 1.6, 1.7, 1.8, 2.3, 3.5, 6.4, 7.4, 8.7, 9.6_
 
+- [ ] 7. Free phrase placement (change 2026-11-23)
+
+> Replaces the nine fixed positions with drag placement on a display preview and makes the default centered. New German strings go straight into the String Catalog in the task that adds them.
+
+- [ ] 7.1 (P) Add the placement value and the shared placement layout
+    - Add the placement value type from the design: unit point clamped to 0…1 on init and decode, centered constant, legacy mapping for the nine old raw values, point-to-placement mapping for a rectangle, arrow-key steps of 0.05 that stop at the edges, wrapped-line alignment by thirds, and the German spoken description of the nearest of nine regions
+    - Add the single-subview layout that places its subview at the placement inside its bounds and pins an oversized subview to the origin
+    - Purely additive: existing types and views stay untouched
+    - Test first: clamping, legacy mapping for all nine values, point mapping at corners, center and outside, step and edge behavior, spoken words, alignment thirds; layout origin for (0, 0), (0.5, 0.5), (1, 1) and an oversized subview
+    - Done when the new value and layout tests pass and the full suite stays green
+    - _Boundary: TextPlacement, PlacementLayout_
+    - _Requirements: 4.5, 4.10, 4.11, 4.12, 4.13_
+
+- [ ] 7.2 Switch style, store and overlay to the placement and remove the nine positions
+    - The text style holds the placement with a centered default; the settings store persists it under its new key, migrates a known old position value once (writes the new key, removes the old one) and drops an unknown old value
+    - The overlay phrase view places the phrase with the shared layout inside the existing insets, wrapping at the existing maximum width, lines aligned from the placement
+    - Remove the old position type, the 3×3 picker, the design tab's position row and their tests; the nine German region words now come from the placement type
+    - Test first: store default is centered, round-trip, migration of each old value, unknown old value falls back to center; the overlay window layout test checks the phrase stays inside the insets for corner, center and edge placements
+    - Done when the full suite passes with no reference to the old position type or picker
+    - _Depends: 7.1_
+    - _Boundary: TextStyle, SettingsStore, PhraseOverlayView, DesignSettingsView_
+    - _Requirements: 4.5, 4.6, 4.9, 4.11, 4.13_
+
+- [ ] 7.3 Build the placement preview and put it into the design tab
+    - Add the preview from the design: display aspect ratio with dimmed menu bar and Dock areas, dashed allowed area, the selected variant's sample phrase as the scaled marker in the chosen font, size and color, placed with the shared layout
+    - Dragging moves the marker inside the allowed area and writes the placement once on drop; arrow keys move it with keyboard focus; VoiceOver reads "Position" with the spoken description, a hint, and actions to move it
+    - Add the preview as the design tab's "Position" row; the tab gets the screen provider to choose the preview display; add the new German strings to the String Catalog
+    - Test first: preview display choice for all displays, a present single display and an absent one; the preview hosted with an isolated store lays out; drop and arrow-key handlers write the expected placement; the design tab still lays out with the screen provider
+    - Done when the preview, design tab and localization catalog tests pass
+    - _Depends: 7.1, 7.2_
+    - _Boundary: PlacementPreview, DesignSettingsView, SettingsView, Localizable.xcstrings_
+    - _Requirements: 4.4, 4.10, 4.12, 8.7_
+
+- [ ] 7.4 Verify placement end to end and update the checklist
+    - Run the full app test suite and strict lint; launch the built app and confirm the phrase starts centered on a fresh defaults domain
+    - Update the manual checklist: replace the nine-position items with drag, drop, keyboard, VoiceOver, multi-display and legacy-migration items, marked pending (manual)
+    - Done when all tests and lint pass and the checklist has the new placement items
+    - _Depends: 7.3_
+    - _Requirements: 4.4, 4.9, 4.11, 4.13, 9.6_
+
 ## Implementation Notes
 
 - 1.1: hosted tests load unsigned → CI keeps `CODE_SIGNING_ALLOWED=NO`. Synchronized folders: new files in TickeTack/ and TickeTackTests/ need no pbxproj edits. Use `-derivedDataPath` outside the repo. Placeholder MenuBarExtra in TickeTackApp.swift is replaced in 4.4/5.2.

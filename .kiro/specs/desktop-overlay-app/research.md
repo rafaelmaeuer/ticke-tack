@@ -135,3 +135,14 @@
 - `.kiro/specs/time-phrase-engine/design.md` — public API consumed (`PhraseEngine`, `VariantCatalog`, `VariantInfo`, `VariantID`, `PhraseError`).
 - `.kiro/steering/tech.md`, `structure.md` — stack, folder layout, testing rules.
 - `original/Images/*.png` (gitignored, read-only) — settings tabs Design / Sprache / Erweitert / Info and the example desktop (thin white text, top-left); used for behavior and labelling only.
+
+## Change 2026-11-23: Free Phrase Placement
+
+- **Trigger**: Manual testing feedback. The user wants the phrase centered by default and placed by drag and drop on a display preview instead of the 3×3 picker. Requirement 4.4 changed; 4.9 now says centered; 4.10–4.13 were added.
+- **Placement model**: a unit point (x, y) in the allowed area. The phrase's own point (x, y) is aligned with the area's point (x, y), which is how SwiftUI's nine `Alignment` values already behave. So:
+    - every value in 0…1 keeps the whole phrase inside the area (4.5) without extra clamping of the text frame;
+    - the nine old positions map exactly to x, y ∈ {0, 0.5, 1} (4.13).
+- **Why a custom `Layout`**: SwiftUI `Alignment` only offers fixed guides. A small `Layout` (macOS 13+) that places one subview at `(bounds − size) × (x, y)` is pure and testable through a static origin function. The overlay and the preview share it, so the preview matches the wallpaper.
+- **Apply on drop**: the approved requirement moves the wallpaper phrase on drop. The marker follows the drag through local view state, and the store is written once in `onEnded`. This also avoids a stream of `UserDefaults` writes during the drag.
+- **Keyboard and VoiceOver**: `onKeyPress` (macOS 14) handles the arrow keys. `spokenDescription` reduces the point to the nearest of the nine German words already in the String Catalog.
+- **Slider ticks**: `Slider(step:)` on macOS draws one tick mark per step. Over 12…200 that is 189 marks, which look like a dense line. The binding now rounds to whole points and the slider has no `step`. This was fixed directly as a bug (Path B).
