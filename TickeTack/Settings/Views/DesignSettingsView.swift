@@ -32,11 +32,14 @@ struct DesignSettingsView: View {
         )
     }
 
-    /// The stored font size in points; out-of-range values are clamped by the style.
+    /// The stored font size in whole points; out-of-range values are clamped by the style.
+    ///
+    /// Rounding happens here instead of through the slider's `step`, because a stepped macOS slider draws one tick
+    /// mark per step, which over 189 steps shows as a dense line under the track.
     var fontSizeBinding: Binding<Double> {
         Binding(
             get: { settings.textStyle.fontSize },
-            set: { settings.textStyle.fontSize = $0 }
+            set: { settings.textStyle.fontSize = $0.rounded() }
         )
     }
 
@@ -79,7 +82,7 @@ struct DesignSettingsView: View {
         let size = Int(settings.textStyle.fontSize)
         return LabeledContent {
             HStack {
-                Slider(value: fontSizeBinding, in: TextStyle.sizeRange, step: 1)
+                Slider(value: fontSizeBinding, in: TextStyle.sizeRange)
                     .labelsHidden()
                     .accessibilityLabel(Text("Schriftgröße"))
                     .accessibilityValue(Text("\(size) Punkt"))

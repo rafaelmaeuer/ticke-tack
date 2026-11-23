@@ -49,6 +49,17 @@ import Testing
         #expect(makeStore().textStyle.fontSize == 12)
     }
 
+    @Test func aFractionalSizeFromTheSliderIsRoundedToWholePoints() {
+        let settings = makeStore()
+        let view = DesignSettingsView(settings: settings)
+
+        view.fontSizeBinding.wrappedValue = 63.6
+        #expect(settings.textStyle.fontSize == 64)
+
+        view.fontSizeBinding.wrappedValue = 80.2
+        #expect(settings.textStyle.fontSize == 80)
+    }
+
     // MARK: Color
 
     @Test func settingTheColorStoresItsComponentsIncludingOpacity() throws {
