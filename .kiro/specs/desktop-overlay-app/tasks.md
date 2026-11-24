@@ -225,7 +225,7 @@
 
 - [ ] 8. Bundled default font (change 2026-11-24)
 
-- [ ] 8.1 Bundle Raleway Thin and resolve it as the default font
+- [x] 8.1 Bundle Raleway Thin and resolve it as the default font
     - Add the upstream Raleway v3.000 Thin TTF and its OFL.txt under the app's resources in a Fonts folder, unmodified; register the font once per process at runtime and log a failed registration once
     - The font resolver resolves no family to Raleway Thin, the reserved system value and any unresolvable family to the system font in light weight, and an installed family at regular weight; the family list does not show the bundled family twice
     - Test first: the bundled font registers and resolves by its PostScript name; the system value and an unknown family give the system fallback; the bundle contains the font and the license text; the family list holds no hidden or duplicate entries
@@ -273,3 +273,4 @@
 - 7.2: PhraseOverlayView limits width with a private MaxWidthLayout, not frame(maxWidth:) (that widens short phrases and cancels x). The preview in 7.3 must use the same width limit so it matches the wallpaper.
 - 7.3: Drag uses minimumDistance 0 (a click places the marker) and may not give keyboard focus; check focus and arrow keys in the live app (7.4 checklist).
 - 7.4: 200 app + 180 engine tests pass, lint clean. Live smoke launch skipped on purpose: a second instance would migrate the user's real defaults domain. Checklist items PL-01–PL-07 (placement) added as pending (manual).
+- 8.1: the synchronized folder copies Resources/Fonts flat into Contents/Resources (no pbxproj folder reference); bundledFontURL checks Fonts/ then the root. Font verified byte-identical to upstream impallari/Raleway v3.000 (not original/).

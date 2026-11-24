@@ -657,7 +657,7 @@ struct FontResolver {
 }
 ```
 
-- The bundled font is registered once per process with `CTFontManagerRegisterFontsForURL(url, .process, nil)` from `Bundle.main.url(forResource: "Raleway-Thin", withExtension: "ttf", subdirectory: "Fonts")`; a failed registration is logged once and leads to the system fallback. Runtime registration keeps the generated Info.plist unchanged (no `ATSApplicationFontsPath`).
+- The bundled font is registered once per process with `CTFontManagerRegisterFontsForURL(url, .process, nil)` from `Bundle.main.url(forResource: "Raleway-Thin", withExtension: "ttf", subdirectory: "Fonts")`; a failed registration is logged once and leads to the system fallback. Runtime registration keeps the generated Info.plist unchanged (no `ATSApplicationFontsPath`). The synchronized folder copies `Resources/Fonts/` flat into `Contents/Resources/`, so the lookup tries the `Fonts` subdirectory first and then the bundle root.
 - The font is fetched from upstream (github.com/impallari/Raleway, v3.000 Fontlab TTF, family "Raleway", style "Thin"), not copied from `original/` (9.3). It is shipped unmodified, so the Reserved Font Name "Raleway" is respected (4.14).
 - Installed family: `NSFontManager.font(withFamily:traits:[] ,weight: 5, size:)`; if nil, fall back to `.system(size:weight:.light)` (4.8).
 
