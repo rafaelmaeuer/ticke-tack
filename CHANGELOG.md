@@ -20,6 +20,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Changed
 
 - Settings window managed by the app, with the same toolbar tabs
+- All settings tabs share the height of the design tab
 
 ## [0.5.0] - 2026-11-24 (Raleway Thin default font)
 

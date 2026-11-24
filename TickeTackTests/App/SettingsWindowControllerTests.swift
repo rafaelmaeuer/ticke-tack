@@ -66,4 +66,24 @@ struct SettingsWindowControllerTests {
         #expect(window.isVisible)
         #expect(activations == 2)
     }
+
+    @Test func everyTabKeepsTheSizeOfTheDesignTab() async throws {
+        let controller = makeController()
+        controller.show()
+        let window = try #require(controller.window)
+        defer { window.close() }
+        let tabs = try #require(window.contentViewController as? NSTabViewController)
+        let contentSize = try #require(controller.contentSize)
+
+        var sizes: [CGSize] = []
+        for index in tabs.tabViewItems.indices {
+            tabs.selectedTabViewItemIndex = index
+            // The tab switch animates the window frame; wait until it has settled.
+            try await Task.sleep(for: .milliseconds(400))
+            sizes.append(window.contentLayoutRect.size)
+        }
+
+        #expect(contentSize.height > 300)
+        #expect(sizes.allSatisfy { abs($0.height - contentSize.height) < 1 && abs($0.width - contentSize.width) < 1 })
+    }
 }

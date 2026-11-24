@@ -11,6 +11,9 @@ final class SettingsWindowController {
     /// The settings window, or `nil` until the first ``show()``.
     private(set) var window: NSWindow?
 
+    /// The content size every tab shares: the ideal size of the design tab, measured when the window is built.
+    private(set) var contentSize: CGSize?
+
     private let settings: SettingsStore
     private let loginItem: LoginItemModel
     private let screenProvider: any ScreenProviding
@@ -53,8 +56,20 @@ final class SettingsWindowController {
     private func makeWindow() -> NSWindow {
         let tabs = NSTabViewController()
         tabs.tabStyle = .toolbar
-        for tab in SettingsView.tabs {
-            tabs.addTabViewItem(makeTabViewItem(for: tab))
+        let tabsWithSizes = SettingsView.tabs.map(makeTabViewItem(for:))
+        let items = tabsWithSizes.map(\.item)
+        // Every tab takes the size of the design tab, the first and tallest one, so switching tabs does not
+        // resize the window; shorter tabs keep their content at the top.
+        if let designSize = tabsWithSizes.first?.idealSize, designSize.width > 0, designSize.height > 0,
+            designSize.height.isFinite
+        {
+            contentSize = designSize
+            for item in items {
+                item.viewController?.preferredContentSize = designSize
+            }
+        }
+        for item in items {
+            tabs.addTabViewItem(item)
         }
         let window = NSWindow(contentViewController: tabs)
         window.styleMask = [.titled, .closable]
@@ -66,9 +81,8 @@ final class SettingsWindowController {
         return window
     }
 
-    /// Hosts the SwiftUI content of `tab`; the tab's preferred size follows the content, so the window resizes to
-    /// each tab like a SwiftUI `Settings` scene.
-    private func makeTabViewItem(for tab: SettingsTab) -> NSTabViewItem {
+    /// Hosts the SwiftUI content of `tab`; its size is fixed by ``makeWindow()`` instead of following the content.
+    private func makeTabViewItem(for tab: SettingsTab) -> (item: NSTabViewItem, idealSize: CGSize) {
         let hosting = NSHostingController(
             rootView: SettingsView.content(
                 for: tab,
@@ -78,12 +92,17 @@ final class SettingsWindowController {
                 fontResolver: fontResolver
             )
         )
+        // Measure the content the way a self-sizing tab would, then stop it from resizing the window: a form's
+        // fitting size is only its minimum and its ideal size for an unbounded height is infinite.
         hosting.sizingOptions = .preferredContentSize
+        hosting.view.layoutSubtreeIfNeeded()
+        let idealSize = hosting.preferredContentSize
+        hosting.sizingOptions = []
         // The tab view controller copies the selected child's title into the window title.
         hosting.title = tab.title
         let item = NSTabViewItem(viewController: hosting)
         item.label = tab.title
         item.image = NSImage(systemSymbolName: tab.systemImage, accessibilityDescription: tab.title)
-        return item
+        return (item, idealSize)
     }
 }

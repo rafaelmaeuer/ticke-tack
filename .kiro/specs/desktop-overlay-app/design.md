@@ -751,7 +751,7 @@ final class SettingsWindowController {
 }
 ```
 
-- The window's content view controller is an `NSTabViewController` with `tabStyle = .toolbar`, one `NSTabViewItem` per `SettingsTab` (label = title, image = `NSImage(systemSymbolName:)`) hosting `NSHostingController(rootView: SettingsView.content(for:...))` with `sizingOptions = .preferredContentSize`. This gives the same toolbar tabs as the SwiftUI `Settings` scene, and the window title follows the selected tab. Style mask `[.titled, .closable]`, width `SettingsView.width`.
+- The window's content view controller is an `NSTabViewController` with `tabStyle = .toolbar`, one `NSTabViewItem` per `SettingsTab` (label = title, image = `NSImage(systemSymbolName:)`) hosting `NSHostingController(rootView: SettingsView.content(for:...))`. This gives the same toolbar tabs as the SwiftUI `Settings` scene, and the window title follows the selected tab. Every tab gets the design tab's size (measured once through `sizingOptions = .preferredContentSize`, then fixed with `sizingOptions = []` and `preferredContentSize`), so switching tabs never resizes the window (user request 2026-11-24). Style mask `[.titled, .closable]`, width `SettingsView.width`.
 - `AppCoordinator` owns one `SettingsWindowController` and exposes `showSettings()`.
 - `MenuBarMenu` gets an injected `openSettings: @MainActor () -> Void` (production: `AppDelegate.shared?.coordinator?.showSettings()`) instead of `@Environment(\.openSettings)`. Activation moves into `show()`.
 - `AppDelegate.applicationShouldHandleReopen(_:hasVisibleWindows:)` calls `coordinator?.showSettings()` and returns `false` (6.9). The first launch does not call it, so the app starts in the background.
