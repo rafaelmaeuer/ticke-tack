@@ -9,6 +9,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [0.6.0] - 2026-11-24 (Hideable menu bar item)
+
+### Added
+
+- Option in Allgemein to hide the menu bar item, with a hint how to get back
+- Opening the running app again shows the settings window
+- "TickeTack beenden" button in Allgemein
+
+### Changed
+
+- Settings window managed by the app, with the same toolbar tabs
+
 ## [0.5.0] - 2026-11-24 (Raleway Thin default font)
 
 ### Added
