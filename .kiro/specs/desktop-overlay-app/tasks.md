@@ -243,6 +243,26 @@
     - _Boundary: DesignSettingsView, TextStyle, SettingsStore, Localizable.xcstrings, docs, README_
     - _Requirements: 4.1, 4.9, 4.14, 8.7_
 
+- [ ] 9. Hideable menu bar item (change 2026-11-24)
+
+- [ ] 9.1 Move the settings window to an AppKit window controller
+    - Add the settings window controller: toolbar-style tab controller with the three tabs hosting the existing SwiftUI tab content, created on first show, reused afterwards, activating the app and bringing the window to the front
+    - Reduce the settings view to the tab descriptions and per-tab content; the coordinator owns the controller and offers "show settings"; the menu's settings item calls it; the app drops the SwiftUI Settings scene
+    - Re-opening the running app shows the settings; the first launch stays in the background
+    - Test first: one window with three toolbar tabs and German labels, reused on a second show, activation called; the menu's settings item and the re-open handler call the injected show action; re-open returns false
+    - Done when these tests and the existing settings view tests pass and the app builds without the Settings scene
+    - _Boundary: SettingsWindowController, SettingsView, AppCoordinator, AppDelegate, MenuBarMenu, TickeTackApp_
+    - _Requirements: 6.2, 6.3, 6.9_
+
+- [ ] 9.2 Let the user hide the menu bar item and quit from the settings
+    - Store "show menu bar item" (default on), bind the menu bar item's insertion to it so a Command-drag removal turns it off, and add the toggle, the hint and the quit button to the general tab with their German strings in the String Catalog
+    - Add manual checklist items for hiding, re-opening via Spotlight, Command-drag removal and quitting from the settings
+    - Test first: store default, round-trip and invalid value; the toggle writes the store; the quit button calls the injected terminate action
+    - Done when the store, general tab and localization tests pass, lint is clean and the checklist is updated
+    - _Depends: 9.1_
+    - _Boundary: SettingsStore, GeneralSettingsView, TickeTackApp, Localizable.xcstrings, docs_
+    - _Requirements: 6.1, 6.7, 6.8, 6.10, 6.11, 8.4_
+
 ## Implementation Notes
 
 - 1.1: hosted tests load unsigned → CI keeps `CODE_SIGNING_ALLOWED=NO`. Synchronized folders: new files in TickeTack/ and TickeTackTests/ need no pbxproj edits. Use `-derivedDataPath` outside the repo. Placeholder MenuBarExtra in TickeTackApp.swift is replaced in 4.4/5.2.

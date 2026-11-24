@@ -104,12 +104,17 @@ TickeTack is the native rewrite of the TICKE-TACK word clock. This feature is th
 
 #### Acceptance Criteria
 
-1. While the app is running, the TickeTack app shall show an item in the menu bar.
+1. While the app is running and the menu bar item is not hidden by the user, the TickeTack app shall show an item in the menu bar.
 2. The TickeTack app shall offer the menu bar actions "open settings" and "quit".
 3. When the user chooses "open settings", the TickeTack app shall open the settings window in front of other windows, or bring it to the front if it is already open.
 4. When the user chooses "quit", the TickeTack app shall remove the phrase from all displays and end.
 5. The TickeTack app shall show no Dock icon and no app menu bar while running.
 6. While the settings window is closed, the TickeTack app shall keep showing and updating the phrase.
+7. The TickeTack app shall let the user hide and show the menu bar item in the general settings, show it by default, and apply the choice immediately and after a restart.
+8. Where the menu bar item can be hidden, the TickeTack app shall explain next to the option that opening the app again shows the settings.
+9. When the user opens the TickeTack app again while it is already running (for example from the Finder, Spotlight or Launchpad), the TickeTack app shall open the settings window in front of other windows, whether or not the menu bar item is hidden; the first launch starts in the background without opening the settings.
+10. The TickeTack app shall offer a "quit" action in the general settings, so the app can be ended while the menu bar item is hidden.
+11. When the user removes the menu bar item by dragging it out of the menu bar with the Command key, the TickeTack app shall treat it as hiding the item and show the option as off.
 
 ### Requirement 7: Launch at login
 

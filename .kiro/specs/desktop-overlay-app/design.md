@@ -143,7 +143,8 @@ TickeTack/
 │   ├── TickeTackApp.swift                 # @main App: MenuBarExtra + Settings scene, NSApplicationDelegateAdaptor
 │   ├── AppDelegate.swift                  # Creates AppCoordinator; starts it at launch unless running as a unit-test host
 │   ├── AppCoordinator.swift               # Composition root: builds models, adapters, overlay controller; wires observation
-│   └── MenuBarMenu.swift                  # Menu content: "Einstellungen…" (openSettings + activate), "TickeTack beenden"
+│   ├── MenuBarMenu.swift                  # Menu content: "Einstellungen…" (settings window controller), "TickeTack beenden"
+│   └── SettingsWindowController.swift     # AppKit settings window: toolbar-style tabs hosting the SwiftUI tab views
 ├── Clock/
 │   ├── MinuteBoundary.swift               # Pure: start of minute, next minute boundary
 │   ├── MinuteScheduling.swift             # Protocol MinuteScheduling + ScheduledTick token
@@ -159,7 +160,7 @@ TickeTack/
 │   ├── TextStyle.swift                    # fontFamily, fontSize, color, position + defaults and size range
 │   ├── SettingsStore.swift                # @Observable settings over injected UserDefaults; validation; defaults
 │   └── Views/
-│       ├── SettingsView.swift             # TabView: Design, Sprache, Allgemein
+│       ├── SettingsView.swift             # SettingsTab (title, symbol) and the SwiftUI content of each tab
 │       ├── DesignSettingsView.swift       # Font family, size, color, position
 │       ├── PlacementPreview.swift         # Scaled display preview with draggable, keyboard-movable phrase marker
 │       ├── LanguageSettingsView.swift     # Variant list with display name + sample phrase
@@ -301,10 +302,15 @@ flowchart TD
 | 5.5 | Distinguish by sample phrase | LanguageSettingsView | row shows `samplePhrase` | — |
 | 6.1 | Menu bar item | TickeTackApp | `MenuBarExtra` | — |
 | 6.2 | Settings and quit actions | MenuBarMenu | buttons | — |
-| 6.3 | Open/bring settings to front | MenuBarMenu | `openSettings`, `NSApp.activate()` | — |
+| 6.3 | Open/bring settings to front | MenuBarMenu, SettingsWindowController | `show()` | — |
 | 6.4 | Quit removes phrase | MenuBarMenu, OverlayController | `NSApp.terminate`, `tearDown()` | — |
 | 6.5 | No Dock icon or app menu | Project build settings | `INFOPLIST_KEY_LSUIElement = YES` | — |
 | 6.6 | Runs with settings closed | AppCoordinator | lifetime owned by AppDelegate | — |
+| 6.7 | Hide/show the menu bar item | SettingsStore, GeneralSettingsView, TickeTackApp | `isMenuBarItemShown`, `MenuBarExtra(isInserted:)` | — |
+| 6.8 | Hint how to get back | GeneralSettingsView | hint text | — |
+| 6.9 | Re-open shows settings | AppDelegate, SettingsWindowController | `applicationShouldHandleReopen`, `show()` | Re-open |
+| 6.10 | Quit from the settings | GeneralSettingsView | "TickeTack beenden" button | — |
+| 6.11 | ⌘-drag removal counts as hiding | TickeTackApp, SettingsStore | `isInserted` binding written by the system | — |
 | 7.1 | Opt-in toggle, off by default | GeneralSettingsView, LoginItemModel | `isEnabled` from status | — |
 | 7.2 | Register | LoginItemModel, SystemLoginItemService | `register()` | — |
 | 7.3 | Unregister | LoginItemModel, SystemLoginItemService | `unregister()` | — |
@@ -554,7 +560,7 @@ final class SettingsStore {
 
 Summary-only UI components (no new boundaries):
 
-- `SettingsView`: `TabView` with tabs "Design" (`textformat`), "Sprache" (`globe`), "Allgemein" (`gearshape`); window title "TickeTack Einstellungen"; fixed width ~480 pt.
+- `SettingsView`: no longer a scene or `TabView`; it provides `SettingsTab` (German title, SF Symbol: "Design" `textformat`, "Sprache" `globe`, "Allgemein" `gearshape`) and `static func content(for:settings:loginItem:screenProvider:fontResolver:)`, which `SettingsWindowController` hosts per tab (change 2026-11-24, see below).
 - `DesignSettingsView`: `Form` with `Picker("Schrift")` (entries "Raleway Thin (Standard)" = `nil`, "Systemschrift" = `FontResolver.systemFontFamily`, then `FontResolver.availableFamilies()` without the bundled family), `Slider` (no `step`: a stepped macOS slider draws one tick per step; the binding rounds to whole points) + `Stepper("Schriftgröße")` bound to `fontSize` 12…200, `ColorPicker("Textfarbe", supportsOpacity: true)`, `PlacementPreview` in a "Position" row. It receives `screenProvider` to pick the preview display.
 - `PlacementPreview`: see the component block below.
 
@@ -725,6 +731,40 @@ final class OverlayController {
 - Windows are keyed by `CGDirectDisplayID`; the view per window gets that screen's `OverlayLayout`.
 
 ### Login item
+
+#### Menu bar visibility and settings window (change 2026-11-24)
+
+| Field | Detail |
+| --- | --- |
+| Intent | Let the user hide the menu bar item and still reach the settings by opening the app again |
+| Requirements | 6.1, 6.3, 6.7–6.11 |
+
+- **Why not the SwiftUI `Settings` scene**: with the menu bar item hidden, no SwiftUI view is alive to call `openSettings`. On macOS 27 (checked in the test host) `NSApp.sendAction(showSettingsWindow:)` only logs "Please use SettingsLink for opening the Settings scene" and opens nothing. The settings window therefore moves to AppKit.
+
+```swift
+@MainActor
+final class SettingsWindowController {
+    init(settings: SettingsStore, loginItem: LoginItemModel, screenProvider: any ScreenProviding,
+         fontResolver: FontResolver = FontResolver(), activate: @escaping @MainActor () -> Void = { NSApp.activate() })
+    private(set) var window: NSWindow?                   // created on first show, kept (isReleasedWhenClosed = false)
+    func show()                                          // create if needed, center on first show, activate, makeKeyAndOrderFront
+}
+```
+
+- The window's content view controller is an `NSTabViewController` with `tabStyle = .toolbar`, one `NSTabViewItem` per `SettingsTab` (label = title, image = `NSImage(systemSymbolName:)`) hosting `NSHostingController(rootView: SettingsView.content(for:...))` with `sizingOptions = .preferredContentSize`. This gives the same toolbar tabs as the SwiftUI `Settings` scene, and the window title follows the selected tab. Style mask `[.titled, .closable]`, width `SettingsView.width`.
+- `AppCoordinator` owns one `SettingsWindowController` and exposes `showSettings()`.
+- `MenuBarMenu` gets an injected `openSettings: @MainActor () -> Void` (production: `AppDelegate.shared?.coordinator?.showSettings()`) instead of `@Environment(\.openSettings)`. Activation moves into `show()`.
+- `AppDelegate.applicationShouldHandleReopen(_:hasVisibleWindows:)` calls `coordinator?.showSettings()` and returns `false` (6.9). The first launch does not call it, so the app starts in the background.
+- `TickeTackApp` drops the `Settings` scene and uses `MenuBarExtra(_:systemImage:isInserted:)` bound to `settings.isMenuBarItemShown` (default `true` without a coordinator). When the user ⌘-drags the item out of the menu bar, the system writes `false` through the binding (6.11).
+- `SettingsStore.isMenuBarItemShown: Bool`, key `showsMenuBarItem` (`Bool`, absent = `true`, a non-Bool value is replaced by `true` and rewritten), written immediately (6.7, 8.4, 8.6).
+- `GeneralSettingsView` adds `Toggle("Symbol in der Menüleiste anzeigen")`, then the hint "Ist das Symbol ausgeblendet, öffne TickeTack erneut, zum Beispiel über Spotlight, um diese Einstellungen zu zeigen." (6.8), and a `Button("TickeTack beenden")` with an injected terminate action (6.10).
+- **Tests**:
+    - `SettingsStoreTests`: default `true`, round-trip, invalid value replaced.
+    - `SettingsWindowControllerTests`: `show()` creates one toolbar-style window with three tabs and the German labels, a second `show()` reuses it, and `activate` is called. The window is closed after each test.
+    - `GeneralSettingsViewTests`: the toggle binding writes the store, and the quit button calls the injected terminate action.
+    - `MenuBarMenuTests`: the settings item calls the injected action.
+    - `AppDelegateTests`: re-open calls the injected show action and returns `false`.
+    - Manual checklist: hide, re-open via Spotlight, ⌘-drag removal, quit from the settings.
 
 #### LoginItemService, SystemLoginItemService, LoginItemModel
 
