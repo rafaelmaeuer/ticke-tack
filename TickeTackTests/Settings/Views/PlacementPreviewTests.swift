@@ -86,21 +86,50 @@ import Testing
 
     // MARK: Drop
 
-    @Test func aDropPointMapsToAClampedPlacement() {
-        let size = CGSize(width: 200, height: 100)
+    @Test func draggingMovesTheMarkerByThePointerTranslation() {
+        // The marker (100 × 20) in a 200 × 100 area has 100 × 80 points of free space.
+        let dragged = PlacementPreview.draggedPlacement(
+            from: TextPlacement(x: 0.5, y: 0.5),
+            by: CGSize(width: 25, height: -20),
+            markerSize: CGSize(width: 100, height: 20),
+            in: CGSize(width: 200, height: 100)
+        )
 
-        let inside = PlacementPreview.droppedPlacement(at: CGPoint(x: 50, y: 75), in: size)
-        let outside = PlacementPreview.droppedPlacement(at: CGPoint(x: -40, y: 300), in: size)
-
-        #expect(inside == TextPlacement(x: 0.25, y: 0.75))
-        #expect(outside == TextPlacement(x: 0, y: 1))
+        #expect(dragged == TextPlacement(x: 0.75, y: 0.25))
     }
 
-    @Test func aDropWritesThePlacementToTheStore() {
+    @Test func draggingPastTheAreaStopsTheMarkerAtTheEdges() {
+        let dragged = PlacementPreview.draggedPlacement(
+            from: TextPlacement(x: 0.5, y: 0.5),
+            by: CGSize(width: -500, height: 500),
+            markerSize: CGSize(width: 100, height: 20),
+            in: CGSize(width: 200, height: 100)
+        )
+
+        #expect(dragged == TextPlacement(x: 0, y: 1))
+    }
+
+    @Test func aMarkerAsWideAsTheAreaKeepsItsHorizontalPlacement() {
+        let dragged = PlacementPreview.draggedPlacement(
+            from: TextPlacement(x: 0.3, y: 0.5),
+            by: CGSize(width: 40, height: 0),
+            markerSize: CGSize(width: 200, height: 20),
+            in: CGSize(width: 200, height: 100)
+        )
+
+        #expect(dragged == TextPlacement(x: 0.3, y: 0.5))
+    }
+
+    @Test func aDropWritesTheDraggedPlacementToTheStore() {
         let settings = makeStore()
         let preview = PlacementPreview(settings: settings, screen: main)
 
-        preview.commitDrop(at: CGPoint(x: 150, y: 25), in: CGSize(width: 200, height: 100))
+        preview.commitDrag(
+            from: TextPlacement(x: 0.5, y: 0.5),
+            by: CGSize(width: 25, height: -20),
+            markerSize: CGSize(width: 100, height: 20),
+            in: CGSize(width: 200, height: 100)
+        )
 
         #expect(settings.textStyle.placement == TextPlacement(x: 0.75, y: 0.25))
         #expect(makeStore().textStyle.placement == TextPlacement(x: 0.75, y: 0.25))

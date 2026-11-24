@@ -1,12 +1,14 @@
+import AppKit
 import SwiftUI
+
 import TimePhraseEngine
 
 /// A scaled preview of one display on which the user places the phrase (requirements 4.4, 4.10, 4.12, 8.7).
 ///
 /// The preview shows the display's aspect ratio with its menu bar and Dock areas dimmed and the allowed phrase area
 /// outlined. The marker is the selected variant's sample phrase in the stored font, size and color, placed and
-/// wrapped like the phrase on the wallpaper. Dragging moves the marker inside the allowed area and stores the
-/// placement once on drop, so the wallpaper phrase moves on drop and not during the drag. With keyboard focus the
+/// wrapped like the phrase on the wallpaper. Grabbing the marker and dragging it moves it with the pointer inside
+/// the allowed area and stores the placement once on drop, so the wallpaper phrase moves on drop and not during the drag. With keyboard focus the
 /// arrow keys move the stored placement one step; VoiceOver reads it as one adjustable "Position" element.
 struct PlacementPreview: View {
     /// The scaled sizes and rectangles of the preview, in preview points with the origin at the top leading corner.
@@ -87,6 +89,11 @@ struct PlacementPreview: View {
 
     /// The placement while a drag is in progress; `nil` shows the stored placement.
     @State private var dragPlacement: TextPlacement?
+    /// The stored placement when the current drag started.
+    @State private var dragStart: TextPlacement?
+    /// The marker's size in preview points, measured after layout.
+    @State private var markerSize: CGSize = .zero
+    @FocusState private var isFocused: Bool
 
     /// Creates a preview of `screen` over `settings`; a `nil` screen shows a 16:10 fallback display.
     init(settings: SettingsStore, screen: ScreenDescriptor?, fontResolver: FontResolver = FontResolver()) {
@@ -105,9 +112,21 @@ struct PlacementPreview: View {
         max(fontSize * Double(scale), minimumMarkerFontSize)
     }
 
-    /// The placement for a drag location in the allowed area of `size`, clamped to the area (requirement 4.10).
-    static func droppedPlacement(at location: CGPoint, in size: CGSize) -> TextPlacement {
-        TextPlacement.placement(at: location, in: size)
+    /// The placement after dragging the marker by `translation`, clamped to the allowed area (requirement 4.10).
+    ///
+    /// The marker moves with the pointer: its origin shifts by the translation inside the free space left by
+    /// `markerSize` in `areaSize`. An axis without free space keeps the starting placement.
+    static func draggedPlacement(
+        from start: TextPlacement,
+        by translation: CGSize,
+        markerSize: CGSize,
+        in areaSize: CGSize
+    ) -> TextPlacement {
+        let freeWidth = max(areaSize.width - markerSize.width, 0)
+        let freeHeight = max(areaSize.height - markerSize.height, 0)
+        let x = freeWidth > 0 ? (start.x * freeWidth + translation.width) / freeWidth : start.x
+        let y = freeHeight > 0 ? (start.y * freeHeight + translation.height) / freeHeight : start.y
+        return TextPlacement(x: x, y: y)
     }
 
     /// The direction an arrow key moves the marker, or `nil` for any other key.
@@ -121,9 +140,14 @@ struct PlacementPreview: View {
         }
     }
 
-    /// Stores the placement for a drop at `location` in the allowed area of `size` (requirement 4.4).
-    func commitDrop(at location: CGPoint, in size: CGSize) {
-        settings.textStyle.placement = Self.droppedPlacement(at: location, in: size)
+    /// Stores the placement where the marker was dropped after a drag (requirement 4.4).
+    func commitDrag(from start: TextPlacement, by translation: CGSize, markerSize: CGSize, in areaSize: CGSize) {
+        settings.textStyle.placement = Self.draggedPlacement(
+            from: start,
+            by: translation,
+            markerSize: markerSize,
+            in: areaSize
+        )
     }
 
     /// Moves the stored placement one keyboard step in `direction`; it stops at the edges (requirement 4.12).
@@ -174,6 +198,9 @@ struct PlacementPreview: View {
         .accessibilityAction(named: Text("Nach oben")) { move(.up) }
         .accessibilityAction(named: Text("Nach unten")) { move(.down) }
         .focusable()
+        .focused($isFocused)
+        // The system focus ring would frame the whole preview; focus is shown on the dashed area instead.
+        .focusEffectDisabled()
         .onKeyPress(keys: [.upArrow, .downArrow, .leftArrow, .rightArrow]) { press in
             guard let direction = Self.direction(for: press.key) else { return .ignored }
             move(direction)
@@ -198,23 +225,51 @@ struct PlacementPreview: View {
                     .multilineTextAlignment(placement.textAlignment)
             }
             .shadow(color: .black.opacity(0.35), radius: 1, x: 0, y: 0.5)
+            .onGeometryChange(for: CGSize.self) { proxy in
+                proxy.size
+            } action: { size in
+                markerSize = size
+            }
+            .contentShape(Rectangle())
+            .gesture(markerDrag(in: areaSize))
+            .onHover { isHovering in
+                if isHovering { NSCursor.openHand.push() } else { NSCursor.pop() }
+            }
         }
         .frame(width: areaSize.width, height: areaSize.height)
         .background {
             Rectangle()
-                .strokeBorder(.white.opacity(0.7), style: StrokeStyle(lineWidth: 1, dash: [4, 3]))
+                .strokeBorder(
+                    isFocused ? Color.accentColor : .white.opacity(0.7),
+                    style: StrokeStyle(lineWidth: isFocused ? 1.5 : 1, dash: [4, 3])
+                )
         }
-        .contentShape(Rectangle())
-        .gesture(
-            DragGesture(minimumDistance: 0, coordinateSpace: .named(Self.allowedAreaSpace))
-                .onChanged { value in
-                    dragPlacement = Self.droppedPlacement(at: value.location, in: areaSize)
-                }
-                .onEnded { value in
-                    commitDrop(at: value.location, in: areaSize)
-                    dragPlacement = nil
-                }
-        )
         .coordinateSpace(.named(Self.allowedAreaSpace))
+    }
+
+    /// Drags the marker with the pointer; the store is written once, on drop.
+    private func markerDrag(in areaSize: CGSize) -> some Gesture {
+        DragGesture(minimumDistance: 1, coordinateSpace: .named(Self.allowedAreaSpace))
+            .onChanged { value in
+                let start = dragStart ?? settings.textStyle.placement
+                dragStart = start
+                isFocused = true
+                dragPlacement = Self.draggedPlacement(
+                    from: start,
+                    by: value.translation,
+                    markerSize: markerSize,
+                    in: areaSize
+                )
+            }
+            .onEnded { value in
+                commitDrag(
+                    from: dragStart ?? settings.textStyle.placement,
+                    by: value.translation,
+                    markerSize: markerSize,
+                    in: areaSize
+                )
+                dragStart = nil
+                dragPlacement = nil
+            }
     }
 }
