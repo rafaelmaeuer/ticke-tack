@@ -41,7 +41,7 @@ import TimePhraseEngine
         #expect(store.variant == .de2)
         #expect(store.textStyle == .default)
         #expect(store.textStyle.fontFamily == nil)
-        #expect(store.textStyle.fontSize == 64)
+        #expect(store.textStyle.fontSize == 96)
         #expect(store.textStyle.color == .white)
         #expect(store.textStyle.placement == .center)
         #expect(store.monitorSelection == .allDisplays)
@@ -216,11 +216,11 @@ import TimePhraseEngine
         #expect(store.monitorSelection == Self.customSelection)
     }
 
-    @Test func aNonNumericStoredSizeFallsBackTo64() {
+    @Test func aNonNumericStoredSizeFallsBackTo96() {
         storeCustomSettings()
         defaults.set("big", forKey: "fontSize")
         let store = makeStore()
-        #expect(store.textStyle.fontSize == 64)
+        #expect(store.textStyle.fontSize == 96)
         #expect(store.variant == .de3)
     }
 

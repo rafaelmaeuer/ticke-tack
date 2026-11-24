@@ -29,7 +29,7 @@ Confirmed by the user after the design draft (recorded here as decisions, not as
 | Topic | Decision |
 | --- | --- |
 | Default variant | `de2` (standard German) |
-| Default text style | Bundled Raleway Thin (the original's default design font), 64 pt, opaque white, centered (placement 0.5, 0.5) (changed 2026-11-24) |
+| Default text style | Bundled Raleway Thin (the original's default design font), 96 pt, opaque white, centered (placement 0.5, 0.5) (changed 2026-11-24) |
 | Text placement | Free placement by dragging a marker in a scaled display preview, applied on drop; unit point inside the visible frame minus a 48 pt margin (changed 2026-11-23, replaces the nine fixed positions) |
 | Font size range | 12–200 pt |
 | Selected monitor missing | Phrase moves to the main display; the stored selection is kept and the phrase returns to that monitor when it reconnects |
@@ -508,7 +508,7 @@ struct TextStyle: Hashable, Sendable {
     var color: RGBAColor
     var placement: TextPlacement
     static let sizeRange: ClosedRange<Double> = 12...200
-    static let `default`: TextStyle                        // nil (Raleway Thin), 64, .white, .center
+    static let `default`: TextStyle                        // nil (Raleway Thin), 96, .white, .center
 }
 ```
 
@@ -539,7 +539,7 @@ final class SettingsStore {
 | --- | --- | --- | --- |
 | `variant` | `String` (VariantID rawValue) | `VariantCatalog.info(for:) != nil` | `de2` |
 | `fontFamily` | `String`, absent = bundled Raleway Thin, `".SystemFont"` = system font | non-empty | absent |
-| `fontSize` | `Double` | within 12…200 (out-of-range values are clamped) | 64 |
+| `fontSize` | `Double` | within 12…200 (out-of-range values are clamped) | 96 |
 | `textColor` | `Data` (JSON `RGBAColor`) | decodes | white, opacity 1 |
 | `textPlacement` | `Data` (JSON `TextPlacement`) | decodes; components clamped to 0…1 | center (0.5, 0.5) |
 | `textPosition` (legacy, read once) | `String` | one of the nine old raw values | — |
@@ -848,7 +848,7 @@ All automated tests use Swift Testing in `TickeTackTests`, are `@MainActor` wher
 - `MinuteClockTests` with `FakeMinuteScheduler` and a mutable fake `now`: `start()` schedules the next boundary; firing the tick advances `currentMinute`; `refresh()` after a simulated clock jump (now moved back 2 h) sets the new minute and reschedules; repeated `refresh()` within one minute keeps `currentMinute` unchanged and only one pending schedule exists (2.1, 2.2, 2.4, 2.8).
 - `SystemTimeEventMonitorTests`: posting each of the six notifications on injected private `NotificationCenter`s calls the handler with the matching event; after `stop()` no calls (2.3–2.6).
 - `PhraseProviderTests` (real engine): phrase equals `PhraseEngine.phrase(... seed: minuteSeed)` for a fixed minute; equal across repeated recompute within a minute; changes after variant change to `de3` (awaited through the observation change, not asserted synchronously); uses supplied calendar time zone (Berlin vs. Los Angeles give different hour words); an unknown stored variant id resets settings to `de2` and yields a `de2` phrase (1.4, 1.10, 2.2, 2.5, 2.7).
-- `SettingsStoreTests` with `TestDefaults`: defaults on empty store (`de2`, 64 pt, white, centered, all displays, `fontFamily` absent = Raleway Thin) (4.9, 5.4); round-trip of every key through a new store instance (8.5); invalid variant, bad JSON, size 500 and size 3 each fall back/clamp while other keys keep values (8.6); setters write immediately (8.4); absent display selection is preserved (3.4).
+- `SettingsStoreTests` with `TestDefaults`: defaults on empty store (`de2`, 96 pt, white, centered, all displays, `fontFamily` absent = Raleway Thin) (4.9, 5.4); round-trip of every key through a new store instance (8.5); invalid variant, bad JSON, size 500 and size 3 each fall back/clamp while other keys keep values (8.6); setters write immediately (8.4); absent display selection is preserved (3.4).
 - `SettingsStoreTests` migration: each of the nine old `textPosition` values loads as its point and is rewritten as `textPlacement` with the old key removed; an unknown old value falls back to center (4.13).
 - `TextPlacementTests`: clamping on init and decode; legacy mapping for all nine values; `placement(at:in:)` at corners, center and outside the area (4.10); `moved` steps and stops at the edges; `spokenDescription` for the nine regions; `textAlignment` thirds (4.12).
 - `PlacementLayoutTests`: origin at (0,0), (0.5,0.5), (1,1) and for an oversized subview (4.5, 4.11).

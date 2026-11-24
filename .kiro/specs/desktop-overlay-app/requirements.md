@@ -79,7 +79,7 @@ TickeTack is the native rewrite of the TICKE-TACK word clock. This feature is th
 6. If the phrase is wider than the available width, the TickeTack app shall wrap it onto further lines and keep it within the display.
 7. When the user changes any text style option, the TickeTack app shall show the change on all displays within 1 second without a restart.
 8. If the stored font family is no longer installed, or the bundled font cannot be loaded, the TickeTack app shall draw the phrase in the system font and keep showing the phrase.
-9. The TickeTack app shall start with a default style of the bundled Raleway Thin font, 64 points, white, centered on the display, as the original app's default design did.
+9. The TickeTack app shall start with a default style of the bundled Raleway Thin font, 96 points, white, centered on the display, as the original app's default design did.
 10. While the user drags the phrase marker, the TickeTack app shall keep the marker inside the preview area that matches the allowed phrase area of criterion 5.
 11. The TickeTack app shall store the placement relative to the allowed phrase area, so that the phrase appears at the same relative place on every display and after a display resolution change.
 12. The TickeTack app shall let the user move the phrase marker with the arrow keys when it has keyboard focus, and shall announce the placement to VoiceOver in words (for example, "Mitte" or "oben links").

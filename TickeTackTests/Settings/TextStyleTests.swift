@@ -6,12 +6,12 @@ import Testing
 /// Verifies the default text style and the font size range (requirements 4.2, 4.9), and that every shared value
 /// type is concurrency-safe.
 @Suite struct TextStyleTests {
-    @Test func defaultStyleIsBundledRalewayThin64PointOpaqueWhiteCentered() {
+    @Test func defaultStyleIsBundledRalewayThin96PointOpaqueWhiteCentered() {
         let style = TextStyle.default
         // nil is the bundled Raleway Thin; the system font has its own stored value.
         #expect(style.fontFamily == nil)
         #expect(style.fontFamily != FontResolver.systemFontFamily)
-        #expect(style.fontSize == 64)
+        #expect(style.fontSize == 96)
         #expect(style.color == .white)
         #expect(style.color.opacity == 1)
         #expect(style.placement == .center)
