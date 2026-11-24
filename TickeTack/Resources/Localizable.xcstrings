@@ -111,6 +111,17 @@
         }
       }
     },
+    "Ist das Symbol ausgeblendet, öffne TickeTack erneut, zum Beispiel über Spotlight, um diese Einstellungen zu zeigen." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ist das Symbol ausgeblendet, öffne TickeTack erneut, zum Beispiel über Spotlight, um diese Einstellungen zu zeigen."
+          }
+        }
+      }
+    },
     "Mit den Pfeiltasten verschieben" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -239,6 +250,17 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Sprache"
+          }
+        }
+      }
+    },
+    "Symbol in der Menüleiste anzeigen" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Symbol in der Menüleiste anzeigen"
           }
         }
       }

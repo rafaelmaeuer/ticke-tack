@@ -5,7 +5,8 @@ import Testing
 @testable import TickeTack
 
 /// Verifies the hosted general tab with fake screens and a fake login item service: the monitor picker entries,
-/// the selection written to the store, and the launch-at-login states (requirements 3.1, 3.4, 3.8, 7.1, 7.4–7.6, 8.7).
+/// the selection written to the store, the launch-at-login states, the menu bar toggle and the quit button
+/// (requirements 3.1, 3.4, 3.8, 6.7, 6.10, 7.1, 7.4–7.6, 8.4, 8.7).
 @MainActor @Suite(.serialized) struct GeneralSettingsViewTests {
     private let testDefaults: TestDefaults
     private var defaults: UserDefaults { testDefaults.defaults }
@@ -19,14 +20,16 @@ import Testing
 
     private func makeView(
         screens: [ScreenDescriptor]? = nil,
-        service: FakeLoginItemService = FakeLoginItemService()
+        service: FakeLoginItemService = FakeLoginItemService(),
+        terminate: @escaping @MainActor () -> Void = {}
     ) -> (view: GeneralSettingsView, settings: SettingsStore, screens: FakeScreenProvider) {
         let settings = SettingsStore(defaults: defaults)
         let provider = FakeScreenProvider(screens: screens ?? [builtIn, external])
         let view = GeneralSettingsView(
             settings: settings,
             loginItem: LoginItemModel(service: service),
-            screenProvider: provider
+            screenProvider: provider,
+            terminate: terminate
         )
         return (view, settings, provider)
     }
@@ -118,6 +121,38 @@ import Testing
 
         #expect(settings.monitorSelection == .allDisplays)
         #expect(view.monitorSelectionBinding.wrappedValue == nil)
+    }
+
+    // MARK: Menu bar item and quit
+
+    @Test func theMenuBarToggleIsOnByDefaultAndFollowsTheStore() {
+        let (view, settings, _) = makeView()
+
+        #expect(view.menuBarItemBinding.wrappedValue)
+
+        settings.isMenuBarItemShown = false
+        #expect(!view.menuBarItemBinding.wrappedValue)
+    }
+
+    @Test func theMenuBarToggleWritesTheStoreImmediately() {
+        let (view, settings, _) = makeView()
+
+        view.menuBarItemBinding.wrappedValue = false
+        #expect(!settings.isMenuBarItemShown)
+        #expect(!SettingsStore(defaults: defaults).isMenuBarItemShown)
+
+        view.menuBarItemBinding.wrappedValue = true
+        #expect(settings.isMenuBarItemShown)
+        #expect(SettingsStore(defaults: defaults).isMenuBarItemShown)
+    }
+
+    @Test func theQuitButtonCallsTheInjectedTerminateAction() {
+        var terminateCount = 0
+        let view = makeView(terminate: { terminateCount += 1 }).view
+
+        view.handleQuit()
+
+        #expect(terminateCount == 1)
     }
 
     // MARK: Launch at login

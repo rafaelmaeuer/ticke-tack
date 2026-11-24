@@ -51,6 +51,9 @@ struct LocalizationCatalogTests {
         "Das Öffnen beim Anmelden muss in den Systemeinstellungen erlaubt werden.",
         "Systemeinstellungen öffnen",
         "Fehler: %@",
+        "Symbol in der Menüleiste anzeigen",
+        "Ist das Symbol ausgeblendet, öffne TickeTack erneut, zum Beispiel über Spotlight, "
+            + "um diese Einstellungen zu zeigen.",
         // Login item errors
         "Anmeldeobjekt konnte nicht geändert werden.",
     ]

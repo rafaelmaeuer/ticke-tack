@@ -1,3 +1,4 @@
+import AppKit
 import CoreGraphics
 import SwiftUI
 
@@ -11,7 +12,8 @@ struct MonitorOption: Hashable, Identifiable, Sendable {
     let isConnected: Bool
 }
 
-/// The general tab: monitor selection and launch at login (requirements 3.1, 3.4, 3.8, 7.1, 7.4–7.6, 8.7).
+/// The general tab: monitor selection, launch at login, the menu bar item and quitting
+/// (requirements 3.1, 3.4, 3.8, 6.7, 6.8, 6.10, 7.1, 7.4–7.6, 8.7).
 ///
 /// The monitor picker writes straight to ``SettingsStore/monitorSelection``; a stored display that is not connected
 /// stays selectable and is labelled as not connected. The launch-at-login toggle is driven by ``LoginItemModel``,
@@ -20,15 +22,23 @@ struct GeneralSettingsView: View {
     private let settings: SettingsStore
     private let loginItem: LoginItemModel
     private let screenProvider: any ScreenProviding
+    private let terminate: @MainActor () -> Void
 
     /// Bumped on appear so the body re-reads the connected screens.
     @State private var screenRefreshCount = 0
 
-    /// Creates the tab over `settings`, `loginItem` and the displays reported by `screenProvider`.
-    init(settings: SettingsStore, loginItem: LoginItemModel, screenProvider: any ScreenProviding) {
+    /// Creates the tab over `settings`, `loginItem` and the displays reported by `screenProvider`; tests inject
+    /// `terminate` instead of quitting the app.
+    init(
+        settings: SettingsStore,
+        loginItem: LoginItemModel,
+        screenProvider: any ScreenProviding,
+        terminate: @escaping @MainActor () -> Void = { NSApp.terminate(nil) }
+    ) {
         self.settings = settings
         self.loginItem = loginItem
         self.screenProvider = screenProvider
+        self.terminate = terminate
     }
 
     /// The picker entries: "Alle Monitore", one entry per connected screen, and a stored single display that is not
@@ -83,6 +93,21 @@ struct GeneralSettingsView: View {
         )
     }
 
+    /// The "show menu bar item" toggle, written straight to the store (requirements 6.7, 8.4).
+    var menuBarItemBinding: Binding<Bool> {
+        Binding(
+            get: { settings.isMenuBarItemShown },
+            set: { newValue in
+                settings.isMenuBarItemShown = newValue
+            }
+        )
+    }
+
+    /// Quits the app, so it can be ended while the menu bar item is hidden (requirement 6.10).
+    func handleQuit() {
+        terminate()
+    }
+
     /// Whether the hint that macOS waits for approval in System Settings is shown (requirement 7.5).
     var isApprovalHintShown: Bool {
         loginItem.needsApproval
@@ -122,6 +147,21 @@ struct GeneralSettingsView: View {
                 if let errorMessage {
                     errorText(errorMessage)
                 }
+            }
+            Section {
+                Toggle("Symbol in der Menüleiste anzeigen", isOn: menuBarItemBinding)
+                Text(
+                    """
+                    Ist das Symbol ausgeblendet, öffne TickeTack erneut, zum Beispiel über Spotlight, \
+                    um diese Einstellungen zu zeigen.
+                    """
+                )
+                .font(.callout)
+                .foregroundStyle(.secondary)
+                .fixedSize(horizontal: false, vertical: true)
+            }
+            Section {
+                Button("TickeTack beenden", action: handleQuit)
             }
         }
         .formStyle(.grouped)

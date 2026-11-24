@@ -3,8 +3,8 @@ import Observation
 import TimePhraseEngine
 import os
 
-/// The persisted user preferences: variant, text style and monitor selection
-/// (requirements 1.10, 3.4, 4.2, 4.7, 4.9, 4.13, 5.3, 5.4, 8.4–8.6).
+/// The persisted user preferences: variant, text style, monitor selection and menu bar item visibility
+/// (requirements 1.10, 3.4, 4.2, 4.7, 4.9, 4.13, 5.3, 5.4, 6.7, 8.4–8.6).
 ///
 /// Every key is loaded and validated on its own when the store is created; an invalid value is replaced by its
 /// default and rewritten while the other keys keep their values. Setters write through to the injected defaults
@@ -34,6 +34,13 @@ final class SettingsStore {
         didSet { writeMonitorSelection() }
     }
 
+    /// Whether the menu bar item is inserted; on by default (requirements 6.7, 6.11).
+    ///
+    /// The menu bar item's insertion binding writes `false` here when the user Command-drags it out of the menu bar.
+    var isMenuBarItemShown: Bool {
+        didSet { defaults.set(isMenuBarItemShown, forKey: Key.showsMenuBarItem) }
+    }
+
     private enum Key {
         static let variant = "variant"
         static let fontFamily = "fontFamily"
@@ -43,6 +50,7 @@ final class SettingsStore {
         /// The nine-position key of earlier versions, read once for migration and then removed.
         static let legacyPosition = "textPosition"
         static let monitorSelection = "monitorSelection"
+        static let showsMenuBarItem = "showsMenuBarItem"
     }
 
     @ObservationIgnored private let defaults: UserDefaults
@@ -59,6 +67,7 @@ final class SettingsStore {
         variant = Self.loadVariant(from: defaults)
         textStyle = Self.loadTextStyle(from: defaults)
         monitorSelection = Self.loadMonitorSelection(from: defaults)
+        isMenuBarItemShown = Self.loadMenuBarItemShown(from: defaults)
     }
 
     /// Replaces the variant with ``defaultVariant`` and stores it (requirement 1.10).
@@ -167,6 +176,18 @@ final class SettingsStore {
 
     private static func loadMonitorSelection(from defaults: UserDefaults) -> MonitorSelection {
         loadJSON(forKey: Key.monitorSelection, from: defaults, fallback: MonitorSelection.allDisplays)
+    }
+
+    /// Loads whether the menu bar item is shown; a value that is not a Bool is replaced by `true` (requirement 8.6).
+    private static func loadMenuBarItemShown(from defaults: UserDefaults) -> Bool {
+        guard let stored = defaults.object(forKey: Key.showsMenuBarItem) else {
+            return true
+        }
+        if let number = stored as? NSNumber, CFGetTypeID(number) == CFBooleanGetTypeID() {
+            return number.boolValue
+        }
+        defaults.set(true, forKey: Key.showsMenuBarItem)
+        return true
     }
 
     /// Decodes a JSON value; an undecodable stored value is replaced by the encoded fallback.

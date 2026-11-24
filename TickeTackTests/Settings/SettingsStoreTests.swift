@@ -5,7 +5,7 @@ import TimePhraseEngine
 @testable import TickeTack
 
 /// Verifies defaults, persistence, per-key validation and observation of `SettingsStore`
-/// (requirements 1.10, 3.4, 4.2, 4.7, 4.9, 4.13, 5.3, 5.4, 8.4–8.6).
+/// (requirements 1.10, 3.4, 4.2, 4.7, 4.9, 4.13, 5.3, 5.4, 6.7, 8.4–8.6).
 @MainActor @Suite(.serialized) struct SettingsStoreTests {
     private let testDefaults: TestDefaults
     private var defaults: UserDefaults { testDefaults.defaults }
@@ -224,6 +224,45 @@ import TimePhraseEngine
         #expect(store.variant == .de3)
     }
 
+    // MARK: Menu bar item
+
+    @Test func theMenuBarItemIsShownByDefault() {
+        #expect(makeStore().isMenuBarItemShown)
+        #expect(defaults.object(forKey: "showsMenuBarItem") == nil)
+    }
+
+    @Test func hidingTheMenuBarItemIsWrittenImmediatelyAndSurvivesANewStoreInstance() {
+        let store = makeStore()
+
+        store.isMenuBarItemShown = false
+        #expect(defaults.object(forKey: "showsMenuBarItem") as? Bool == false)
+        #expect(!makeStore().isMenuBarItemShown)
+
+        store.isMenuBarItemShown = true
+        #expect(defaults.object(forKey: "showsMenuBarItem") as? Bool == true)
+        #expect(makeStore().isMenuBarItemShown)
+    }
+
+    @Test(arguments: ["ja", "false"])
+    func aNonBoolStoredMenuBarValueIsReplacedByTrueWhileOtherSettingsKeepTheirValues(stored: String) {
+        storeCustomSettings()
+        defaults.set(stored, forKey: "showsMenuBarItem")
+
+        let store = makeStore()
+        #expect(store.isMenuBarItemShown)
+        #expect(defaults.object(forKey: "showsMenuBarItem") as? Bool == true)
+        #expect(store.variant == .de3)
+        #expect(store.textStyle == Self.customStyle)
+        #expect(store.monitorSelection == Self.customSelection)
+    }
+
+    @Test func aDataStoredMenuBarValueIsReplacedByTrue() {
+        defaults.set(Data([0x01]), forKey: "showsMenuBarItem")
+
+        #expect(makeStore().isMenuBarItemShown)
+        #expect(defaults.object(forKey: "showsMenuBarItem") as? Bool == true)
+    }
+
     // MARK: Variant at runtime
 
     @Test func settingAVariantTheCatalogDoesNotKnowIsStoredAsGiven() {
@@ -266,6 +305,18 @@ import TimePhraseEngine
                 changed()
             }
             store.textStyle.placement = TextPlacement(x: 0.1, y: 0.9)
+        }
+    }
+
+    @Test func observersAreNotifiedWhenTheMenuBarItemVisibilityChanges() async {
+        let store = makeStore()
+        await confirmation { changed in
+            withObservationTracking {
+                _ = store.isMenuBarItemShown
+            } onChange: {
+                changed()
+            }
+            store.isMenuBarItemShown = false
         }
     }
 

@@ -243,7 +243,7 @@
     - _Boundary: DesignSettingsView, TextStyle, SettingsStore, Localizable.xcstrings, docs, README_
     - _Requirements: 4.1, 4.9, 4.14, 8.7_
 
-- [ ] 9. Hideable menu bar item (change 2026-11-24)
+- [x] 9. Hideable menu bar item (change 2026-11-24)
 
 - [x] 9.1 Move the settings window to an AppKit window controller
     - Add the settings window controller: toolbar-style tab controller with the three tabs hosting the existing SwiftUI tab content, created on first show, reused afterwards, activating the app and bringing the window to the front
@@ -254,7 +254,7 @@
     - _Boundary: SettingsWindowController, SettingsView, AppCoordinator, AppDelegate, MenuBarMenu, TickeTackApp_
     - _Requirements: 6.2, 6.3, 6.9_
 
-- [ ] 9.2 Let the user hide the menu bar item and quit from the settings
+- [x] 9.2 Let the user hide the menu bar item and quit from the settings
     - Store "show menu bar item" (default on), bind the menu bar item's insertion to it so a Command-drag removal turns it off, and add the toggle, the hint and the quit button to the general tab with their German strings in the String Catalog
     - Add manual checklist items for hiding, re-opening via Spotlight, Command-drag removal and quitting from the settings
     - Test first: store default, round-trip and invalid value; the toggle writes the store; the quit button calls the injected terminate action
@@ -297,3 +297,4 @@
 - Fix 2026-11-24: inside a grouped Form the row's own gesture takes mouse drags from a child's normal-priority DragGesture; the marker uses highPriorityGesture. PlacementDragTests drives real drags via NSApp.postEvent (window.sendEvent does not reach SwiftUI gestures).
 - Fix 2026-11-24: Text inside the settings Form is selectable, and its AppKitTextInteractionView shows the I-beam and resets pushed cursors; the marker text uses .textSelection(.disabled). SwiftUI pointerStyle did not override it (made it worse). PlacementDragTests asserts no text interaction view over the preview; hover itself cannot be driven by posted events.
 - 9.1: SwiftUI Settings scene cannot be opened without a live SwiftUI view (showSettingsWindow: only logs "Please use SettingsLink" on macOS 27); settings now use SettingsWindowController. Window title follows the selected tab (toolbar tab controller).
+- 9.2: whether the App body re-evaluates on store changes (MenuBarExtra isInserted) cannot be unit-tested; manual rows H-01, H-03, H-05 confirm it. Fallback if H-05 fails: hold the state in @AppStorage("showsMenuBarItem") in the App.
