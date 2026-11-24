@@ -94,6 +94,25 @@ struct PlacementPreview: View {
     /// The marker's size in preview points, measured after layout.
     @State private var markerSize: CGSize = .zero
     @FocusState private var isFocused: Bool
+    /// Whether the pointer is over the marker.
+    @State private var isHoveringMarker = false
+    /// The cursor this view pushed onto the cursor stack, so it pops exactly what it pushed.
+    @State private var shownCursor: MarkerCursor?
+
+    /// The pointer shapes the marker shows.
+    enum MarkerCursor: Equatable {
+        /// An open hand: the marker can be grabbed.
+        case openHand
+        /// A closed hand: the marker is grabbed and moves with the pointer.
+        case closedHand
+
+        fileprivate var nsCursor: NSCursor {
+            switch self {
+            case .openHand: return .openHand
+            case .closedHand: return .closedHand
+            }
+        }
+    }
 
     /// Creates a preview of `screen` over `settings`; a `nil` screen shows a 16:10 fallback display.
     init(settings: SettingsStore, screen: ScreenDescriptor?, fontResolver: FontResolver = FontResolver()) {
@@ -127,6 +146,15 @@ struct PlacementPreview: View {
         let x = freeWidth > 0 ? (start.x * freeWidth + translation.width) / freeWidth : start.x
         let y = freeHeight > 0 ? (start.y * freeHeight + translation.height) / freeHeight : start.y
         return TextPlacement(x: x, y: y)
+    }
+
+    /// The cursor over the marker: a closed hand while it is grabbed, an open hand while the pointer is over it,
+    /// otherwise `nil` for the normal arrow. The drag wins, because the pointer can leave the marker at an edge.
+    static func cursor(isHovering: Bool, isDragging: Bool) -> MarkerCursor? {
+        if isDragging {
+            return .closedHand
+        }
+        return isHovering ? .openHand : nil
     }
 
     /// The direction an arrow key moves the marker, or `nil` for any other key.
@@ -234,7 +262,13 @@ struct PlacementPreview: View {
             // High priority: inside the design tab's form the row's own gesture otherwise takes the drag.
             .highPriorityGesture(markerDrag(in: areaSize))
             .onHover { isHovering in
-                if isHovering { NSCursor.openHand.push() } else { NSCursor.pop() }
+                isHoveringMarker = isHovering
+                updateCursor()
+            }
+            .onDisappear {
+                isHoveringMarker = false
+                dragStart = nil
+                updateCursor()
             }
         }
         .frame(width: areaSize.width, height: areaSize.height)
@@ -248,13 +282,15 @@ struct PlacementPreview: View {
         .coordinateSpace(.named(Self.allowedAreaSpace))
     }
 
-    /// Drags the marker with the pointer; the store is written once, on drop.
+    /// Drags the marker with the pointer; the store is written once, on drop. A press without movement already
+    /// counts as a grab, so the closed hand shows as soon as the marker is clicked.
     private func markerDrag(in areaSize: CGSize) -> some Gesture {
-        DragGesture(minimumDistance: 1, coordinateSpace: .named(Self.allowedAreaSpace))
+        DragGesture(minimumDistance: 0, coordinateSpace: .named(Self.allowedAreaSpace))
             .onChanged { value in
                 let start = dragStart ?? settings.textStyle.placement
                 dragStart = start
                 isFocused = true
+                updateCursor()
                 dragPlacement = Self.draggedPlacement(
                     from: start,
                     by: value.translation,
@@ -271,6 +307,20 @@ struct PlacementPreview: View {
                 )
                 dragStart = nil
                 dragPlacement = nil
+                updateCursor()
             }
+    }
+
+    /// Shows the cursor for the current hover and drag state, popping only a cursor this view pushed.
+    private func updateCursor() {
+        let wanted = Self.cursor(isHovering: isHoveringMarker, isDragging: dragStart != nil)
+        guard wanted != shownCursor else {
+            return
+        }
+        if shownCursor != nil {
+            NSCursor.pop()
+        }
+        wanted?.nsCursor.push()
+        shownCursor = wanted
     }
 }

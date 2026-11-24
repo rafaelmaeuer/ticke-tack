@@ -135,6 +135,16 @@ import Testing
         #expect(makeStore().textStyle.placement == TextPlacement(x: 0.75, y: 0.25))
     }
 
+    // MARK: Cursor
+
+    @Test func theCursorIsAnOpenHandOverTheMarkerAndAClosedHandWhileDragging() {
+        #expect(PlacementPreview.cursor(isHovering: false, isDragging: false) == nil)
+        #expect(PlacementPreview.cursor(isHovering: true, isDragging: false) == .openHand)
+        #expect(PlacementPreview.cursor(isHovering: true, isDragging: true) == .closedHand)
+        // At the edge of the area the marker stops while the pointer moves on; the drag still shows the closed hand.
+        #expect(PlacementPreview.cursor(isHovering: false, isDragging: true) == .closedHand)
+    }
+
     // MARK: Keyboard and VoiceOver
 
     @Test func arrowKeysMapToDirections() {
