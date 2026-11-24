@@ -212,8 +212,6 @@ struct PlacementPreview: View {
             RoundedRectangle(cornerRadius: Self.cornerRadius)
                 .strokeBorder(.separator)
         }
-        // While the marker is held at an edge the pointer can leave it; the whole preview keeps the closed hand.
-        .modifier(GrabPointer(isDragging: true, isActive: dragStart != nil))
         .accessibilityElement(children: .ignore)
         .accessibilityLabel(Text("Position"))
         .accessibilityValue(Text(verbatim: accessibilityValueText))
@@ -253,6 +251,9 @@ struct PlacementPreview: View {
                     .font(fontResolver.font(family: style.fontFamily, size: fontSize))
                     .foregroundStyle(style.color.color)
                     .multilineTextAlignment(placement.textAlignment)
+                    // Text in the settings form is selectable; its text interaction view shows the I-beam
+                    // cursor over the marker and resets the hand cursors on every mouse move.
+                    .textSelection(.disabled)
             }
             .shadow(color: .black.opacity(0.35), radius: 1, x: 0, y: 0.5)
             .onGeometryChange(for: CGSize.self) { proxy in
@@ -261,7 +262,6 @@ struct PlacementPreview: View {
                 markerSize = size
             }
             .contentShape(Rectangle())
-            .modifier(GrabPointer(isDragging: dragStart != nil, isActive: true))
             // High priority: inside the design tab's form the row's own gesture otherwise takes the drag.
             .highPriorityGesture(markerDrag(in: areaSize))
             .onHover { isHovering in
@@ -314,12 +314,8 @@ struct PlacementPreview: View {
             }
     }
 
-    /// Shows the cursor for the current hover and drag state on macOS 14, popping only a cursor this view pushed.
+    /// Shows the cursor for the current hover and drag state, popping only a cursor this view pushed.
     private func updateCursor() {
-        // macOS 15 and later use SwiftUI's pointer style (see GrabPointer); a pushed cursor would fight it.
-        guard #unavailable(macOS 15) else {
-            return
-        }
         let wanted = Self.cursor(isHovering: isHoveringMarker, isDragging: dragStart != nil)
         guard wanted != shownCursor else {
             return
@@ -329,23 +325,5 @@ struct PlacementPreview: View {
         }
         wanted?.nsCursor.push()
         shownCursor = wanted
-    }
-}
-
-/// Shows the open hand over the marker and the closed hand while it is dragged, through SwiftUI's pointer style.
-///
-/// A cursor pushed from `onHover` is reset on the next mouse move by the text's own interaction view, so on
-/// macOS 15 and later the pointer style is used instead; macOS 14 keeps the pushed cursor as a fallback.
-private struct GrabPointer: ViewModifier {
-    let isDragging: Bool
-    /// Whether the style applies at all; an inactive modifier leaves the pointer to the views inside.
-    let isActive: Bool
-
-    func body(content: Content) -> some View {
-        if #available(macOS 15, *) {
-            content.pointerStyle(isActive ? (isDragging ? .grabActive : .grabIdle) : nil)
-        } else {
-            content
-        }
     }
 }

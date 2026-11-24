@@ -9,6 +9,23 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [0.5.0] - 2026-11-24 (Raleway Thin default font)
+
+### Added
+
+- Bundled Raleway Thin font with its SIL Open Font License text
+- "Raleway Thin (Standard)" and "Systemschrift" entries in the font picker
+- Open and closed hand cursors on the phrase marker in the placement preview
+
+### Changed
+
+- Default style uses Raleway Thin at 96 pt, like the original's default design
+
+### Fixed
+
+- Phrase marker follows the pointer when dragged, also inside the design tab
+- Text cursor and focus ring no longer shown over the placement preview
+
 ## [0.4.0] - 2026-11-23 (Free phrase placement)
 
 ### Added

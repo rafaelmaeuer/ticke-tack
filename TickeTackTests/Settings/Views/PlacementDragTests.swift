@@ -41,6 +41,23 @@ struct PlacementDragTests {
         #expect(abs(settings.textStyle.placement.y - 0.5) < 0.01)
     }
 
+    @Test func theMarkerTextHasNoTextInteractionViewThatWouldShowTheTextCursor() async throws {
+        let settings = SettingsStore(defaults: testDefaults.defaults)
+        let view = DesignSettingsView(settings: settings, screenProvider: FakeScreenProvider(screens: [screen]))
+        let (window, _) = try await host(view, windowSize: CGSize(width: 480, height: 520))
+        defer { window.close() }
+        let hostingView = try #require(window.contentView)
+        let previewFrame = try #require(
+            windowFrame(ofViewSized: PlacementPreview.Geometry(screen: screen).size, in: hostingView)
+        )
+
+        let textViews = descendants(of: hostingView).filter { view in
+            String(describing: type(of: view)).contains("TextInteraction")
+                && previewFrame.contains(view.convert(view.bounds, to: nil))
+        }
+        #expect(textViews.isEmpty)
+    }
+
     /// Hosts `view`, grabs the marker of a centered placement and drags it `distance` points to the right.
     private func dragMarker(in view: some View, windowSize: CGSize, by distance: CGFloat) async throws {
         let (window, start) = try await host(view, windowSize: windowSize)
@@ -94,6 +111,10 @@ struct PlacementDragTests {
             }
         }
         return nil
+    }
+
+    private func descendants(of view: NSView) -> [NSView] {
+        view.subviews + view.subviews.flatMap { descendants(of: $0) }
     }
 
     /// Posts a mouse event to the app's queue, so it takes the same path as a real click or drag.
