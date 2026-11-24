@@ -231,7 +231,8 @@ struct PlacementPreview: View {
                 markerSize = size
             }
             .contentShape(Rectangle())
-            .gesture(markerDrag(in: areaSize))
+            // High priority: inside the design tab's form the row's own gesture otherwise takes the drag.
+            .highPriorityGesture(markerDrag(in: areaSize))
             .onHover { isHovering in
                 if isHovering { NSCursor.openHand.push() } else { NSCursor.pop() }
             }

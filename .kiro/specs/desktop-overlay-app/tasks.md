@@ -274,3 +274,4 @@
 - 7.3: Drag uses minimumDistance 0 (a click places the marker) and may not give keyboard focus; check focus and arrow keys in the live app (7.4 checklist).
 - 7.4: 200 app + 180 engine tests pass, lint clean. Live smoke launch skipped on purpose: a second instance would migrate the user's real defaults domain. Checklist items PL-01–PL-07 (placement) added as pending (manual).
 - 8.1: the synchronized folder copies Resources/Fonts flat into Contents/Resources (no pbxproj folder reference); bundledFontURL checks Fonts/ then the root. Font verified byte-identical to upstream impallari/Raleway v3.000 (not original/).
+- Fix 2026-11-24: inside a grouped Form the row's own gesture takes mouse drags from a child's normal-priority DragGesture; the marker uses highPriorityGesture. PlacementDragTests drives real drags via NSApp.postEvent (window.sendEvent does not reach SwiftUI gestures).
