@@ -105,9 +105,20 @@ import Testing
 
     // MARK: Family
 
-    @Test func choosingAFamilyAndThenTheSystemFontWritesThrough() {
+    @Test func anEmptyStoreShowsTheBundledDefaultFont() {
+        let view = DesignSettingsView(settings: makeStore(), screenProvider: screenProvider)
+        #expect(view.fontFamilyBinding.wrappedValue == nil)
+        #expect(defaults.object(forKey: "fontFamily") == nil)
+    }
+
+    @Test func choosingTheSystemFontAnInstalledFamilyAndTheDefaultWritesThrough() {
         let settings = makeStore()
         let view = DesignSettingsView(settings: settings, screenProvider: screenProvider)
+
+        view.fontFamilyBinding.wrappedValue = FontResolver.systemFontFamily
+        #expect(settings.textStyle.fontFamily == ".SystemFont")
+        #expect(defaults.string(forKey: "fontFamily") == ".SystemFont")
+        #expect(makeStore().textStyle.fontFamily == ".SystemFont")
 
         view.fontFamilyBinding.wrappedValue = "Helvetica Neue"
         #expect(settings.textStyle.fontFamily == "Helvetica Neue")
@@ -116,6 +127,7 @@ import Testing
         view.fontFamilyBinding.wrappedValue = nil
         #expect(settings.textStyle.fontFamily == nil)
         #expect(defaults.object(forKey: "fontFamily") == nil)
+        #expect(makeStore().textStyle.fontFamily == nil)
     }
 
     @Test func theFamilyOptionsListInstalledFamiliesAndKeepAStoredMissingFamily() {
@@ -127,6 +139,15 @@ import Testing
             DesignSettingsView.familyOptions(installed: installed, stored: "Gone Sans")
                 == ["Avenir", "Helvetica Neue", "Gone Sans"]
         )
+    }
+
+    @Test func theFamilyOptionsNeverListTheSystemFontValue() {
+        let installed = ["Avenir", "Helvetica Neue"]
+
+        #expect(
+            DesignSettingsView.familyOptions(installed: installed, stored: FontResolver.systemFontFamily) == installed
+        )
+        #expect(!DesignSettingsView.familyOptions(installed: installed, stored: nil).contains(".SystemFont"))
     }
 
     @Test func theTabOffersTheInstalledFamilies() {

@@ -66,6 +66,10 @@ Or open `TickeTack.xcodeproj` in Xcode and run the `TickeTack` scheme.
 
 Before a release, run the [manual test checklist](docs/manual-test-checklist.md). It covers desktop layering, Stage Manager, Spaces, displays, sleep and wake, launch at login, VoiceOver and macOS 26.
 
+### Fonts
+
+The default phrase font is Raleway Thin v3.000 from [github.com/impallari/Raleway](https://github.com/impallari/Raleway), shipped unmodified under the SIL Open Font License 1.1. The license text is in `TickeTack/Resources/Fonts/OFL.txt` and ships with the app.
+
 ---
 
 ## CI & Releases

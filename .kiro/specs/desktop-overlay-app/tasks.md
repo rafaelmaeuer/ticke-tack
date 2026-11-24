@@ -223,7 +223,7 @@
     - _Depends: 7.3_
     - _Requirements: 4.4, 4.9, 4.11, 4.13, 9.6_
 
-- [ ] 8. Bundled default font (change 2026-11-24)
+- [x] 8. Bundled default font (change 2026-11-24)
 
 - [x] 8.1 Bundle Raleway Thin and resolve it as the default font
     - Add the upstream Raleway v3.000 Thin TTF and its OFL.txt under the app's resources in a Fonts folder, unmodified; register the font once per process at runtime and log a failed registration once
@@ -233,7 +233,7 @@
     - _Boundary: FontResolver, Resources/Fonts_
     - _Requirements: 4.1, 4.8, 4.9, 4.14_
 
-- [ ] 8.2 Offer the default and system fonts in the design tab
+- [x] 8.2 Offer the default and system fonts in the design tab
     - The font picker lists "Raleway Thin (Standard)" for the default, "Systemschrift" for the system font, then the installed families; the new German strings are in the String Catalog
     - Update the text style and settings store documentation and tests so an absent family means the bundled default and the system value round-trips
     - Add manual checklist items for the default font on a fresh start and for switching between the default, system and an installed font; mention the font and its license in the README

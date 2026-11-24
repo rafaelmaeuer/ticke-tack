@@ -22,6 +22,9 @@ final class SettingsStore {
     }
 
     /// The phrase's font family, size, color and placement; each field is stored under its own key.
+    ///
+    /// An absent `fontFamily` key means the bundled Raleway Thin; ``FontResolver/systemFontFamily`` is stored and
+    /// restored like any other family name (requirements 4.1, 4.9).
     var textStyle: TextStyle {
         didSet { writeTextStyle() }
     }

@@ -24,6 +24,7 @@ struct LocalizationCatalogTests {
         "Allgemein",
         // Design tab
         "Schrift",
+        "Raleway Thin (Standard)",
         "Systemschrift",
         "Schriftgröße",
         "Textfarbe",

@@ -6,7 +6,8 @@ import SwiftUI
 /// Every control writes straight to ``SettingsStore/textStyle``; there is no save step. The store clamps the size.
 /// The "Position" row previews the first display that shows the phrase; displays are re-read when the tab appears.
 struct DesignSettingsView: View {
-    /// The installed font families offered next to the system font, read once when the tab is created.
+    /// The installed font families offered after the bundled default and the system font, read once when the tab is
+    /// created.
     let fontFamilies: [String]
 
     private let settings: SettingsStore
@@ -30,16 +31,18 @@ struct DesignSettingsView: View {
         PlacementPreview.previewScreen(selection: settings.monitorSelection, screens: screenProvider.screens())
     }
 
-    /// The picker entries after "Systemschrift": the installed families, plus a stored family that is no longer
-    /// installed so the picker can still show the current choice.
+    /// The picker entries after "Raleway Thin (Standard)" and "Systemschrift": the installed families, plus a stored
+    /// family that is no longer installed so the picker can still show the current choice.
+    ///
+    /// The reserved ``FontResolver/systemFontFamily`` value already has its own entry and is never listed again.
     static func familyOptions(installed: [String], stored: String?) -> [String] {
-        guard let stored, !installed.contains(stored) else {
+        guard let stored, stored != FontResolver.systemFontFamily, !installed.contains(stored) else {
             return installed
         }
         return installed + [stored]
     }
 
-    /// The stored font family; `nil` is the system font.
+    /// The stored font family; `nil` is the bundled Raleway Thin and ``FontResolver/systemFontFamily`` the system font.
     var fontFamilyBinding: Binding<String?> {
         Binding(
             get: { settings.textStyle.fontFamily },
@@ -70,7 +73,8 @@ struct DesignSettingsView: View {
     var body: some View {
         Form {
             Picker("Schrift", selection: fontFamilyBinding) {
-                Text("Systemschrift").tag(String?.none)
+                Text("Raleway Thin (Standard)").tag(String?.none)
+                Text("Systemschrift").tag(String?.some(FontResolver.systemFontFamily))
                 ForEach(
                     Self.familyOptions(installed: fontFamilies, stored: settings.textStyle.fontFamily),
                     id: \.self

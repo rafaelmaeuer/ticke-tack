@@ -77,12 +77,18 @@ import TimePhraseEngine
         #expect(try JSONDecoder().decode(MonitorSelection.self, from: selectionData) == Self.customSelection)
     }
 
-    @Test func choosingTheSystemFontRemovesTheStoredFamily() {
+    @Test func choosingTheDefaultFontRemovesTheStoredFamily() {
         let store = makeStore()
         store.textStyle = Self.customStyle
         store.textStyle.fontFamily = nil
         #expect(defaults.object(forKey: "fontFamily") == nil)
         #expect(makeStore().textStyle.fontFamily == nil)
+    }
+
+    @Test func theSystemFontValueSurvivesANewStoreInstance() {
+        makeStore().textStyle.fontFamily = FontResolver.systemFontFamily
+        #expect(defaults.string(forKey: "fontFamily") == ".SystemFont")
+        #expect(makeStore().textStyle.fontFamily == ".SystemFont")
     }
 
     @Test func aStyleSizeSetOutOfRangeIsStoredClamped() {
