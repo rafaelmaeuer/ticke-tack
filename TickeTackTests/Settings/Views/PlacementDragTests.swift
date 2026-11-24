@@ -43,6 +43,21 @@ struct PlacementDragTests {
 
     /// Hosts `view`, grabs the marker of a centered placement and drags it `distance` points to the right.
     private func dragMarker(in view: some View, windowSize: CGSize, by distance: CGFloat) async throws {
+        let (window, start) = try await host(view, windowSize: windowSize)
+        defer { window.close() }
+
+        post(.leftMouseDown, at: start, in: window)
+        for step in 1...8 {
+            try await Task.sleep(for: .milliseconds(20))
+            post(.leftMouseDragged, at: CGPoint(x: start.x + distance * CGFloat(step) / 8, y: start.y), in: window)
+        }
+        try await Task.sleep(for: .milliseconds(20))
+        post(.leftMouseUp, at: CGPoint(x: start.x + distance, y: start.y), in: window)
+        try await Task.sleep(for: .milliseconds(200))
+    }
+
+    /// Shows `view` in a key window and returns the window with the marker center of a centered placement.
+    private func host(_ view: some View, windowSize: CGSize) async throws -> (NSWindow, CGPoint) {
         let window = NSWindow(
             contentRect: CGRect(origin: CGPoint(x: 200, y: 200), size: windowSize),
             styleMask: [.titled],
@@ -54,7 +69,6 @@ struct PlacementDragTests {
         window.contentView = hostingView
         NSApp.activate(ignoringOtherApps: true)
         window.makeKeyAndOrderFront(nil)
-        defer { window.close() }
         hostingView.layoutSubtreeIfNeeded()
         try await Task.sleep(for: .milliseconds(300))
 
@@ -65,15 +79,7 @@ struct PlacementDragTests {
             x: previewFrame.minX + geometry.allowedArea.midX,
             y: previewFrame.maxY - geometry.allowedArea.midY
         )
-
-        post(.leftMouseDown, at: start, in: window)
-        for step in 1...8 {
-            try await Task.sleep(for: .milliseconds(20))
-            post(.leftMouseDragged, at: CGPoint(x: start.x + distance * CGFloat(step) / 8, y: start.y), in: window)
-        }
-        try await Task.sleep(for: .milliseconds(20))
-        post(.leftMouseUp, at: CGPoint(x: start.x + distance, y: start.y), in: window)
-        try await Task.sleep(for: .milliseconds(200))
+        return (window, start)
     }
 
     /// The window frame of the first view in the hierarchy with `size`, within half a point.
@@ -102,7 +108,7 @@ struct PlacementDragTests {
                 context: nil,
                 eventNumber: 0,
                 clickCount: 1,
-                pressure: type == .leftMouseUp ? 0 : 1
+                pressure: type == .leftMouseDown || type == .leftMouseDragged ? 1 : 0
             )
         else {
             return
