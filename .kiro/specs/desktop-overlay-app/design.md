@@ -29,7 +29,7 @@ Confirmed by the user after the design draft (recorded here as decisions, not as
 | Topic | Decision |
 | --- | --- |
 | Default variant | `de2` (standard German) |
-| Default text style | System font, light weight, 64 pt, opaque white, centered (placement 0.5, 0.5) |
+| Default text style | Bundled Raleway Thin (the original's default design font), 64 pt, opaque white, centered (placement 0.5, 0.5) (changed 2026-11-24) |
 | Text placement | Free placement by dragging a marker in a scaled display preview, applied on drop; unit point inside the visible frame minus a 48 pt margin (changed 2026-11-23, replaces the nine fixed positions) |
 | Font size range | 12–200 pt |
 | Selected monitor missing | Phrase moves to the main display; the stored selection is kept and the phrase returns to that monitor when it reconnects |
@@ -172,7 +172,7 @@ TickeTack/
 │   ├── OverlayPlan.swift                  # Pure diff: create / update / remove display IDs
 │   ├── OverlayLayout.swift                # Pure: insets from frame vs visibleFrame + margin, max text width
 │   ├── PlacementLayout.swift              # SwiftUI Layout placing one subview at a TextPlacement inside its bounds
-│   ├── FontResolver.swift                 # Family → Font; system light fallback; installed family list
+│   ├── FontResolver.swift                 # Default (bundled Raleway Thin) / system / family → Font; fallback; family list
 │   ├── Debouncer.swift                    # Cancel-and-restart Task.sleep debouncer
 │   ├── PhraseOverlayView.swift            # SwiftUI text with style, shadow, alignment, wrapping
 │   ├── OverlayWindow.swift                # NSWindow configured for desktop level, click-through
@@ -184,6 +184,8 @@ TickeTack/
 │   └── LoginItemModel.swift               # @Observable UI state: refresh, setEnabled, error message
 └── Resources/
     ├── Localizable.xcstrings              # German source strings for menu and settings
+    ├── Fonts/Raleway-Thin.ttf             # Raleway v3.000 Thin, unmodified from github.com/impallari/Raleway (OFL 1.1)
+    ├── Fonts/OFL.txt                      # Raleway license text, shipped with the font
     └── Assets.xcassets/                   # Empty AppIcon set and Contents.json (no original assets)
 TickeTackTests/
 ├── Support/
@@ -278,14 +280,15 @@ flowchart TD
 | 3.6 | Rebuild once after burst | Debouncer, OverlayController | `schedule(_:)` 0.5 s | Screen change |
 | 3.7 | Stable display identity | ScreenDescriptor, MonitorSelection | `displayID: CGDirectDisplayID` | — |
 | 3.8 | Selection applied within 1 s | AppCoordinator, OverlayController | observation of `monitorSelection` | Screen change |
-| 4.1 | Font family incl. system | FontResolver, DesignSettingsView | `availableFamilies()` | — |
+| 4.1 | Default font, system font, installed families | FontResolver, DesignSettingsView | `availableFamilies()`, `systemFontFamily` | — |
 | 4.2 | Size 12–200 pt | TextStyle, SettingsStore, DesignSettingsView | `TextStyle.sizeRange` | — |
 | 4.3 | Color with opacity | RGBAColor, DesignSettingsView | `ColorPicker(supportsOpacity:)` | — |
 | 4.4 | Drag placement in preview, applied on drop | PlacementPreview, SettingsStore, PlacementLayout | `placement(at:in:)`, `textStyle.placement` | Placement drag |
 | 4.5 | Inside visible area with margin | OverlayLayout, PlacementLayout, PhraseOverlayView | `insets`, `origin(for:in:placement:)` | — |
 | 4.6 | Wrap long phrase | OverlayLayout, PhraseOverlayView | `maxTextWidth` | — |
 | 4.7 | Style change applied immediately | SettingsStore, PhraseOverlayView | observation | — |
-| 4.8 | Missing font → system font | FontResolver | `font(for:)` | — |
+| 4.8 | Missing or unloadable font → system font | FontResolver | `font(family:size:)` | — |
+| 4.14 | Bundled font with license | Resources/Fonts, FontResolver | `registerBundledFont()` | — |
 | 4.9 | Default style (centered) | TextStyle, TextPlacement | `TextStyle.default`, `TextPlacement.center` | — |
 | 4.10 | Marker kept inside preview area | PlacementPreview, TextPlacement | `placement(at:in:)` clamps to 0…1 | Placement drag |
 | 4.11 | Relative placement on every display | TextPlacement, PlacementLayout | unit point in the allowed area | — |
@@ -317,7 +320,7 @@ flowchart TD
 | 8.7 | Keyboard and VoiceOver | Settings views, PlacementPreview | `accessibilityLabel`, standard controls | — |
 | 9.1 | arm64, macOS 14 | Project build settings | `ARCHS`, `MACOSX_DEPLOYMENT_TARGET` | — |
 | 9.2 | No entitlements | Project build settings, OverlayWindow | no entitlements file, sandbox off | — |
-| 9.3 | No original assets | All resources | SF Symbol menu icon, system fonts | — |
+| 9.3 | No original assets | All resources | SF Symbol menu icon, system fonts, Raleway fetched from upstream | — |
 | 9.4 | CI builds and tests app | build-main.yml, shared scheme | `xcodebuild test` | — |
 | 9.5 | Engine tests at most once | Shared scheme test action | `TickeTackTests` only | — |
 | 9.6 | Manual checklist | docs/manual-test-checklist.md | — | — |
@@ -500,12 +503,12 @@ enum MonitorSelection: Codable, Hashable, Sendable {
 }
 
 struct TextStyle: Hashable, Sendable {
-    var fontFamily: String?                                // nil = system font
+    var fontFamily: String?                                // nil = bundled Raleway Thin; FontResolver.systemFontFamily = system font
     var fontSize: Double                                   // clamped to sizeRange
     var color: RGBAColor
     var placement: TextPlacement
     static let sizeRange: ClosedRange<Double> = 12...200
-    static let `default`: TextStyle                        // nil, 64, .white, .center (system font, light weight)
+    static let `default`: TextStyle                        // nil (Raleway Thin), 64, .white, .center
 }
 ```
 
@@ -535,7 +538,7 @@ final class SettingsStore {
 | Key | Type in UserDefaults | Valid when | Default |
 | --- | --- | --- | --- |
 | `variant` | `String` (VariantID rawValue) | `VariantCatalog.info(for:) != nil` | `de2` |
-| `fontFamily` | `String`, absent = system | non-empty | absent |
+| `fontFamily` | `String`, absent = bundled Raleway Thin, `".SystemFont"` = system font | non-empty | absent |
 | `fontSize` | `Double` | within 12…200 (out-of-range values are clamped) | 64 |
 | `textColor` | `Data` (JSON `RGBAColor`) | decodes | white, opacity 1 |
 | `textPlacement` | `Data` (JSON `TextPlacement`) | decodes; components clamped to 0…1 | center (0.5, 0.5) |
@@ -552,7 +555,7 @@ final class SettingsStore {
 Summary-only UI components (no new boundaries):
 
 - `SettingsView`: `TabView` with tabs "Design" (`textformat`), "Sprache" (`globe`), "Allgemein" (`gearshape`); window title "TickeTack Einstellungen"; fixed width ~480 pt.
-- `DesignSettingsView`: `Form` with `Picker("Schrift")` (entry "Systemschrift" + `FontResolver.availableFamilies()`), `Slider` (no `step`: a stepped macOS slider draws one tick per step; the binding rounds to whole points) + `Stepper("Schriftgröße")` bound to `fontSize` 12…200, `ColorPicker("Textfarbe", supportsOpacity: true)`, `PlacementPreview` in a "Position" row. It receives `screenProvider` to pick the preview display.
+- `DesignSettingsView`: `Form` with `Picker("Schrift")` (entries "Raleway Thin (Standard)" = `nil`, "Systemschrift" = `FontResolver.systemFontFamily`, then `FontResolver.availableFamilies()` without the bundled family), `Slider` (no `step`: a stepped macOS slider draws one tick per step; the binding rounds to whole points) + `Stepper("Schriftgröße")` bound to `fontSize` 12…200, `ColorPicker("Textfarbe", supportsOpacity: true)`, `PlacementPreview` in a "Position" row. It receives `screenProvider` to pick the preview display.
 - `PlacementPreview`: see the component block below.
 
 #### PlacementPreview
@@ -643,14 +646,19 @@ struct PlacementLayout: Layout {
 ```swift
 @MainActor
 struct FontResolver {
-    init(fontManager: NSFontManager = .shared)
-    func availableFamilies() -> [String]                         // sorted, de-duplicated
+    static let systemFontFamily = ".SystemFont"            // stored value for "Systemschrift"; never a real family name
+    static let bundledFontName = "Raleway-Thin"            // PostScript name of Resources/Fonts/Raleway-Thin.ttf
+    init(fontManager: NSFontManager = .shared, bundle: Bundle = .main)
+    func availableFamilies() -> [String]                   // sorted, de-duplicated, no "."-prefixed families, no "Raleway" from the bundle
     func isInstalled(_ family: String) -> Bool
-    /// nil or uninstalled family → system font, light weight; otherwise the family at regular weight.
+    /// nil → bundled Raleway Thin; systemFontFamily → system font, light weight; installed family → regular weight;
+    /// anything that cannot be resolved → system font, light weight (4.8).
     func font(family: String?, size: Double) -> Font
 }
 ```
 
+- The bundled font is registered once per process with `CTFontManagerRegisterFontsForURL(url, .process, nil)` from `Bundle.main.url(forResource: "Raleway-Thin", withExtension: "ttf", subdirectory: "Fonts")`; a failed registration is logged once and leads to the system fallback. Runtime registration keeps the generated Info.plist unchanged (no `ATSApplicationFontsPath`).
+- The font is fetched from upstream (github.com/impallari/Raleway, v3.000 Fontlab TTF, family "Raleway", style "Thin"), not copied from `original/` (9.3). It is shipped unmodified, so the Reserved Font Name "Raleway" is respected (4.14).
 - Installed family: `NSFontManager.font(withFamily:traits:[] ,weight: 5, size:)`; if nil, fall back to `.system(size:weight:.light)` (4.8).
 
 #### Debouncer
@@ -840,7 +848,7 @@ All automated tests use Swift Testing in `TickeTackTests`, are `@MainActor` wher
 - `MinuteClockTests` with `FakeMinuteScheduler` and a mutable fake `now`: `start()` schedules the next boundary; firing the tick advances `currentMinute`; `refresh()` after a simulated clock jump (now moved back 2 h) sets the new minute and reschedules; repeated `refresh()` within one minute keeps `currentMinute` unchanged and only one pending schedule exists (2.1, 2.2, 2.4, 2.8).
 - `SystemTimeEventMonitorTests`: posting each of the six notifications on injected private `NotificationCenter`s calls the handler with the matching event; after `stop()` no calls (2.3–2.6).
 - `PhraseProviderTests` (real engine): phrase equals `PhraseEngine.phrase(... seed: minuteSeed)` for a fixed minute; equal across repeated recompute within a minute; changes after variant change to `de3` (awaited through the observation change, not asserted synchronously); uses supplied calendar time zone (Berlin vs. Los Angeles give different hour words); an unknown stored variant id resets settings to `de2` and yields a `de2` phrase (1.4, 1.10, 2.2, 2.5, 2.7).
-- `SettingsStoreTests` with `TestDefaults`: defaults on empty store (`de2`, 64 pt, white, centered, all displays, system font) (4.9, 5.4); round-trip of every key through a new store instance (8.5); invalid variant, bad JSON, size 500 and size 3 each fall back/clamp while other keys keep values (8.6); setters write immediately (8.4); absent display selection is preserved (3.4).
+- `SettingsStoreTests` with `TestDefaults`: defaults on empty store (`de2`, 64 pt, white, centered, all displays, `fontFamily` absent = Raleway Thin) (4.9, 5.4); round-trip of every key through a new store instance (8.5); invalid variant, bad JSON, size 500 and size 3 each fall back/clamp while other keys keep values (8.6); setters write immediately (8.4); absent display selection is preserved (3.4).
 - `SettingsStoreTests` migration: each of the nine old `textPosition` values loads as its point and is rewritten as `textPlacement` with the old key removed; an unknown old value falls back to center (4.13).
 - `TextPlacementTests`: clamping on init and decode; legacy mapping for all nine values; `placement(at:in:)` at corners, center and outside the area (4.10); `moved` steps and stops at the edges; `spokenDescription` for the nine regions; `textAlignment` thirds (4.12).
 - `PlacementLayoutTests`: origin at (0,0), (0.5,0.5), (1,1) and for an oversized subview (4.5, 4.11).
@@ -849,7 +857,7 @@ All automated tests use Swift Testing in `TickeTackTests`, are `@MainActor` wher
 - `ScreenSelectionTests`: all displays → all; connected single → that one; missing single → main; missing single and no main flag → first; empty screens → empty (1.1, 3.2–3.4).
 - `OverlayPlanTests`: add, remove, keep-and-update, identical sets, empty → empty (3.5).
 - `OverlayLayoutTests`: a 1512×982 screen with 24 pt menu bar and 70 pt bottom Dock yields the expected insets including margin; side Dock yields leading/trailing inset; `maxTextWidth` never negative (4.5, 4.6).
-- `FontResolverTests`: `nil` and `"No Such Font Family"` resolve to the system fallback; an installed family ("Helvetica Neue") is reported installed and listed (4.1, 4.8).
+- `FontResolverTests`: `nil` resolves to the bundled Raleway Thin (the font registers and its PostScript name is `Raleway-Thin`); `systemFontFamily` and `"No Such Font Family"` resolve to the system fallback; the bundled family is not listed twice; the bundle contains `Fonts/OFL.txt` (4.14); an installed family ("Helvetica Neue") is reported installed and listed (4.1, 4.8).
 - `DebouncerTests`: three `schedule` calls within the delay run the action once; a call after the delay runs again (3.6).
 - `LoginItemModelTests` with `FakeLoginItemService`: initial `.notRegistered` → toggle off (7.1); `setEnabled(true)` calls `register()` and refreshes (7.2); `setEnabled(false)` calls `unregister()` (7.3); external status change visible after `refresh()` (7.4); `.requiresApproval` → `needsApproval` (7.5); thrown error → `errorMessage` set and status re-read (7.6).
 - `OverlayWindowTests`: a created window has the specified level, collection behavior, `ignoresMouseEvents`, transparency, shadow off, `isExcludedFromWindowsMenu`, cannot become key, frame equals the screen frame, and hosting view sizing options are empty (1.2, 1.3, 1.5–1.7).

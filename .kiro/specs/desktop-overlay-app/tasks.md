@@ -223,6 +223,26 @@
     - _Depends: 7.3_
     - _Requirements: 4.4, 4.9, 4.11, 4.13, 9.6_
 
+- [ ] 8. Bundled default font (change 2026-11-24)
+
+- [ ] 8.1 Bundle Raleway Thin and resolve it as the default font
+    - Add the upstream Raleway v3.000 Thin TTF and its OFL.txt under the app's resources in a Fonts folder, unmodified; register the font once per process at runtime and log a failed registration once
+    - The font resolver resolves no family to Raleway Thin, the reserved system value and any unresolvable family to the system font in light weight, and an installed family at regular weight; the family list does not show the bundled family twice
+    - Test first: the bundled font registers and resolves by its PostScript name; the system value and an unknown family give the system fallback; the bundle contains the font and the license text; the family list holds no hidden or duplicate entries
+    - Done when the resolver tests pass and the built app contains both files
+    - _Boundary: FontResolver, Resources/Fonts_
+    - _Requirements: 4.1, 4.8, 4.9, 4.14_
+
+- [ ] 8.2 Offer the default and system fonts in the design tab
+    - The font picker lists "Raleway Thin (Standard)" for the default, "Systemschrift" for the system font, then the installed families; the new German strings are in the String Catalog
+    - Update the text style and settings store documentation and tests so an absent family means the bundled default and the system value round-trips
+    - Add manual checklist items for the default font on a fresh start and for switching between the default, system and an installed font; mention the font and its license in the README
+    - Test first: choosing the default, the system font and an installed family writes the expected stored value; the store keeps the system value across a new instance
+    - Done when the design tab, store and localization tests pass, lint is clean, and the checklist and README are updated
+    - _Depends: 8.1_
+    - _Boundary: DesignSettingsView, TextStyle, SettingsStore, Localizable.xcstrings, docs, README_
+    - _Requirements: 4.1, 4.9, 4.14, 8.7_
+
 ## Implementation Notes
 
 - 1.1: hosted tests load unsigned → CI keeps `CODE_SIGNING_ALLOWED=NO`. Synchronized folders: new files in TickeTack/ and TickeTackTests/ need no pbxproj edits. Use `-derivedDataPath` outside the repo. Placeholder MenuBarExtra in TickeTackApp.swift is replaced in 4.4/5.2.

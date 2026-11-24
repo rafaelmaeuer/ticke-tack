@@ -71,19 +71,20 @@ TickeTack is the native rewrite of the TICKE-TACK word clock. This feature is th
 
 #### Acceptance Criteria
 
-1. The TickeTack app shall let the user choose the font family from the fonts installed on the Mac, and offer the system font as an entry.
+1. The TickeTack app shall let the user choose the font family from the fonts installed on the Mac, and offer the bundled Raleway Thin font (marked as the default) and the system font as entries.
 2. The TickeTack app shall let the user choose the font size between 12 and 200 points.
 3. The TickeTack app shall let the user choose the text color, including its opacity.
 4. The TickeTack app shall let the user place the phrase freely by dragging a phrase marker inside a scaled preview of the display in the design settings; when the user drops the marker, the TickeTack app shall move the phrase on the wallpaper to the matching place.
 5. The TickeTack app shall keep the phrase inside the visible area of each display, at a margin from the display edges and outside the menu bar and Dock areas.
 6. If the phrase is wider than the available width, the TickeTack app shall wrap it onto further lines and keep it within the display.
 7. When the user changes any text style option, the TickeTack app shall show the change on all displays within 1 second without a restart.
-8. If the stored font family is no longer installed, the TickeTack app shall draw the phrase in the system font and keep showing the phrase.
-9. The TickeTack app shall start with a default style of system font, light weight, 64 points, white, centered on the display.
+8. If the stored font family is no longer installed, or the bundled font cannot be loaded, the TickeTack app shall draw the phrase in the system font and keep showing the phrase.
+9. The TickeTack app shall start with a default style of the bundled Raleway Thin font, 64 points, white, centered on the display, as the original app's default design did.
 10. While the user drags the phrase marker, the TickeTack app shall keep the marker inside the preview area that matches the allowed phrase area of criterion 5.
 11. The TickeTack app shall store the placement relative to the allowed phrase area, so that the phrase appears at the same relative place on every display and after a display resolution change.
 12. The TickeTack app shall let the user move the phrase marker with the arrow keys when it has keyboard focus, and shall announce the placement to VoiceOver in words (for example, "Mitte" or "oben links").
 13. When a placement from an earlier version (one of the nine positions) is stored, the TickeTack app shall show the phrase at the same place as before.
+14. The TickeTack app shall ship the Raleway Thin font unmodified from its upstream project under the SIL Open Font License 1.1, together with the license text.
 
 ### Requirement 5: Phrase variant selection
 
