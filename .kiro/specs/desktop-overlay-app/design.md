@@ -317,7 +317,7 @@ flowchart TD
 | 7.4 | Re-read status on open | GeneralSettingsView, LoginItemModel | `refresh()` on appear | — |
 | 7.5 | Approval hint + open System Settings | LoginItemModel, GeneralSettingsView | `.requiresApproval`, `openSystemSettings()` | — |
 | 7.6 | Error message, actual state | LoginItemModel | `errorMessage`, `refresh()` after failure | — |
-| 8.1 | Sections Design, Sprache, Allgemein | SettingsView | `TabView` | — |
+| 8.1 | Sections Design, Sprache, Allgemein | SettingsView, SettingsWindowController | toolbar-style `NSTabViewController` | — |
 | 8.2 | German labels | Localizable.xcstrings, views | German source strings | — |
 | 8.3 | Translatable texts | Localizable.xcstrings | String Catalog | — |
 | 8.4 | Immediate apply | SettingsStore | write-through setters | — |
@@ -807,9 +807,9 @@ final class LoginItemModel {
 
 Summary-only composition components:
 
-- `TickeTackApp`: `@main`; `@NSApplicationDelegateAdaptor(AppDelegate.self)`; `MenuBarExtra("TickeTack", systemImage: "text.bubble")` containing `MenuBarMenu`; `Settings { SettingsView(...) }` with models from `appDelegate.coordinator`.
+- `TickeTackApp`: `@main`; `@NSApplicationDelegateAdaptor(AppDelegate.self)`; `MenuBarExtra("TickeTack", systemImage: "text.bubble")` containing `MenuBarMenu`; no `Settings` scene: the settings window is the AppKit `SettingsWindowController` owned by `AppCoordinator` (change 2026-11-24).
 - `AppDelegate`: holds `private(set) var coordinator: AppCoordinator?` and exposes `static weak var shared: AppDelegate?`, set to `self` in `init`. `NSApp.delegate` is SwiftUI's adaptor object, not `AppDelegate`, so hosted tests reach the instance through `AppDelegate.shared`. Unless the process is a unit-test host (`ProcessInfo.processInfo.environment["XCTestConfigurationFilePath"] != nil`), its `init` sets `coordinator = AppCoordinator.production()` and `applicationDidFinishLaunching` calls `coordinator?.start()`. In the test host the production coordinator is never constructed, so no `SettingsStore(defaults: .standard)`, no `SystemLoginItemService` / `SMAppService` status read, no timer and no window exists; hosted tests build their own coordinators with injected fakes. `applicationWillTerminate` calls `coordinator?.stop()`.
-- `TickeTackApp` scenes tolerate a nil coordinator: the `MenuBarExtra` label is static, and the `Settings` scene and menu content render their views only `if let coordinator = appDelegate.coordinator` (in the test host they are empty).
+- `TickeTackApp` scenes tolerate a nil coordinator: the `MenuBarExtra` label is static, and the menu content renders only `if let coordinator = appDelegate.coordinator` (in the test host it is empty).
 - `AppCoordinator`: owns and wires all models and controllers; `start()` / `stop()`. Its designated initializer takes every dependency so wiring is testable with fakes:
 
 ```swift

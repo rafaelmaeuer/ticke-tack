@@ -15,9 +15,13 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
     /// callbacks capture it weakly.
     private(set) var coordinator: AppCoordinator?
 
+    /// Shows the settings window when the running app is opened again; tests replace it with a recorder.
+    var showSettings: @MainActor () -> Void = {}
+
     /// Creates the delegate and, unless the process is a unit-test host, the production coordinator.
     override init() {
         super.init()
+        showSettings = { [weak self] in self?.coordinator?.showSettings() }
         Self.shared = self
         if !Self.isRunningAsTestHost() {
             coordinator = AppCoordinator.production()
@@ -33,6 +37,16 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
     /// Starts the clock and shows the overlays (requirement 1.8).
     func applicationDidFinishLaunching(_ notification: Notification) {
         coordinator?.start()
+    }
+
+    /// Shows the settings when the user opens the running app again, for example from the Finder or Spotlight, so
+    /// they stay reachable while the menu bar item is hidden (requirement 6.9).
+    ///
+    /// Returns `false` because the app has no window AppKit should restore. The first launch does not call this,
+    /// so the app starts in the background.
+    func applicationShouldHandleReopen(_ sender: NSApplication, hasVisibleWindows flag: Bool) -> Bool {
+        showSettings()
+        return false
     }
 
     /// Removes the overlays and stops the clock before the process ends (requirement 6.4).

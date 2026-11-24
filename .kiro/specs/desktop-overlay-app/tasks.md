@@ -245,7 +245,7 @@
 
 - [ ] 9. Hideable menu bar item (change 2026-11-24)
 
-- [ ] 9.1 Move the settings window to an AppKit window controller
+- [x] 9.1 Move the settings window to an AppKit window controller
     - Add the settings window controller: toolbar-style tab controller with the three tabs hosting the existing SwiftUI tab content, created on first show, reused afterwards, activating the app and bringing the window to the front
     - Reduce the settings view to the tab descriptions and per-tab content; the coordinator owns the controller and offers "show settings"; the menu's settings item calls it; the app drops the SwiftUI Settings scene
     - Re-opening the running app shows the settings; the first launch stays in the background
@@ -296,3 +296,4 @@
 - 8.1: the synchronized folder copies Resources/Fonts flat into Contents/Resources (no pbxproj folder reference); bundledFontURL checks Fonts/ then the root. Font verified byte-identical to upstream impallari/Raleway v3.000 (not original/).
 - Fix 2026-11-24: inside a grouped Form the row's own gesture takes mouse drags from a child's normal-priority DragGesture; the marker uses highPriorityGesture. PlacementDragTests drives real drags via NSApp.postEvent (window.sendEvent does not reach SwiftUI gestures).
 - Fix 2026-11-24: Text inside the settings Form is selectable, and its AppKitTextInteractionView shows the I-beam and resets pushed cursors; the marker text uses .textSelection(.disabled). SwiftUI pointerStyle did not override it (made it worse). PlacementDragTests asserts no text interaction view over the preview; hover itself cannot be driven by posted events.
+- 9.1: SwiftUI Settings scene cannot be opened without a live SwiftUI view (showSettingsWindow: only logs "Please use SettingsLink" on macOS 27); settings now use SettingsWindowController. Window title follows the selected tab (toolbar tab controller).

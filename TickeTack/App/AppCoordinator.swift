@@ -22,6 +22,8 @@ final class AppCoordinator {
     let overlay: OverlayController
     /// The source of the connected displays, shared with the settings window.
     let screens: any ScreenProviding
+    /// The settings window; it opens only when ``showSettings()`` is called.
+    let settingsWindow: SettingsWindowController
 
     private let fontResolver: FontResolver
     private var monitor: SystemTimeEventMonitor?
@@ -62,7 +64,14 @@ final class AppCoordinator {
         self.phrase = phrase
         self.screens = screens
         self.fontResolver = fontResolver
-        loginItem = LoginItemModel(service: loginService)
+        let loginItem = LoginItemModel(service: loginService)
+        self.loginItem = loginItem
+        settingsWindow = SettingsWindowController(
+            settings: settings,
+            loginItem: loginItem,
+            screenProvider: screens,
+            fontResolver: fontResolver
+        )
         overlay = OverlayController(
             screens: screens,
             settings: settings,
@@ -112,6 +121,11 @@ final class AppCoordinator {
         monitor?.stop()
         overlay.tearDown()
         clock.stop()
+    }
+
+    /// Shows the settings window in front of other windows (requirements 6.3, 6.9).
+    func showSettings() {
+        settingsWindow.show()
     }
 
     /// Re-reads the minute and recomputes the phrase after a system time event (requirements 2.3–2.6).

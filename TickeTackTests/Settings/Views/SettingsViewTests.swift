@@ -4,7 +4,8 @@ import Testing
 
 @testable import TickeTack
 
-/// Verifies the hosted settings container: it lays out with all three tabs over isolated models (requirement 8.1).
+/// Verifies the settings tabs: their order, German titles and symbols, and that each tab's content lays out over
+/// isolated models (requirements 8.1, 8.2).
 @MainActor @Suite(.serialized) struct SettingsViewTests {
     private let testDefaults: TestDefaults
 
@@ -12,26 +13,29 @@ import Testing
         testDefaults = try TestDefaults(suiteName: "TickeTackTests.SettingsView")
     }
 
-    private func makeView() -> SettingsView {
-        SettingsView(
+    private func makeContent(for tab: SettingsTab) -> some View {
+        SettingsView.content(
+            for: tab,
             settings: SettingsStore(defaults: testDefaults.defaults),
             loginItem: LoginItemModel(service: FakeLoginItemService()),
             screenProvider: FakeScreenProvider(
                 screens: [.fake(id: 1, name: "Integriertes Retina-Display", isMain: true)]
-            )
+            ),
+            fontResolver: FontResolver()
         )
     }
 
-    @Test func theHostedContainerLaysOutWithIsolatedModels() {
-        let hostingView = NSHostingView(rootView: makeView())
+    @Test(arguments: SettingsTab.allCases)
+    func eachTabsContentLaysOutWithIsolatedModels(tab: SettingsTab) {
+        let hostingView = NSHostingView(rootView: makeContent(for: tab))
         hostingView.frame = CGRect(x: 0, y: 0, width: SettingsView.width, height: 500)
         hostingView.layoutSubtreeIfNeeded()
 
-        #expect(hostingView.fittingSize.width > 0)
+        #expect(hostingView.fittingSize.width == SettingsView.width)
         #expect(hostingView.fittingSize.height > 0)
     }
 
-    @Test func theContainerShowsDesignLanguageAndGeneralTabsInOrder() {
+    @Test func theTabsAreDesignLanguageAndGeneralInOrder() {
         #expect(SettingsView.tabs == [.design, .language, .general])
         #expect(SettingsView.tabs.map(\.title) == ["Design", "Sprache", "Allgemein"])
         #expect(SettingsView.tabs.map(\.systemImage) == ["textformat", "globe", "gearshape"])

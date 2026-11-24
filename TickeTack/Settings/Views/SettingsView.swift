@@ -34,10 +34,12 @@ enum SettingsTab: CaseIterable, Hashable, Sendable {
     }
 }
 
-/// The settings window content: the tabs Design, Sprache and Allgemein (requirements 6.3, 8.1).
+/// The settings window's tabs and their content: Design, Sprache and Allgemein (requirements 6.3, 8.1).
 ///
-/// The container only arranges the tabs; every tab writes straight to the injected models.
-struct SettingsView: View {
+/// Not a view itself: ``SettingsWindowController`` builds the window and hosts the content of each tab in its own
+/// toolbar tab. Every tab writes straight to the injected models.
+@MainActor
+enum SettingsView {
     /// The German window title.
     static let windowTitle = String(localized: "TickeTack Einstellungen")
 
@@ -47,47 +49,32 @@ struct SettingsView: View {
     /// The tabs in display order.
     static let tabs = SettingsTab.allCases
 
-    private let settings: SettingsStore
-    private let loginItem: LoginItemModel
-    private let screenProvider: any ScreenProviding
-    private let fontResolver: FontResolver
-
-    /// Creates the window content over the shared models.
-    init(
+    /// Builds the content of `tab` over the shared models, at the fixed window width.
+    ///
+    /// - Parameters:
+    ///   - tab: The tab to build.
+    ///   - settings: The persisted user settings the tab edits.
+    ///   - loginItem: The launch-at-login state for the general tab.
+    ///   - screenProvider: The source of the connected displays.
+    ///   - fontResolver: Resolves the font families for the design tab.
+    @ViewBuilder
+    static func content(
+        for tab: SettingsTab,
         settings: SettingsStore,
         loginItem: LoginItemModel,
         screenProvider: any ScreenProviding,
-        fontResolver: FontResolver = FontResolver()
-    ) {
-        self.settings = settings
-        self.loginItem = loginItem
-        self.screenProvider = screenProvider
-        self.fontResolver = fontResolver
-    }
-
-    /// The tab view.
-    var body: some View {
-        TabView {
-            ForEach(Self.tabs, id: \.self) { tab in
-                content(for: tab)
-                    .tabItem {
-                        Label(tab.title, systemImage: tab.systemImage)
-                    }
+        fontResolver: FontResolver
+    ) -> some View {
+        Group {
+            switch tab {
+            case .design:
+                DesignSettingsView(settings: settings, screenProvider: screenProvider, fontResolver: fontResolver)
+            case .language:
+                LanguageSettingsView(settings: settings)
+            case .general:
+                GeneralSettingsView(settings: settings, loginItem: loginItem, screenProvider: screenProvider)
             }
         }
-        .frame(width: Self.width)
-        .navigationTitle(Self.windowTitle)
-    }
-
-    @ViewBuilder
-    private func content(for tab: SettingsTab) -> some View {
-        switch tab {
-        case .design:
-            DesignSettingsView(settings: settings, screenProvider: screenProvider, fontResolver: fontResolver)
-        case .language:
-            LanguageSettingsView(settings: settings)
-        case .general:
-            GeneralSettingsView(settings: settings, loginItem: loginItem, screenProvider: screenProvider)
-        }
+        .frame(width: width)
     }
 }
