@@ -41,8 +41,11 @@ git ls-files -z '*.swift' | xargs -0 xcrun swift-format lint --strict --configur
 # Format
 git ls-files -z '*.swift' | xargs -0 xcrun swift-format format --in-place --configuration .swift-format
 
-# Build & test (scheme name set in .github/workflows/build-main.yml)
+# App: build & test
 xcodebuild test -project TickeTack.xcodeproj -scheme TickeTack -destination 'platform=macOS' CODE_SIGNING_ALLOWED=NO
+
+# Engine: Time Phrase Engine package tests
+swift test --package-path Packages/TimePhraseEngine
 ```
 
 ---
@@ -73,18 +76,13 @@ This repo has **no `dev` branch** and **no `## [Unreleased]` section**. Feature 
 
 1. Feature branch start — the first changelog edit (or `/release`) opens a versioned section `## [X.X.X] - YYYY-MM-DD (short summary)` at the top of `CHANGELOG.md`, bumped above the latest `v*` tag.
 2. Same PR — later changes go into that section. A versioned section not yet on `origin/main` belongs to the current PR; never open a second one.
-3. Merge to `main` — `release-main.yml` creates the GitHub Release `vX.X.X` from that section.
+3. Merge to `main` — tag the merge commit with an annotated `vX.X.X` tag matching that section.
 
-### CI (`.github/workflows/`)
+### Checks (no CI)
 
-| File               | Trigger                                 | Purpose                                                   |
-| ------------------ | --------------------------------------- | --------------------------------------------------------- |
-| `build-main.yml`   | Push to non-main branches, PR to `main` | swift-format lint, `xcodebuild test`, version gate on PRs |
-| `release-main.yml` | Push to `main`                          | GitHub Release from the first `## [X.X.X]` heading        |
+There is no CI. Before every merge to `main`, run lint, the app tests and the engine tests locally (see Commands); all must pass.
 
-- Workflows are self-contained (GitHub-hosted `macos-15` runner). No org reusable workflows, no Azure, no Docker.
-- `ci-success` is the single required status check. Add every new CI job to its `needs`.
-- The version gate fails if the first `## [X.X.X]` heading is missing or not higher than the latest `v*` tag.
+- The first `## [X.X.X]` heading in `CHANGELOG.md` must exist and be higher than the latest `v*` tag.
 - Code signing, notarization and distribution are not set up yet — define them in a spec.
 
 ---
@@ -195,30 +193,30 @@ The Salestech Development Guidelines (`.claude/rules/dev-guidelines.md`) apply w
 | Notion MCP    | Development guidelines                | `claude mcp add --transport http notion https://mcp.notion.com/mcp`          |
 | Atlassian MCP | Jira ticket sync (optional)           | `claude mcp add --transport http atlassian https://mcp.atlassian.com/v1/mcp` |
 | Figma MCP     | Design context (optional)             | `claude mcp add --transport http figma-remote-mcp https://mcp.figma.com/mcp` |
-| SonarQube MCP | Code quality (optional, Docker)       | Committed `.mcp.json`; token in gitignored `.sonarqube.env`                  |
-
-No SonarCloud project is configured for this repo.
 
 ---
 
 ## Project Structure
 
 ```text
-.claude/               # Agents, commands, hooks, rules, skills, settings
+.claude/               # Local Claude Code setup (gitignored): agents, commands, hooks, rules, skills, settings
 .codegraph/            # Code knowledge graph (codegraph init)
-.githooks/             # Tracked git hooks; copy to .git/hooks/ after cloning
-.github/workflows/     # build-main.yml, release-main.yml
 .kiro/                 # CC-SDD scripts, settings, steering, specs
+Packages/              # TimePhraseEngine Swift package (phrase logic, own tests)
+TickeTack/             # App sources
+TickeTack.xcodeproj/   # Xcode project, shared TickeTack scheme
+TickeTackTests/        # App unit tests
+docs/                  # Manual test checklist
 original/              # Gitignored x86_64 reference app — never commit
 .swift-format          # swift-format configuration
 CHANGELOG.md
 ```
 
-The app source layout (Xcode project, targets, modules) is defined by the first spec.
-
 ---
 
 ## Rules (Always Active)
+
+The rule files live in the local, gitignored `.claude/` folder.
 
 | Rule                         | Description                                         |
 | ---------------------------- | --------------------------------------------------- |

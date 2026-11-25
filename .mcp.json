@@ -5,19 +5,6 @@
             "command": "codegraph",
             "args": ["serve", "--mcp"],
             "alwaysLoad": true
-        },
-        "sonarqube": {
-            "command": "docker",
-            "args": [
-                "run",
-                "--init",
-                "--pull=always",
-                "--rm",
-                "-i",
-                "--env-file",
-                ".sonarqube.env",
-                "sonarsource/sonarqube-mcp"
-            ]
         }
     }
 }

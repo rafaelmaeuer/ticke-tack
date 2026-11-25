@@ -4,8 +4,6 @@ Native Swift/SwiftUI rewrite of the TICKE-TACK word-clock app for macOS.
 
 The original app (v1.8) ships only as an x86_64 binary and stops running when Rosetta 2 is removed in macOS 28. This rewrite targets Apple silicon (arm64) on macOS 14 Sonoma or later.
 
-> **Status:** project setup. The app scope (word clock, themes, languages, alarms, login item, screensaver) is defined through specs in `.kiro/specs/`.
-
 ---
 
 ## Prerequisites
@@ -15,7 +13,6 @@ The original app (v1.8) ships only as an x86_64 binary and stops running when Ro
 - [Claude Code](https://code.claude.com/docs/en/overview) CLI or VSCode extension
 - [CodeGraph](https://github.com/colbymchenry/codegraph) 1.6.3 or later
 - Node.js 22+ (only for the CC-SDD upgrade script)
-- [UV](https://docs.astral.sh/uv/) (only for `pre-commit`)
 
 ---
 
@@ -24,11 +21,6 @@ The original app (v1.8) ships only as an x86_64 binary and stops running when Ro
 ```bash
 git clone <repo-url> ticketack
 cd ticketack
-
-# Git hooks (worktree bootstrap)
-mkdir -p .git/hooks
-cp .githooks/post-checkout.sh .git/hooks/post-checkout
-chmod +x .git/hooks/post-checkout
 
 # CodeGraph index
 codegraph init
@@ -46,7 +38,7 @@ Place the original `TICKE-TACK.app` in `original/` to use it as a behavior refer
 # Lint
 git ls-files -z '*.swift' | xargs -0 xcrun swift-format lint --strict --configuration .swift-format
 
-# App: build and run the app tests (same command as CI)
+# App: build and run the app tests
 xcodebuild test -project TickeTack.xcodeproj -scheme TickeTack -destination 'platform=macOS' CODE_SIGNING_ALLOWED=NO
 
 # Engine: run the Time Phrase Engine package tests
@@ -72,16 +64,11 @@ The default phrase font is Raleway Thin v3.000 from [github.com/impallari/Ralewa
 
 ---
 
-## CI & Releases
+## Releases
 
-This repo uses a **main-only** flow: feature branches open PRs against `main`, and every merge is a release.
+This repo uses a **main-only** flow without CI: feature branches open PRs against `main`, and every merge is a release.
 
-| Workflow           | Runs on                       | Does                                        |
-| ------------------ | ----------------------------- | ------------------------------------------- |
-| `build-main.yml`   | Feature pushes, PRs to `main` | Lint, build, test; version gate on PRs      |
-| `release-main.yml` | Push to `main`                | GitHub Release `vX.X.X` from `CHANGELOG.md` |
-
-Each PR owns one versioned section `## [X.X.X] - YYYY-MM-DD (summary)` at the top of `CHANGELOG.md` — there is no `## [Unreleased]` section. The version must be higher than the latest `v*` tag. Make `ci-success` the required status check in the branch protection for `main`.
+Each PR owns one versioned section `## [X.X.X] - YYYY-MM-DD (summary)` at the top of `CHANGELOG.md` — there is no `## [Unreleased]` section. The version must be higher than the latest `v*` tag. Before merging, run lint and both test commands from [Build & Test](#build--test) locally. After the merge, tag the merge commit with an annotated `vX.X.X` tag.
 
 ---
 
